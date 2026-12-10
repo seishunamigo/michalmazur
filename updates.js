@@ -61,6 +61,7 @@ window.identitySiteUpdates = {
     },
     {
       id: "sstc-utsunomiya-2026",
+      image: {"src": "/assets/event-artifacts/space-program-pleiades.webp", "width": 375, "height": 250, "alt": {"en": "Group 4 in front of the Pleiades Award slide.", "pl": "Grupa 4 na tle slajdu z napisem „Pleiades Award”.", "ja": "「Pleiades Award」のスライドの前に並ぶグループ4のメンバー。"}},
       date: "2026-11-12",
       url: {
         en: "research.html#sstc-utsunomiya-2026-en",
@@ -74,8 +75,8 @@ window.identitySiteUpdates = {
         ja: "宇都宮で宇宙マネジメント教育の研究を発表"
       },
       summary: {
-        en: "On 12 November in Utsunomiya, Mirai Fukudome presented our team’s study at the 70th Space Sciences and Technology Conference. I co-authored the paper on the Ritsumeikan Space Management Program. We examined how the programme assesses what students learn about the space sector and how they put that knowledge to use while managing projects with teammates from different countries and disciplines.",
-        pl: "12 listopada w Utsunomiyi Mirai Fukudome przedstawiła wyniki naszego zespołu na 70. Space Sciences and Technology Conference. Jestem współautorem pracy o Ritsumeikan Space Management Program. Badaliśmy, jak program ocenia wiedzę studentów o sektorze kosmicznym oraz ich umiejętność prowadzenia projektów z osobami z różnych krajów i dyscyplin.",
+        en: "On 12 November in Utsunomiya, Mina Fukudome presented our team’s study at the 70th Space Sciences and Technology Conference. I co-authored the paper on the Ritsumeikan Space Management Program. We examined how the programme assesses what students learn about the space sector and how they put that knowledge to use while managing projects with teammates from different countries and disciplines.",
+        pl: "12 listopada w Utsunomiyi Mina Fukudome przedstawiła wyniki naszego zespołu na 70. Space Sciences and Technology Conference. Jestem współautorem pracy o Ritsumeikan Space Management Program. Badaliśmy, jak program ocenia wiedzę studentów o sektorze kosmicznym oraz ich umiejętność prowadzenia projektów z osobami z różnych krajów i dyscyplin.",
         ja: "11月12日、宇都宮で開催された第70回宇宙科学技術連合講演会で、福留未来助教が私たちの共同研究を発表しました。対象は立命館宇宙マネジメントプログラムです。宇宙分野についての知識に加え、国や専門の異なる仲間とプロジェクトを進める力を、プログラムがどう評価しているかを検討しました。"
       }
     },
