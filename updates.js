@@ -7,7 +7,7 @@ window.identitySiteUpdates = {
     {
       id: "jacue-sapporo-2026",
       date: "2026-12-05",
-      url: "https://docs.google.com/spreadsheets/d/1WkAEvQldVWGr9qkHxD48DyxH1zbN8yNg/edit?usp=sharing&ouid=104155348198423768180&rtpof=true&sd=true",
+      url: "https://jacue.org/article/event/research_conference/rc2026",
       image: {
         src: "/assets/event-artifacts/jacue-sapporo-2026.webp",
         width: 900, height: 1200,
