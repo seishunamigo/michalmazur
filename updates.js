@@ -7,7 +7,7 @@ window.identitySiteUpdates = {
     {
       id: "jacue-sapporo-2026",
       date: "2026-12-05",
-      url: "https://jacue.org/article/event/research_conference/rc2026",
+      url: "https://docs.google.com/spreadsheets/d/1WkAEvQldVWGr9qkHxD48DyxH1zbN8yNg/edit?usp=sharing&ouid=104155348198423768180&rtpof=true&sd=true",
       image: {
         src: "/assets/event-artifacts/jacue-sapporo-2026.webp",
         width: 900, height: 1200,
@@ -54,9 +54,9 @@ window.identitySiteUpdates = {
         ja: "UNITARユース・アンバサダー・プログラムで招待講演"
       },
       summary: {
-        en: "I spoke about intercultural communication with young people from the Asia-Pacific region working in international teams on community projects.",
-        pl: "Mówiłem o komunikacji międzykulturowej do młodych osób z regionu Azji i Pacyfiku, które realizowały projekty społeczne w międzynarodowych zespołach.",
-        ja: "国際チームで地域課題に取り組むアジア太平洋地域の若者に、異文化コミュニケーションについて講演しました。"
+        en: "On 14 November, I joined the UNITAR Youth Ambassador Asia-Pacific Programme online for a session called “When Everyone Agrees, But Nobody Understands.” The participants were working on community projects in international teams. We looked at a familiar problem: everyone has agreed to a plan, but each person has a different idea of what happens next. I shared ways to check those assumptions before the team gets to work.",
+        pl: "14 listopada poprowadziłem spotkanie online dla uczestników programu UNITAR Youth Ambassador Asia-Pacific, którzy realizowali projekty społeczne w międzynarodowych zespołach. Punktem wyjścia była znajoma sytuacja: wszyscy zgadzają się na plan, ale każdy trochę inaczej wyobraża sobie następny krok. Mówiłem o tym, jak sprawdzić te założenia, zanim zespół zabierze się do pracy.",
+        ja: "11月14日、UNITARのアジア太平洋ユース・アンバサダー・プログラムでオンライン講演をしました。参加者は国際チームで地域の課題に取り組む若者たちです。全員が計画に賛成したのに、次に何をするかは人によって違う。そんな場面を手がかりに、活動を始める前に互いの理解を確かめる方法を紹介しました。"
       }
     },
     {
@@ -74,9 +74,9 @@ window.identitySiteUpdates = {
         ja: "宇都宮で宇宙マネジメント教育の研究を発表"
       },
       summary: {
-        en: "Mirai Fukudome presented our co-authored study on how the Ritsumeikan Space Management Program assesses what students learn through teamwork and project work.",
-        pl: "Mirai Fukudome przedstawiła nasze badanie o tym, jak Ritsumeikan Space Management Program sprawdza, czego studenci uczą się podczas pracy w zespołach i realizacji projektów.",
-        ja: "福留未来助教が、立命館宇宙マネジメントプログラムでのチーム活動やプロジェクトを通じた学びの評価について、私が共著した研究を発表しました。"
+        en: "On 12 November in Utsunomiya, Mirai Fukudome presented our team’s study at the 70th Space Sciences and Technology Conference. I co-authored the paper on the Ritsumeikan Space Management Program. We examined how the programme assesses what students learn about the space sector and how they put that knowledge to use while managing projects with teammates from different countries and disciplines.",
+        pl: "12 listopada w Utsunomiyi Mirai Fukudome przedstawiła wyniki naszego zespołu na 70. Space Sciences and Technology Conference. Jestem współautorem pracy o Ritsumeikan Space Management Program. Badaliśmy, jak program ocenia wiedzę studentów o sektorze kosmicznym oraz ich umiejętność prowadzenia projektów z osobami z różnych krajów i dyscyplin.",
+        ja: "11月12日、宇都宮で開催された第70回宇宙科学技術連合講演会で、福留未来助教が私たちの共同研究を発表しました。対象は立命館宇宙マネジメントプログラムです。宇宙分野についての知識に加え、国や専門の異なる仲間とプロジェクトを進める力を、プログラムがどう評価しているかを検討しました。"
       }
     },
     {
@@ -104,9 +104,9 @@ window.identitySiteUpdates = {
         ja: "EDLSC Faculty Award（教育分野）を受賞"
       },
       summary: {
-        en: "I received the award at APU on 4 November for my teaching work in the 2025 academic year.",
-        pl: "4 listopada odebrałem na APU nagrodę za osiągnięcia dydaktyczne w roku akademickim 2025.",
-        ja: "2025年度の教育活動に対する賞を、11月4日にAPUで受け取りました。"
+        en: "On 4 November, I received the EDLSC Faculty Award at Ritsumeikan Asia Pacific University. The award recognised my teaching in the 2025 academic year. Much of my work at APU starts with a classroom question: what helps students learn from classmates whose experiences differ from their own? I’ve included a photograph from the ceremony and the award certificate in the record.",
+        pl: "4 listopada odebrałem na Ritsumeikan Asia Pacific University nagrodę EDLSC Faculty Award za pracę dydaktyczną w roku akademickim 2025. W moich zajęciach na APU często wracam do pytania, co pomaga studentom uczyć się od kolegów i koleżanek o innych doświadczeniach. Do wpisu dołączyłem zdjęcie z uroczystości i dyplom.",
+        ja: "11月4日、立命館アジア太平洋大学で、2025年度の教育活動を対象とするEDLSC Faculty Awardを受けました。APUで授業を担当するなかで繰り返し考えているのは、経験の異なる学生同士が互いから学ぶには何が必要かという問いです。授賞式の写真と賞状も掲載しました。"
       }
     },
     {
@@ -131,7 +131,11 @@ window.identitySiteUpdates = {
       url: { "en": "achievements.html#educational-spaces-2026-en", "pl": "achievements.html#educational-spaces-2026-pl", "ja": "achievements.html#educational-spaces-2026-ja" },
       category: { "en": "Public record", "pl": "Dorobek", "ja": "活動記録" },
       title: { "en": "Invited to present at Educational Spaces", "pl": "Zaproszone wystąpienie w ramach Educational Spaces", "ja": "Educational Spacesで招待発表" },
-      summary: { "en": "At Hokkaido University, I presented how classroom design can turn contact across difference into conscious intercultural learning at APU.", "pl": "Na Hokkaido University mówiłem o tym, jak projektowanie zajęć może zmieniać kontakt osób o różnym pochodzeniu w świadome uczenie międzykulturowe na APU.", "ja": "北海道大学で、授業設計を通して異なる背景を持つ人々の接触を、APUでの意識的な異文化学習へつなげる発表を行いました。" }
+      summary: {
+        en: "At Hokkaido University’s Educational Spaces forum on 7 August, I presented “From Contact to Conscious Practice.” Drawing on my teaching at APU, I asked what an instructor can do after bringing students from different backgrounds into the same room. I discussed how to design activities that give students a reason to talk to one another and time to reflect on what they heard. The slides and recording are available with the talk.",
+        pl: "7 sierpnia na forum Educational Spaces na Uniwersytecie Hokkaido wygłosiłem referat „From Contact to Conscious Practice”. Punktem wyjścia były moje zajęcia na APU. Co może zrobić prowadzący, kiedy osoby o różnych doświadczeniach już siedzą w jednej sali? Mówiłem o zadaniach, które dają studentom powód do rozmowy i czas na zastanowienie się nad tym, co usłyszeli. Przy wystąpieniu są slajdy i nagranie.",
+        ja: "8月7日、北海道大学のEducational Spacesフォーラムで「From Contact to Conscious Practice」を発表しました。異なる背景を持つ学生が同じ教室に集まったあと、教員には何ができるのか。APUでの授業をもとに、学生が話し合う理由のある課題と、相手の話を振り返る時間の作り方を取り上げました。発表の録画とスライドも公開しています。"
+      }
     },
     {
       id: "apu-prefd-spring-2026",
@@ -140,7 +144,11 @@ window.identitySiteUpdates = {
       url: { "en": "workshops.html#apu-prefd-spring-2026-en", "pl": "workshops.html#apu-prefd-spring-2026-pl", "ja": "workshops.html#apu-prefd-spring-2026-ja" },
       category: { "en": "Teaching", "pl": "Dydaktyka", "ja": "教育" },
       title: { "en": "Spring 2026 Pre-FD cohort completed", "pl": "Wiosenna grupa Pre-FD 2026 ukończyła cykl", "ja": "2026年春のPre-FDシリーズが修了" },
-      summary: { "en": "At APU, participants completed the Foundations of Teaching & Learning series, leaving with certificates and classroom designs they had tested and revised.", "pl": "Na APU uczestnicy ukończyli serię Foundations of Teaching & Learning, otrzymując certyfikaty oraz przetestowane i poprawione projekty zajęć.", "ja": "APUの参加者はFoundations of Teaching & Learningシリーズを修了し、修了証と、試行・改善した授業設計を持ち帰りました。" }
+      summary: {
+        en: "In the spring Foundations of Teaching & Learning series at APU, graduate students brought an idea for a class they wanted to teach. Each participant turned that idea into an activity, tried it with peers and revised the class outline in light of the rehearsal. By the time they received their certificates, they had a teaching plan they had already put to the test.",
+        pl: "Na wiosenny cykl Foundations of Teaching & Learning na APU uczestnicy przyszli z pomysłem na zajęcia, które chcieliby poprowadzić. Każdy opracował ćwiczenie, wypróbował je w grupie i na podstawie tej próby poprawił swój scenariusz. Na koniec uczestnicy odebrali certyfikaty i mieli już w ręku plan zajęć sprawdzony w praktyce.",
+        ja: "APUの春学期のFoundations of Teaching & Learningでは、大学院生が自分で教えてみたい授業のアイデアを持ち寄りました。それぞれが活動を設計し、仲間を学生役にして試したあと、授業案を練り直しました。修了証を手にするころには、一度実践して改善を加えた授業案ができていました。"
+      }
     },
     {
       id: "kaizen-academy-2026",
@@ -157,9 +165,9 @@ window.identitySiteUpdates = {
         ja: "Kaizen Academy夏期プログラム：「はい」はいつも「はい」とは限らない"
       },
       summary: {
-        en: "For Kaizen Ads’ summer programme, I designed a Polish–Japanese lesson on how to read a “yes” in context at school, on an internship, or at work.",
-        pl: "Na letnią edycję programu Kaizen Ads przygotowałem polsko-japońską lekcję o tym, jak odczytywać „tak” w zależności od sytuacji: w szkole, na stażu i w pracy.",
-        ja: "Kaizen Adsの夏期プログラム向けに、学校やインターンシップ、職場での「はい」を文脈から読み取るポーランド語・日本語のレッスンを作りました。"
+        en: "For Kaizen Academy’s summer programme, I designed a lesson in Polish and Japanese around one deceptively simple word: yes. In a classroom, during an internship or at work, does it mean someone agrees, or that they’ve heard what you said? Everyday exchanges gave us a way to explore how listeners in Poland and Japan interpret an answer and what they can ask when its meaning is unclear.",
+        pl: "Na letnią edycję Kaizen Academy przygotowałem polsko-japońską lekcję wokół jednego słowa: „tak”. Czy na zajęciach, na stażu i w pracy oznacza ono zgodę, czy czasem tylko „słyszę, co mówisz”? Przykłady z codziennych rozmów posłużyły do zastanowienia się, jak odbieramy odpowiedzi w Polsce i Japonii oraz jak dopytać, kiedy ich sens pozostaje niejasny.",
+        ja: "Kaizen Academyの夏のプログラムに向けて、「はい」という一言を題材に、ポーランド語と日本語の教材を作りました。教室やインターン先、職場で返ってきた「はい」は、賛成なのか、それとも話を聞いているという合図なのか。日常のやり取りから、ポーランドと日本での受け取り方や、意味が曖昧なときの確かめ方を考える内容です。"
       }
     },
     {
@@ -173,9 +181,9 @@ window.identitySiteUpdates = {
         ja: "Resident Evil: Incydent Raccoon City"
       },
       summary: {
-        en: "I contributed “Wyspy strachu” (“Islands of Fear”) to this Polish collective volume from PSX Extreme. My essay looks at the Japanese roots of a horror series set in a distinctly American-looking world.",
-        pl: "Do tej książki zbiorowej PSX Extreme napisałem esej „Wyspy strachu”. Przyglądam się w nim japońskim korzeniom serii horrorów, której sceneria na pierwszy rzut oka wygląda po amerykańsku.",
-        ja: "PSX Extremeのポーランド語の共著書に、「Wyspy strachu（恐怖の島々）」を寄稿しました。アメリカ風の舞台を持つホラーシリーズの日本的なルーツを取り上げています。"
+        en: "I wrote “Wyspy strachu” (“Islands of Fear”) for PSX Extreme’s Polish book on Resident Evil. The series gives us an American city, its police station and a disaster spreading through its streets. My essay asks what comes into view when we read that familiar scenery through the games’ Japanese roots, especially their treatment of contamination and the failure of institutions people trusted to protect them.",
+        pl: "Do książki PSX Extreme o Resident Evil napisałem esej „Wyspy strachu”. Raccoon City ma amerykańskie ulice i komisariat, a jednak w historii katastrofy w tym mieście interesowały mnie przede wszystkim japońskie korzenie serii. Przyglądam się lękowi przed skażeniem i temu, co dzieje się z zaufaniem do instytucji, które miały zapewnić ludziom bezpieczeństwo.",
+        ja: "ポーランドのゲーム誌PSX Extremeが刊行した『バイオハザード』の本に、エッセイ「Wyspy strachu（恐怖の島々）」を寄稿しました。ラクーンシティの街並みも警察署もアメリカを思わせます。その風景を、日本で生まれたゲームとして読み直すと何が見えてくるのか。汚染への恐れや、人々を守るはずの組織が機能しなくなる過程に注目しました。"
       }
     }
   ]
