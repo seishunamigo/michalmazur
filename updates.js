@@ -5,6 +5,31 @@
 window.identitySiteUpdates = {
   updates: [
     {
+      id: "jacue-sapporo-2026",
+      date: "2026-12-05",
+      url: "https://jacue.org/article/event/research_conference/rc2026",
+      image: {
+        src: "/assets/event-artifacts/jacue-sapporo-2026.webp",
+        width: 900, height: 1200,
+        alt: {
+          en: "A visitor points to a finding on my poster as we discuss it in Sapporo.",
+          pl: "Rozmawiam z uczestniczką konferencji w Sapporo, która wskazuje jeden z wyników na moim plakacie.",
+          ja: "札幌のポスター会場で、参加者が研究結果を指しながら私と話している様子。"
+        }
+      },
+      category: { en: "Poster presentation", pl: "Sesja plakatowa", ja: "ポスター発表" },
+      title: {
+        en: "When Does Diversity Become Learning?",
+        pl: "Kiedy różnorodność pomaga nam się uczyć?",
+        ja: "多様性はいつ学びになるのか"
+      },
+      summary: {
+        en: "On 5 December, I presented my poster at the Japan Association for College and University Education (JACUE) Research Project Conference on Hokkaido University’s Sapporo campus. I shared 77 accounts from APU students of encounters across cultural backgrounds. What stayed with me was the moment a student noticed a difference, asked about it and began to reconsider their own view. I was excited to share these early insights from my ongoing research. Thank you to everyone who stopped by to talk through the findings and offer advice on where to take the work next.",
+        pl: "5 grudnia na kampusie Uniwersytetu Hokkaido w Sapporo przedstawiłem plakat podczas konferencji badawczej Japan Association for College and University Education (JACUE). Przyjrzałem się 77 wypowiedziom studentów APU o spotkaniach z osobami z innych kręgów kulturowych. Szczególnie zaciekawiły mnie momenty, gdy ktoś dostrzegał różnicę, pytał o nią i zaczynał inaczej patrzeć na własne przekonania. Cieszyłem się, że mogłem podzielić się pierwszymi wnioskami z badań, nad którymi wciąż pracuję. Dziękuję wszystkim, którzy zatrzymali się przy plakacie i podpowiedzieli mi, co warto zbadać dalej.",
+        ja: "12月5日、北海道大学札幌キャンパスで開かれた大学教育学会2026年度課題研究集会で、ポスター発表をしました。APUの学生が異なる文化的背景を持つ人との出会いについて書いた77件の回答を紹介しました。特に印象に残ったのは、違いに気づき、それについて相手に尋ねたことをきっかけに、自分の見方を振り返ったという記述です。進めている研究の途中経過を皆さんと共有できてうれしく思います。ポスターの前で足を止め、今後の研究に向けて助言をくださった皆さん、ありがとうございました。"
+      }
+    },
+    {
       id: "unitar-yaapp-2026",
       date: "2026-11-14",
       image: {
