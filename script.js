@@ -3198,29 +3198,7 @@ document.querySelectorAll("[data-portfolio-chapter-nav]").forEach((chapterNaviga
       }
     }
     link.append(summary, open);
-    const permalink = new URL(portfolioHref("/updates.html", lang), location.origin);
-    permalink.hash = article.id;
-    const labels = {
-      en: ["Copy link to this update", "Link copied", "Select and copy the link:"],
-      pl: ["Kopiuj link do wpisu", "Skopiowano link", "Zaznacz i skopiuj link:"],
-      ja: ["この記事のリンクをコピー", "コピーしました", "リンクを選択してコピーしてください"]
-    }[lang];
-    const share = document.createElement("button");
-    share.type = "button";
-    share.className = "update-share";
-    share.textContent = labels[0];
-    share.setAttribute("aria-label", labels[0] + " — " + title.textContent);
-    const status = document.createElement("span");
-    status.setAttribute("role", "status");
-    share.addEventListener("click", async () => {
-      try {
-        await navigator.clipboard.writeText(permalink.href);
-        status.textContent = labels[1];
-      } catch {
-        window.prompt(labels[2], permalink.href);
-      }
-    });
-    article.append(link, share, status);
+    article.append(link);
     return article;
   };
 
