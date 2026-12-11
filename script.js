@@ -414,7 +414,7 @@ const translations = {
     teachingChapterWorkshops: "Workshops & seminars",
     teachingChapterMaterials: "Materials & evidence",
     teachingChapterTryMethod: "Try the method",
-    workshopHeroContact: "Tell me what you want to improve",
+    workshopHeroContact: "Enquire about a workshop",
     workshopHeroBrief: "Workshop brief (PDF)",
     workshopStartEmail: "Start a workshop conversation",
     serviceCtaEyebrow: "Collaboration",
@@ -813,7 +813,7 @@ const translations = {
     teachingChapterWorkshops: "Warsztaty i seminaria",
     teachingChapterMaterials: "Materiały i dowody",
     teachingChapterTryMethod: "Wypróbuj metodę",
-    workshopHeroContact: "Napisz, co chcesz ulepszyć",
+    workshopHeroContact: "Zapytaj o warsztat",
     workshopHeroBrief: "Opis warsztatów (PDF, EN)",
     workshopStartEmail: "Zapytaj o warsztat",
     serviceCtaEyebrow: "Współpraca",
@@ -1173,7 +1173,7 @@ translations.ja = {
   teachingChapterMaterials: "教材・エビデンス",
   teachingChapterTryMethod: "方法を試す",
   chapterSwipeHint: "スワイプ →",
-  workshopHeroContact: "改善したいことを教えてください",
+  workshopHeroContact: "ワークショップについて問い合わせる",
   workshopHeroBrief: "ワークショップ概要（英語PDF）",
   workshopStartEmail: "ワークショップについて相談する",
   serviceCtaEyebrow: "協働のご相談",
@@ -3173,7 +3173,7 @@ document.querySelectorAll("[data-portfolio-chapter-nav]").forEach((chapterNaviga
     summary.textContent = localText(item.summary, lang);
     const open = document.createElement("span");
     open.className = "update-entry-open";
-    open.textContent = `${copy[lang].open} →`;
+    open.textContent = `${localText(item.linkLabel || {}, lang) || copy[lang].open} →`;
     link.append(meta, title);
     if (item.image) {
       const image = document.createElement("img");
