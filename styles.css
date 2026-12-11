@@ -11150,3 +11150,11 @@ dd {
   .site-header.has-mobile-menu .brand [data-person-name] { display: none; }
   body:has(.site-header.has-mobile-menu) .stamp-rally-launcher-shell { display: none; }
 }
+
+.update-entry[id] { scroll-margin-top: calc(var(--site-header-height, 80px) + 1rem); }
+.update-entry .update-share {
+  appearance: none; background: transparent; border: 0; padding: .6rem 0;
+  font: inherit; font-size: .88rem; color: var(--teal-deep); cursor: pointer;
+  text-decoration: underline; text-underline-offset: .2em;
+}
+.update-share + [role="status"] { margin-inline-start: .7rem; font-size: .85rem; }

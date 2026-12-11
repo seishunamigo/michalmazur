@@ -24,7 +24,7 @@ const sources = Object.fromEntries(Object.keys(pages).filter(f => !['apu-pre-fd.
 const imageManifest = JSON.parse(read('tools/image-manifest.json'));
 
 function updateEntries(lang, items) {
-  return items.map(item => `<article class="update-entry"><a href="${esc(localHref(pick(item.url, lang), lang))}"><div class="update-entry-meta"><time datetime="${item.date}">${esc(new Intl.DateTimeFormat({en:'en-GB',pl:'pl-PL',ja:'ja-JP'}[lang], {dateStyle:'long',timeZone:'UTC'}).format(new Date(item.date)))}</time><span>${esc(pick(item.category, lang))}</span></div><h3>${esc(pick(item.title, lang))}</h3>${updateImage(item.image, lang)}<p>${esc(pick(item.summary, lang))}</p><span class="update-entry-open">${esc(updateCopy[lang].open)} →</span></a></article>`).join('\n');
+  return items.map(item => `<article class="update-entry" id="post-${esc(item.id)}"><a href="${esc(localHref(pick(item.url, lang), lang))}"><div class="update-entry-meta"><time datetime="${item.date}">${esc(new Intl.DateTimeFormat({en:'en-GB',pl:'pl-PL',ja:'ja-JP'}[lang], {dateStyle:'long',timeZone:'UTC'}).format(new Date(item.date)))}</time><span>${esc(pick(item.category, lang))}</span></div><h3>${esc(pick(item.title, lang))}</h3>${updateImage(item.image, lang)}<p>${esc(pick(item.summary, lang))}</p><span class="update-entry-open">${esc(updateCopy[lang].open)} →</span></a></article>`).join('\n');
 }
 
 function updateImage(image, lang) {
@@ -188,6 +188,12 @@ function transform(html, file, lang) {
   });
   doc.querySelectorAll('[srcset]').forEach(n => n.setAttribute('srcset',n.getAttribute('srcset').replace(/(^|,\s*)(assets\/)/g,'$1/$2')));
   doc.querySelectorAll('[style]').forEach(n => n.setAttribute('style',n.getAttribute('style').replace(/url\((["']?)(assets\/)/g,'url($1/$2')));
+  if (file === 'updates.html') {
+    const photo = updates.find(item => item.image)?.image;
+    if (photo) doc.querySelectorAll('meta[property="og:image"], meta[name="twitter:image"]').forEach(node => {
+      node.content = new URL(photo.src, 'https://mazur.jp/').href;
+    });
+  }
   polishAccessibility(doc,lang);
   optimiseImages(doc);
   doc.querySelectorAll('meta[property="og:image"], meta[name="twitter:image"]').forEach(n => n.content = new URL(n.content,'https://mazur.jp/').href);
