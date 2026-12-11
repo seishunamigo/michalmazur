@@ -11108,3 +11108,45 @@ dd {
     grid-template-columns: 36px minmax(0, 1fr) 36px;
   }
 }
+
+.site-header.is-scrolled .brand-mark img {
+  filter: grayscale(1) contrast(1.65) brightness(.72);
+}
+.update-entry img.portrait-update {
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 320px;
+  margin-inline: auto;
+  object-fit: contain;
+}
+.mobile-menu-toggle, .site-header .mobile-nav-extra { display: none; }
+.page-contents {
+  margin: 1rem 0;
+  color: var(--ink);
+  background: var(--paper);
+  border: 1px solid var(--line, #ded7ca);
+  padding: .65rem 1rem;
+  width: fit-content;
+  max-width: 100%;
+}
+.page-contents summary { font-weight: 700; cursor: pointer; }
+.page-contents a { display: block; padding: .4rem 0; }
+@media (max-width: 720px) {
+  .site-header.has-mobile-menu { flex-wrap: nowrap; }
+  .site-header.has-mobile-menu .nav { display: none; }
+  .site-header.has-mobile-menu.menu-open .nav {
+    display: grid; position: absolute; top: 100%; inset-inline: 0;
+    grid-template-columns: 1fr; gap: 0; padding: .5rem 1rem;
+    max-height: 70vh; overflow: auto; background: var(--paper); color: var(--ink);
+    box-shadow: 0 8px 16px #0002;
+  }
+  .site-header.menu-open .nav a { display: block; padding: .7rem; text-align: start; }
+  .mobile-menu-toggle {
+    display: block; border: 1px solid currentColor; background: transparent;
+    color: inherit; padding: .45rem; font: inherit; font-weight: 700; cursor: pointer;
+  }
+  .site-header.has-mobile-menu .header-tools { display: flex; align-items: center; gap: 5px; }
+  .site-header.has-mobile-menu .brand [data-person-name] { display: none; }
+  body:has(.site-header.has-mobile-menu) .stamp-rally-launcher-shell { display: none; }
+}

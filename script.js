@@ -3178,6 +3178,7 @@ document.querySelectorAll("[data-portfolio-chapter-nav]").forEach((chapterNaviga
     if (item.image) {
       const image = document.createElement("img");
       image.className = "update-entry-image";
+      image.classList.toggle("portrait-update", item.image.height > item.image.width);
       image.src = item.image.src;
       image.width = item.image.width;
       image.height = item.image.height;
@@ -3623,7 +3624,10 @@ document.fonts?.ready?.then(syncHeaderHeight);
   const headerLauncher = document.createElement("button");
   headerLauncher.className = "stamp-rally-header-launcher";
   headerLauncher.type = "button";
-  headerLauncher.hidden = true;
+  const mobilePassport = matchMedia("(max-width: 720px)");
+  const syncPassportLauncher = () => { headerLauncher.hidden = !mobilePassport.matches && !state.launcherMinimized; };
+  mobilePassport.addEventListener("change", syncPassportLauncher);
+  syncPassportLauncher();
   headerLauncher.innerHTML = `<span aria-hidden="true">印</span><b data-passport-header-count>0/7</b>`;
   if (languageSwitch) {
     languageSwitch.before(headerTools);
@@ -3664,7 +3668,7 @@ document.fonts?.ready?.then(syncHeaderHeight);
   const setMinimized = (minimized) => {
     state.launcherMinimized = minimized;
     root.classList.toggle("is-minimized", minimized);
-    headerLauncher.hidden = !minimized;
+    syncPassportLauncher();
     save();
   };
 
@@ -3759,7 +3763,7 @@ document.fonts?.ready?.then(syncHeaderHeight);
     renderReward(copy);
     root.classList.toggle("is-complete", isComplete());
     root.classList.toggle("is-minimized", Boolean(state.launcherMinimized));
-    headerLauncher.hidden = !state.launcherMinimized;
+    syncPassportLauncher();
   };
 
   const unlock = (id, options = {}) => {
@@ -3835,4 +3839,74 @@ document.fonts?.ready?.then(syncHeaderHeight);
 
   window.identityStampRally = { unlock, open: () => setOpen(true) };
   render();
+})();
+
+(() => {
+  const lang = document.documentElement.lang;
+  const copy = {
+    en: ['Menu', 'On this page', 'Bio', 'What’s new', 'Teaching materials', 'Contact'],
+    pl: ['Menu', 'Na tej stronie', 'Bio', 'Co nowego', 'Materiały dydaktyczne', 'Kontakt'],
+    ja: ['メニュー', 'このページの目次', '略歴', '最新情報', '授業資料', 'お問い合わせ']
+  }[lang] || [];
+  const nav = header?.querySelector('.nav');
+  const tools = header?.querySelector('.header-tools');
+  const mobile = matchMedia('(max-width: 720px)');
+  if (nav && tools) {
+    const toggle = document.createElement('button');
+    toggle.className = 'mobile-menu-toggle';
+    toggle.type = 'button';
+    toggle.textContent = copy[0];
+    nav.id = 'site-navigation';
+    toggle.setAttribute('aria-controls', nav.id);
+    tools.append(toggle);
+    header.classList.add('has-mobile-menu');
+    for (const [key, path, label] of [['[data-i18n="navBio"]','/#bio',copy[2]], ['.nav-updates-link','/updates.html',copy[3]]]) {
+      if (nav.querySelector(key)) continue;
+      const link = document.createElement('a');
+      link.className = 'mobile-nav-extra';
+      link.href = portfolioHref(path);
+      link.textContent = label;
+      nav.querySelector(key.startsWith('[') ? '[data-i18n="navResearch"]' : '[data-i18n="navContact"]')?.before(link);
+    }
+    const setMenu = open => {
+      header.classList.toggle('menu-open', open);
+      toggle.setAttribute('aria-expanded', String(open));
+    };
+    setMenu(false);
+    toggle.onclick = () => setMenu(!header.classList.contains('menu-open'));
+    nav.addEventListener('click', () => setMenu(false));
+    document.addEventListener('click', e => {
+      if (!nav.contains(e.target) && !toggle.contains(e.target)) setMenu(false);
+    });
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape' && header.classList.contains('menu-open')) {
+        setMenu(false);
+        toggle.focus();
+      }
+    });
+    mobile.addEventListener('change', () => setMenu(false));
+    syncHeaderHeight();
+  }
+  const intro = document.querySelector('.service-hero-actions, .achievements-hero [data-i18n="achievementsDeck"]');
+  const chapters = document.querySelector('.portfolio-chapter-links');
+  if (!intro || !chapters) return;
+  const toc = document.createElement('details');
+  toc.className = 'page-contents';
+  const summary = document.createElement('summary');
+  summary.textContent = copy[1];
+  toc.append(summary);
+  const add = (url, label) => {
+    const link = document.createElement('a');
+    link.href = url;
+    link.textContent = label;
+    toc.append(link);
+  };
+  chapters.querySelectorAll('a').forEach(a => add(a.href, a.querySelector('span')?.textContent || a.textContent));
+  if (document.querySelector('.service-hero-actions')) {
+    add('#apu-prefd-spring-2026-' + lang, 'Foundations of Teaching & Learning (Pre-FD)');
+    add('#teaching-materials', copy[4]);
+    add(portfolioHref('/#contact'), copy[5]);
+  }
+  intro.after(toc);
+  toc.addEventListener('click', e => { if (e.target.closest('a')) toc.open = false; });
 })();
