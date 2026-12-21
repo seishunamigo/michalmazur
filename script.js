@@ -3015,6 +3015,13 @@ document.querySelectorAll("[data-writing-gamebook]").forEach((gamebook) => {
   render();
 });
 
+// Links to the collapsed format comparison open it before the page scrolls there.
+document.addEventListener("click", (event) => {
+  const link = event.target.closest?.('a[href^="#format-table-"]');
+  const target = link && document.querySelector(link.getAttribute("href"));
+  target?.closest("details")?.setAttribute("open", "");
+});
+
 document.querySelectorAll("[data-portfolio-chapter-nav]").forEach((chapterNavigation) => {
   const chapterLinks = [...chapterNavigation.querySelectorAll("[data-portfolio-chapter-link]")];
   let activeChapter = "";

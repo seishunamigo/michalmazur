@@ -11370,3 +11370,26 @@ html:not(.passport-ready) .stamp-rally-launcher-shell {
   background: var(--surface);
   border: 1px solid var(--line);
 }
+
+/* Workshops page: the detailed format comparison is folded away until needed. */
+.format-compare {
+  margin: 8px 0 28px;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+
+.format-compare > summary {
+  padding: 16px 0;
+  color: var(--teal-deep);
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.format-compare > summary:hover,
+.format-compare > summary:focus-visible {
+  color: var(--red);
+}
+
+.format-compare[open] > summary {
+  margin-bottom: 8px;
+}
