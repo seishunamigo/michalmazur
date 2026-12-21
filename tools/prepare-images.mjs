@@ -16,7 +16,11 @@ for (const file of Object.keys(pages)) {
 const manifest = {};
 for (const src of [...paths].sort()) {
   const file = resolve(root, '.' + src);
-  const { width, height } = await sharp(file).metadata();
+  // Phone photos often store their rotation in EXIF: measure and resize them upright.
+  const meta = await sharp(file).metadata();
+  const sideways = (meta.orientation ?? 1) >= 5;
+  const width = sideways ? meta.height : meta.width;
+  const height = sideways ? meta.width : meta.height;
   const entry = manifest[src] = { width, height };
   // Keep text-heavy posters and scans in their original format and resolution.
   const photo = !/event-artifacts|teaching-materials|story\//.test(src);
@@ -29,7 +33,7 @@ for (const src of [...paths].sort()) {
     const output = resolve(root, '.' + dest);
     mkdirSync(dirname(output), { recursive: true });
     if (!existsSync(output) || statSync(file).mtimeMs > statSync(output).mtimeMs) {
-      await sharp(file).resize({ width: w, withoutEnlargement: true }).webp({ quality: 84, effort: 5 }).toFile(output);
+      await sharp(file).rotate().resize({ width: w, withoutEnlargement: true }).webp({ quality: 84, effort: 5 }).toFile(output);
     }
     variants.push({ src: dest, width: w });
   }

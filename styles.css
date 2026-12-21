@@ -11393,3 +11393,45 @@ html:not(.passport-ready) .stamp-rally-launcher-shell {
 .format-compare[open] > summary {
   margin-bottom: 8px;
 }
+
+/* Writing page, interactive Tokyo Game Show story: an upright photo beside the story,
+   in its own 3:4 shape, instead of a tall strip that crops it. */
+.writing-gamebook-visual img {
+  object-position: center 28%;
+}
+
+@media (min-width: 861px) {
+  .writing-gamebook-shell {
+    align-items: start;
+  }
+
+  .writing-gamebook-visual {
+    min-height: 0;
+    aspect-ratio: 3 / 4;
+  }
+}
+
+/* Writing page, press interviews: six equal 4:3 photographs instead of two
+   full-width features that each took a whole screen. */
+.writing-press-interviews-grid .writing-press-interview,
+.writing-press-interviews-grid .writing-press-interview--feature {
+  grid-column: auto;
+  min-height: 0;
+  aspect-ratio: 4 / 3;
+}
+
+/* Writing page, field notes: the photographs now live on the Tokyo Game Show page,
+   so the link sits under the description instead of in an empty second column. */
+.writing-field-notes:not(:has(.writing-field-notes-grid)) {
+  grid-template-columns: minmax(0, 1fr);
+  gap: 20px;
+}
+
+.writing-field-notes:not(:has(.writing-field-notes-grid)) .writing-field-notes-heading h2,
+.writing-field-notes:not(:has(.writing-field-notes-grid)) .writing-field-notes-heading > p:last-child {
+  max-width: 640px;
+}
+
+.writing-field-notes > [data-topic-link] {
+  margin: 0;
+}
