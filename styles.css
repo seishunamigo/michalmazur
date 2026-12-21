@@ -11152,3 +11152,25 @@ dd {
 }
 
 .update-entry[id] { scroll-margin-top: calc(var(--site-header-height, 80px) + 1rem); }
+
+.konbini:not([hidden]) {
+  display: grid;
+  grid-template-columns: 32% minmax(0, 1fr);
+  gap: clamp(24px, 5vw, 64px);
+  max-width: 980px;
+  margin: auto;
+  padding: 48px 0;
+  border-bottom: 1px solid var(--line);
+  align-items: start;
+}
+.konbini img { width: 100%; height: auto; box-shadow: var(--shadow); }
+.konbini h2 { font: 500 clamp(1.9rem, 3.4vw, 2.8rem)/1.2 Georgia, serif; margin: .35em 0; text-wrap: balance; }
+.konbini small { color: var(--muted); }
+.konbini blockquote { margin: 12px 0 0; padding-left: 20px; border-left: 3px solid var(--gold); }
+.konbini blockquote p { font: 1.16rem/1.65 Georgia, serif; color: var(--ink); margin: 0 0 .8em; }
+.konbini summary { cursor: pointer; color: var(--teal-deep); font-weight: 700; padding: 10px 0; }
+.konbini details[open] summary span:first-child, .konbini details:not([open]) summary span:last-child { display: none; }
+@media (max-width: 700px) {
+  .konbini:not([hidden]) { grid-template-columns: minmax(0, 1fr); }
+  .konbini img { width: min(60%, 230px); justify-self: center; }
+}
