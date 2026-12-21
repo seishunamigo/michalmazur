@@ -1304,6 +1304,9 @@ updatePsxExtremeStats();
 const syncHeader = () => {
   const usesPaperHeader = header?.classList.contains("essay-header");
   header?.classList.toggle("is-scrolled", usesPaperHeader || window.scrollY > 24);
+  // The floating Passport button appears once the visitor has scrolled past the opening screen.
+  const maxScroll = document.documentElement.scrollHeight - window.innerHeight;
+  document.documentElement.classList.toggle("passport-ready", window.scrollY > Math.min(window.innerHeight * 0.6, maxScroll - 40));
 };
 
 const syncHeaderHeight = () => {
@@ -3187,7 +3190,10 @@ document.querySelectorAll("[data-portfolio-chapter-nav]").forEach((chapterNaviga
     }
 
     const title = document.createElement("h3");
+    title.id = `post-${item.id}-title`;
     title.textContent = localText(item.title, lang);
+    // Screen readers announce the card link by its title, not the whole card text.
+    link.setAttribute("aria-labelledby", title.id);
     const summary = document.createElement("p");
     summary.textContent = compact
       ? localText(item.short, lang) || shortSummary(localText(item.summary, lang), lang)
@@ -3200,6 +3206,8 @@ document.querySelectorAll("[data-portfolio-chapter-nav]").forEach((chapterNaviga
       const image = document.createElement("img");
       image.className = "update-entry-image";
       image.classList.toggle("portrait-update", item.image.height > item.image.width);
+      // Slides and posters with text can ask to be shown whole: image: { fit: "contain" }.
+      image.classList.toggle("is-contain", item.image.fit === "contain");
       image.src = item.image.src;
       image.width = item.image.width;
       image.height = item.image.height;

@@ -35,6 +35,7 @@ window.identitySiteUpdates = {
       date: "2026-11-14",
       image: {
         src: "/assets/event-artifacts/unitar-yaapp-2026.jpg",
+        fit: "contain", // a slide: show it whole on the homepage instead of cropping
         width: 1514,
         height: 680,
         alt: {

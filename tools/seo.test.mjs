@@ -108,7 +108,7 @@ test('reading order, skip links and responsive photos are available in static HT
   for (const prefix of ['', 'pl/', 'ja/']) {
     const doc = document(prefix+'index.html');
     const sections = [...doc.querySelector('main').children];
-    assert.ok(sections.indexOf(doc.querySelector('.start-here')) < sections.indexOf(doc.querySelector('[data-updates-module]')));
+    assert.ok(sections.indexOf(doc.querySelector('[data-updates-module]')) < sections.indexOf(doc.querySelector('.start-here')), 'recent updates come before the three routes');
     assert.equal(doc.querySelector('.hero-image').getAttribute('fetchpriority'),'high');
   }
 });

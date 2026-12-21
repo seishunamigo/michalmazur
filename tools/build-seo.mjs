@@ -39,12 +39,12 @@ function shortSummary(text, lang, max = 2) {
 }
 
 function updateEntries(lang, items, compact = false) {
-  return items.map(item => `<article class="update-entry" id="post-${esc(item.id)}"><a href="${esc(localHref(pick(item.url, lang), lang))}"><div class="update-entry-meta"><time datetime="${item.date}">${esc(new Intl.DateTimeFormat({en:'en-GB',pl:'pl-PL',ja:'ja-JP'}[lang], {dateStyle:'long',timeZone:'UTC'}).format(new Date(item.date)))}</time><span>${esc(pick(item.category, lang))}</span></div><h3>${esc(pick(item.title, lang))}</h3>${updateImage(item.image, lang)}<p>${esc(compact ? (item.short ? pick(item.short, lang) : shortSummary(pick(item.summary, lang), lang)) : pick(item.summary, lang))}</p><span class="update-entry-open">${esc(updateCopy[lang].open)} →</span></a></article>`).join('\n');
+  return items.map(item => `<article class="update-entry" id="post-${esc(item.id)}"><a href="${esc(localHref(pick(item.url, lang), lang))}" aria-labelledby="post-${esc(item.id)}-title"><div class="update-entry-meta"><time datetime="${item.date}">${esc(new Intl.DateTimeFormat({en:'en-GB',pl:'pl-PL',ja:'ja-JP'}[lang], {dateStyle:'long',timeZone:'UTC'}).format(new Date(item.date)))}</time><span>${esc(pick(item.category, lang))}</span></div><h3 id="post-${esc(item.id)}-title">${esc(pick(item.title, lang))}</h3>${updateImage(item.image, lang)}<p>${esc(compact ? (item.short ? pick(item.short, lang) : shortSummary(pick(item.summary, lang), lang)) : pick(item.summary, lang))}</p><span class="update-entry-open">${esc(updateCopy[lang].open)} →</span></a></article>`).join('\n');
 }
 
 function updateImage(image, lang) {
   if (!image) return '';
-  const img = `<img class="update-entry-image" src="${esc(image.src)}" width="${esc(image.width)}" height="${esc(image.height)}" alt="${esc(pick(image.alt, lang))}" loading="lazy" decoding="async">`;
+  const img = `<img class="update-entry-image${image.fit === 'contain' ? ' is-contain' : ''}" src="${esc(image.src)}" width="${esc(image.width)}" height="${esc(image.height)}" alt="${esc(pick(image.alt, lang))}" loading="lazy" decoding="async">`;
   return image.credit
     ? `<figure class="update-entry-figure">${img}<figcaption>${esc(pick(image.credit, lang))}</figcaption></figure>`
     : img;
@@ -225,11 +225,18 @@ function transform(html, file, lang) {
   });
   doc.querySelectorAll('link[data-seo-layout]').forEach(n => n.remove());
   doc.head.insertAdjacentHTML('beforeend','<link data-seo-layout rel="stylesheet" href="/seo-layout.css?v=2">');
-  doc.querySelectorAll('script[src*="script.js"]').forEach(n => {
-    n.src = doc.querySelector("[data-updates-list]") ? "/script.js?v=133" : doc.querySelector('[data-i18n="workshopHeroBrief"]') ? '/script.js?v=130'
-      : doc.querySelector('[data-updates-module], [data-updates-archive]') ? '/script.js?v=129'
-      : doc.querySelector('[data-i18n="essayBody"], [data-i18n="essayPageDeck"]') ? '/script.js?v=127' : '/script.js?v=124';
-  });
+  if (['index.html', 'essay-games-culture-intercultural-learning.html', 'workshops.html', 'apu-pre-fd.html', 'tokyo-game-show-reporting.html'].includes(file)) {
+    for (const [selector, attr, url] of [
+      ['link[href^="/styles.css?"]', 'href', '/styles.css?v=134'],
+      ['script[src^="/script.js?"]', 'src', '/script.js?v=134'],
+      ['script[src^="/updates.js?"]', 'src', '/updates.js?v=134']
+    ]) doc.querySelectorAll(selector).forEach(node => node.setAttribute(attr, url));
+  }
+  if (['apu-pre-fd.html','tokyo-game-show-reporting.html'].includes(file)) {
+    doc.querySelectorAll('meta[property="og:image"], meta[name="twitter:image"]').forEach(node => {
+      node.content = 'https://mazur.jp/assets/apu-campus-spring.jpg';
+    });
+  }
   // Localized documents contain only their language. The English source retains
   // all editorial panels for rebuilding; language links navigate between files.
   if (lang !== 'en') doc.querySelectorAll('[data-lang-panel]').forEach(n => {
