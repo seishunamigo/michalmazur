@@ -1,0 +1,25 @@
+# GitHub Pages (Jekyll) settings for mazur.jp.
+# Files listed here stay in the repository but are not published on the website.
+# Keep robots.txt, sitemap.xml, CNAME, the HTML pages, assets/ and output/pdf/ published.
+exclude:
+  # Working notes and repository documentation
+  - README.md
+  - SHARE-TEXT.md
+  - SITE-INVENTORY.md
+  - online_identity_coherence_plan.md
+  - source-notes.md
+  # Backend code for the Passport and visitor book (deployed to Supabase, not to the site)
+  - supabase
+  - supabase-traces-setup.sql
+  # Build and test tooling
+  - tools
+  - package.json
+  - package-lock.json
+  - node_modules
+  # Local working folders
+  - tmp
+  - test-results
+  - github-site
+  - github-site-upload
+  - backpack-whale-run
+  - brand-discovery
