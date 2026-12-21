@@ -2,9 +2,9 @@
   color-scheme: light;
   --ink: #182020;
   --muted: #60706d;
-  --paper: #fbf7ef;
-  --surface: #fffdf8;
-  --line: #ded7ca;
+  --paper: #fcfaf5;
+  --surface: #ffffff;
+  --line: #d6ccba;
   --teal: #1d6d6a;
   --teal-deep: #0f3f42;
   --red: #a33d35;
@@ -69,7 +69,7 @@ a {
 }
 
 .site-header.is-scrolled {
-  background: rgba(251, 247, 239, 0.94);
+  background: rgba(252, 250, 245, 0.94);
   border-bottom: 1px solid rgba(222, 215, 202, 0.9);
   color: var(--ink);
   backdrop-filter: blur(14px);
@@ -450,7 +450,7 @@ html[lang="ja"] .hero h1[data-person-name-headline] {
   inset: 0;
   content: "";
   pointer-events: none;
-  background: linear-gradient(90deg, var(--paper) 0%, rgba(251, 247, 239, 0) 20%, rgba(251, 247, 239, 0) 70%, var(--paper) 100%);
+  background: linear-gradient(90deg, var(--paper) 0%, rgba(252, 250, 245, 0) 20%, rgba(252, 250, 245, 0) 70%, var(--paper) 100%);
 }
 
 .research-field-photo {
@@ -963,8 +963,8 @@ html[lang="ja"] .hero h1[data-person-name-headline] {
 .offer-list li {
   min-height: 48px;
   padding: 13px 14px;
-  background: rgba(255, 253, 248, 0.12);
-  border: 1px solid rgba(255, 253, 248, 0.28);
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.28);
   font-weight: 800;
 }
 
@@ -3356,7 +3356,7 @@ dd {
 }
 
 .comix-demo-reading {
-  background: #fffdf8;
+  background: var(--surface);
   border-right: 1px solid var(--line);
   border-left: 1px solid var(--line);
 }
@@ -5242,7 +5242,7 @@ dd {
 
 .research-publications-list-inner {
   padding: 0 20px;
-  background: #fffdf8;
+  background: var(--surface);
 }
 
 .research-publication-entry {
@@ -6470,7 +6470,7 @@ dd {
 .achievement-guide {
   margin-bottom: 72px;
   border: 1px solid var(--line);
-  background: #fbf7ef;
+  background: var(--paper);
 }
 
 .achievement-guide-intro {
@@ -7204,7 +7204,7 @@ dd {
   margin: 0 calc((100vw - min(var(--max), calc(100vw - 40px))) / -2);
   border-top: 1px solid var(--line);
   border-bottom: 1px solid var(--line);
-  background: rgba(251, 247, 239, 0.96);
+  background: rgba(252, 250, 245, 0.96);
   box-shadow: 0 10px 26px rgba(24, 32, 32, 0.06);
   backdrop-filter: blur(14px);
 }
@@ -7650,7 +7650,7 @@ dd {
 .workshop-problem-list span {
   padding: 12px 13px;
   border-left: 2px solid var(--gold);
-  background: rgba(255, 253, 248, 0.56);
+  background: rgba(255, 255, 255, 0.56);
   color: var(--teal-deep);
   font-size: 0.84rem;
   font-weight: 700;
@@ -7935,7 +7935,7 @@ dd {
 
 .service-list li {
   padding-top: 12px;
-  border-top: 1px solid rgba(255, 253, 248, 0.22);
+  border-top: 1px solid rgba(255, 255, 255, 0.22);
   color: rgba(255, 255, 255, 0.82);
 }
 
@@ -8378,7 +8378,7 @@ dd {
 
 .design-studio-controls {
   padding: 26px;
-  background: rgba(255, 253, 248, 0.74);
+  background: rgba(255, 255, 255, 0.74);
 }
 
 .design-studio-controls-heading {
@@ -8392,7 +8392,7 @@ dd {
   align-self: start;
   padding: 9px 11px;
   color: var(--teal-deep);
-  background: #fffdf8;
+  background: var(--surface);
   border: 1px solid var(--teal-deep);
   cursor: pointer;
   font: inherit;
@@ -8429,7 +8429,7 @@ dd {
 .design-studio-lever {
   min-width: 0;
   padding: 12px;
-  background: #fffdf8;
+  background: var(--surface);
   border-top: 3px solid var(--gold);
 }
 
@@ -8468,7 +8468,7 @@ dd {
 
 .design-studio-output {
   padding: 28px;
-  background: #fffdf8;
+  background: var(--surface);
   border-color: var(--teal-deep);
 }
 
@@ -8784,7 +8784,7 @@ dd {
   margin: 0;
   padding: 4px;
   border: 2px dashed rgba(25, 65, 64, 0.68);
-  background: #fffdf8;
+  background: var(--surface);
   box-shadow: 3px 4px 0 rgba(25, 65, 64, 0.14);
   transform: rotate(3deg);
 }
@@ -11131,7 +11131,7 @@ dd {
   margin: 1rem 0;
   color: var(--ink);
   background: var(--paper);
-  border: 1px solid var(--line, #ded7ca);
+  border: 1px solid var(--line, #d6ccba);
   padding: .65rem 1rem;
   width: fit-content;
   max-width: 100%;
@@ -11516,4 +11516,58 @@ html:not(.passport-ready) .stamp-rally-launcher-shell {
 .not-found-links a:hover,
 .not-found-links a:focus-visible {
   color: var(--red);
+}
+
+/* Phones: rows of cards scroll sideways instead of stacking into very long pages.
+   Each card takes most of the screen, so the edge of the next one shows that the row can be swiped. */
+@media (max-width: 720px) {
+  main .latest-updates-list,
+  main .teaching-scope-grid,
+  main .course-record-grid,
+  main .teaching-materials-grid,
+  main .workshop-evidence-grid,
+  main .writing-key-grid,
+  main .writing-press-interviews-grid,
+  main .video-grid,
+  main .media-grid.achievement-grid,
+  main .research-map-grid {
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: 85%;
+    grid-template-columns: none;
+    gap: 12px;
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    scroll-snap-type: x mandatory;
+    scroll-padding-inline: 2px;
+    padding: 2px 2px 12px;
+    scrollbar-width: thin;
+  }
+
+  main .latest-updates-list > *,
+  main .teaching-scope-grid > *,
+  main .course-record-grid > *,
+  main .teaching-materials-grid > *,
+  main .workshop-evidence-grid > *,
+  main .writing-key-grid > *,
+  main .writing-press-interviews-grid > *,
+  main .video-grid > *,
+  main .media-grid.achievement-grid > *,
+  main .research-map-grid > * {
+    grid-column: auto;
+    grid-row: auto;
+    min-width: 0;
+    scroll-snap-align: start;
+  }
+
+  /* The news row keeps a light frame around each card instead of the desktop column rules. */
+  main .latest-updates-list {
+    border: 0;
+  }
+
+  main .latest-updates-list .update-entry,
+  main .latest-updates-list .update-entry + .update-entry {
+    border: 1px solid var(--line);
+    border-left: 1px solid var(--line);
+  }
 }
