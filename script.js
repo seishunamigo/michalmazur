@@ -389,6 +389,7 @@ const translations = {
     contactWorkshop: "See teaching formats",
     contactEmail: "Start a conversation",
     contactLinkedIn: "Connect on LinkedIn",
+    cvLink: "Academic CV (PDF)",
     downloadBrief: "Download workshop brief (PDF)",
     contactProfilesEyebrow: "Useful addresses",
     contactProfilesTitle: "Formal profiles, research records, and public work.",
@@ -788,6 +789,7 @@ const translations = {
     contactWorkshop: "Zobacz formaty dydaktyczne",
     contactEmail: "Zacznijmy rozmowę",
     contactLinkedIn: "Połącz się przez LinkedIn",
+    cvLink: "CV naukowe (PDF, EN)",
     downloadBrief: "Pobierz opis warsztatów (PDF, EN)",
     contactProfilesEyebrow: "Przydatne adresy",
     contactProfilesTitle: "Profile formalne, dorobek badawczy i praca publiczna.",
@@ -1148,6 +1150,7 @@ translations.ja = {
   contactWorkshop: "教育の形式を見る",
   contactEmail: "まずは相談する",
   contactLinkedIn: "LinkedInでつながる",
+  cvLink: "英文CV（PDF）",
   downloadBrief: "ワークショップ概要をダウンロード（英語PDF）",
   contactProfilesEyebrow: "関連リンク",
   contactProfilesTitle: "所属、研究、発信を確認できる公式リンク。",
@@ -3145,8 +3148,23 @@ document.querySelectorAll("[data-portfolio-chapter-nav]").forEach((chapterNaviga
     day: "numeric",
   }).format(parseDate(value));
   const isNew = (item) => item.newUntil && parseDate(item.newUntil).getTime() >= Date.now();
+  // Homepage cards show the first two sentences; the archive keeps the full text.
+  // An update can set its own homepage text with a `short` field ({ en, pl, ja }).
+  const shortSummary = (text, lang, max = 2) => {
+    if (lang === "ja") return text.split(/(?<=[。！？])/).slice(0, max).join("").trim();
+    const boundary = /([.!?])([”’"»)]?)\s+(?=[A-ZĄĆĘŁŃÓŚŹŻ0-9“„‘"«(])/gu;
+    let count = 0;
+    let match;
+    while ((match = boundary.exec(text))) {
+      const before = text.slice(0, match.index);
+      if (match[1] === "." && (/(?:^|\D)\d{1,3}$/.test(before) || /\b(?:np|m\.in|dr|prof|ok|tzw|ul|nr|st|mr|ms|mrs|vs|e\.g|i\.e)$/i.test(before))) continue;
+      count += 1;
+      if (count === max) return text.slice(0, match.index + match[1].length + match[2].length);
+    }
+    return text;
+  };
 
-  const makeEntry = (item, lang) => {
+  const makeEntry = (item, lang, compact = false) => {
     const article = document.createElement("article");
     article.className = "update-entry";
     article.id = "post-" + item.id;
@@ -3171,7 +3189,9 @@ document.querySelectorAll("[data-portfolio-chapter-nav]").forEach((chapterNaviga
     const title = document.createElement("h3");
     title.textContent = localText(item.title, lang);
     const summary = document.createElement("p");
-    summary.textContent = localText(item.summary, lang);
+    summary.textContent = compact
+      ? localText(item.short, lang) || shortSummary(localText(item.summary, lang), lang)
+      : localText(item.summary, lang);
     const open = document.createElement("span");
     open.className = "update-entry-open";
     open.textContent = `${localText(item.linkLabel || {}, lang) || copy[lang].open} →`;
@@ -3216,7 +3236,7 @@ document.querySelectorAll("[data-portfolio-chapter-nav]").forEach((chapterNaviga
     latestModules.forEach((module) => {
       const list = module.querySelector("[data-updates-list]");
       const limit = Math.max(1, Number(list?.dataset.updatesLimit) || 3);
-      list?.replaceChildren(...updates.slice(0, limit).map((item) => makeEntry(item, lang)));
+      list?.replaceChildren(...updates.slice(0, limit).map((item) => makeEntry(item, lang, true)));
       module.hidden = updates.length === 0;
     });
 

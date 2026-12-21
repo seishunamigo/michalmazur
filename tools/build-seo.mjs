@@ -23,8 +23,23 @@ const pick = (value, lang) => typeof value === 'string' ? value : value[lang] ||
 const sources = Object.fromEntries(Object.keys(pages).filter(f => !['apu-pre-fd.html', 'tokyo-game-show-reporting.html'].includes(f)).map(f => [f, read(f)]));
 const imageManifest = JSON.parse(read('tools/image-manifest.json'));
 
-function updateEntries(lang, items) {
-  return items.map(item => `<article class="update-entry" id="post-${esc(item.id)}"><a href="${esc(localHref(pick(item.url, lang), lang))}"><div class="update-entry-meta"><time datetime="${item.date}">${esc(new Intl.DateTimeFormat({en:'en-GB',pl:'pl-PL',ja:'ja-JP'}[lang], {dateStyle:'long',timeZone:'UTC'}).format(new Date(item.date)))}</time><span>${esc(pick(item.category, lang))}</span></div><h3>${esc(pick(item.title, lang))}</h3>${updateImage(item.image, lang)}<p>${esc(pick(item.summary, lang))}</p><span class="update-entry-open">${esc(updateCopy[lang].open)} →</span></a></article>`).join('\n');
+// Same rule as shortSummary in script.js: homepage cards show the first two sentences.
+function shortSummary(text, lang, max = 2) {
+  if (lang === 'ja') return text.split(/(?<=[。！？])/).slice(0, max).join('').trim();
+  const boundary = /([.!?])([”’"»)]?)\s+(?=[A-ZĄĆĘŁŃÓŚŹŻ0-9“„‘"«(])/gu;
+  let count = 0;
+  let match;
+  while ((match = boundary.exec(text))) {
+    const before = text.slice(0, match.index);
+    if (match[1] === '.' && (/(?:^|\D)\d{1,3}$/.test(before) || /\b(?:np|m\.in|dr|prof|ok|tzw|ul|nr|st|mr|ms|mrs|vs|e\.g|i\.e)$/i.test(before))) continue;
+    count += 1;
+    if (count === max) return text.slice(0, match.index + match[1].length + match[2].length);
+  }
+  return text;
+}
+
+function updateEntries(lang, items, compact = false) {
+  return items.map(item => `<article class="update-entry" id="post-${esc(item.id)}"><a href="${esc(localHref(pick(item.url, lang), lang))}"><div class="update-entry-meta"><time datetime="${item.date}">${esc(new Intl.DateTimeFormat({en:'en-GB',pl:'pl-PL',ja:'ja-JP'}[lang], {dateStyle:'long',timeZone:'UTC'}).format(new Date(item.date)))}</time><span>${esc(pick(item.category, lang))}</span></div><h3>${esc(pick(item.title, lang))}</h3>${updateImage(item.image, lang)}<p>${esc(compact ? (item.short ? pick(item.short, lang) : shortSummary(pick(item.summary, lang), lang)) : pick(item.summary, lang))}</p><span class="update-entry-open">${esc(updateCopy[lang].open)} →</span></a></article>`).join('\n');
 }
 
 function updateImage(image, lang) {
@@ -43,7 +58,7 @@ function renderUpdates(doc, lang) {
   doc.querySelectorAll('[data-updates-module]').forEach(module => {
     module.removeAttribute('hidden');
     const list = module.querySelector('[data-updates-list]');
-    list.innerHTML = updateEntries(lang, updates.slice(0, Number(list.dataset.updatesLimit) || 3));
+    list.innerHTML = updateEntries(lang, updates.slice(0, Number(list.dataset.updatesLimit) || 3), true);
   });
   const archive = doc.querySelector('[data-updates-archive]');
   if (archive) {
@@ -211,7 +226,7 @@ function transform(html, file, lang) {
   doc.querySelectorAll('link[data-seo-layout]').forEach(n => n.remove());
   doc.head.insertAdjacentHTML('beforeend','<link data-seo-layout rel="stylesheet" href="/seo-layout.css?v=2">');
   doc.querySelectorAll('script[src*="script.js"]').forEach(n => {
-    n.src = doc.querySelector('[data-i18n="workshopHeroBrief"]') ? '/script.js?v=130'
+    n.src = doc.querySelector("[data-updates-list]") ? "/script.js?v=133" : doc.querySelector('[data-i18n="workshopHeroBrief"]') ? '/script.js?v=130'
       : doc.querySelector('[data-updates-module], [data-updates-archive]') ? '/script.js?v=129'
       : doc.querySelector('[data-i18n="essayBody"], [data-i18n="essayPageDeck"]') ? '/script.js?v=127' : '/script.js?v=124';
   });

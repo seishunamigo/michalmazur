@@ -69,8 +69,7 @@ test('updates and homepage news exist without JavaScript', () => {
     assert.equal(home.querySelectorAll('[data-updates-list] .update-entry').length, Math.min(3, updates.length));
     assert.equal(home.querySelector('[data-updates-list] .update-entry a').getAttribute('href'), expectedHref);
     assert.ok(!home.querySelector('[data-updates-module]').hasAttribute('hidden'));
-    const shortcut = home.querySelector('.nav-updates-link');
-    assert.equal(shortcut.getAttribute('href'), '#latest-updates');
+    assert.ok(!home.querySelector('.nav .nav-updates-link'), 'homepage menu matches the other pages');
     assert.ok(home.querySelector('#latest-updates[data-updates-module]'));
     const image = updates[0].image;
     if (image) {
