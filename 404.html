@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en" data-page-language="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Page not found | Michal Maciej Mazur</title>
+    <meta name="robots" content="noindex">
+    <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="/styles.css?v=134">
+    <link data-seo-layout rel="stylesheet" href="/seo-layout.css?v=2">
+    <script>
+      // One 404 page serves every address: show it in the language of the address that was requested.
+      (function () {
+        var match = location.pathname.match(/^\/(pl|ja)(\/|$)/);
+        var lang = match ? match[1] : "en";
+        document.documentElement.lang = lang;
+        document.documentElement.dataset.pageLanguage = lang;
+      })();
+    </script>
+  </head>
+  <body><a class="skip-link" href="#top">Skip to content</a>
+    <header class="site-header essay-header" data-header="">
+      <a class="brand" href="/#top" aria-label="Michal Maciej Mazur home" data-person-home="">
+        <span class="brand-mark"><img sizes="64px" srcset="/assets/optimized/mazur-jp-postmark-gold-480.webp 480w, /assets/optimized/mazur-jp-postmark-gold-512.webp 512w" data-original-src="/assets/mazur-jp-postmark-gold.png" height="512" width="512" loading="eager" decoding="async" src="/assets/optimized/mazur-jp-postmark-gold-512.webp" alt="" aria-hidden="true"></span>
+        <span data-person-name="">Michal Maciej Mazur</span>
+      </a>
+      <nav class="nav" aria-label="Main navigation">
+        <a href="/workshops.html#teaching-portfolio" data-i18n="navTeaching">Teaching</a>
+        <a href="/writing.html#writing-portfolio" data-i18n="navWriting">Writing</a>
+        <a href="/research.html#research-portfolio" data-i18n="navResearch">Research</a>
+        <a href="/achievements.html" data-i18n="navAchievements">Public Record</a>
+        <a href="/#contact" data-i18n="navContact">Contact</a>
+      </nav>
+      <div class="language-switch" aria-label="Language"><a data-lang="en" href="/" hreflang="en" lang="en">EN</a><a data-lang="pl" href="/pl/" hreflang="pl" lang="pl">PL</a><a data-lang="ja" href="/ja/" hreflang="ja" lang="ja">JP</a></div>
+    </header>
+
+    <main tabindex="-1" class="updates-page" id="top">
+      <section class="updates-page-hero not-found" data-lang-panel="en" lang="en">
+        <p class="eyebrow">404 · Page not found</p>
+        <h1>This page is not here.</h1>
+        <p>The address may be mistyped, or the page may have moved when the site was reorganised. These are the main parts of the site:</p>
+        <ul class="not-found-links">
+          <li><a href="/">Homepage</a></li>
+          <li><a href="/workshops.html">Teaching</a></li>
+          <li><a href="/research.html">Research</a></li>
+          <li><a href="/writing.html">Writing</a></li>
+          <li><a href="/achievements.html">Public Record</a></li>
+          <li><a href="/updates.html">What’s new</a></li>
+          <li><a href="/#contact">Contact</a></li>
+        </ul>
+      </section>
+      <section class="updates-page-hero not-found" data-lang-panel="pl" lang="pl" hidden>
+        <p class="eyebrow">404 · Nie znaleziono strony</p>
+        <h1>Nie ma tu takiej strony.</h1>
+        <p>Adres mógł zostać źle wpisany albo strona zmieniła miejsce przy porządkowaniu serwisu. Oto główne części strony:</p>
+        <ul class="not-found-links">
+          <li><a href="/pl/">Strona główna</a></li>
+          <li><a href="/pl/workshops.html">Dydaktyka</a></li>
+          <li><a href="/pl/research.html">Badania</a></li>
+          <li><a href="/pl/writing.html">Teksty</a></li>
+          <li><a href="/pl/achievements.html">Dorobek</a></li>
+          <li><a href="/pl/updates.html">Co nowego</a></li>
+          <li><a href="/pl/#contact">Kontakt</a></li>
+        </ul>
+      </section>
+      <section class="updates-page-hero not-found" data-lang-panel="ja" lang="ja" hidden>
+        <p class="eyebrow">404 · ページが見つかりません</p>
+        <h1>お探しのページはここにはありません。</h1>
+        <p>アドレスが間違っているか、サイトの整理に伴ってページが移動した可能性があります。主なページはこちらです。</p>
+        <ul class="not-found-links">
+          <li><a href="/ja/">トップページ</a></li>
+          <li><a href="/ja/workshops.html">教育</a></li>
+          <li><a href="/ja/research.html">研究</a></li>
+          <li><a href="/ja/writing.html">執筆</a></li>
+          <li><a href="/ja/achievements.html">活動記録</a></li>
+          <li><a href="/ja/updates.html">新着情報</a></li>
+          <li><a href="/ja/#contact">お問い合わせ</a></li>
+        </ul>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© <span data-year=""></span> <span data-person-name="">Michal Maciej Mazur</span></p>
+      <a href="#top" data-i18n="backTop">Back to top</a>
+    </footer>
+    <script>
+      // Polish and Japanese visitors keep their language in the header links.
+      (function () {
+        var lang = document.documentElement.lang;
+        if (lang === "en") return;
+        document.querySelectorAll(".site-header .brand, .site-header .nav a").forEach(function (link) {
+          var href = link.getAttribute("href");
+          if (href.charAt(0) === "/" && !/^\/(pl|ja)(\/|$)/.test(href)) link.setAttribute("href", "/" + lang + href);
+        });
+      })();
+    </script>
+    <script src="/script.js?v=134"></script>
+  </body>
+</html>
