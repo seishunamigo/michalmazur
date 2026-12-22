@@ -11574,3 +11574,38 @@ html:not(.passport-ready) .stamp-rally-launcher-shell {
     border-left: 1px solid var(--line);
   }
 }
+
+/* Readable gold labels: small gold text on light backgrounds uses a deeper gold (at least 4.5:1 contrast);
+   the bright gold stays on dark sections, where it already reads well. */
+:root {
+  --gold-ink: #85601e;
+}
+
+.eyebrow,
+.workshop-menu-grid article > span {
+  color: var(--gold-ink);
+}
+
+.hero .eyebrow,
+.service-columns .eyebrow,
+.workshop-proof .eyebrow,
+.teaching-design-studio .eyebrow,
+.design-studio-brief .eyebrow,
+.workshop-start-steps .eyebrow {
+  color: var(--gold);
+}
+
+.teaching-design-studio .design-studio-output .eyebrow {
+  color: var(--gold-ink);
+}
+
+/* Homepage photo: the phone version is already a vertical crop around the clock tower. */
+.hero-picture {
+  display: contents;
+}
+
+@media (max-width: 600px) {
+  .hero-image-campus {
+    object-position: center 35%;
+  }
+}
