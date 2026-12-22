@@ -84,11 +84,11 @@ test('updates and homepage news exist without JavaScript', () => {
 });
 
 test('original quotations remain unchanged on existing pages', () => {
-  for (const file of Object.keys(pages).filter(f => !['apu-pre-fd.html','tokyo-game-show-reporting.html'].includes(f))) {
+  for (const file of Object.keys(pages)) {
     const old = parseHTML(execFileSync('git',['show',`origin/main:${file}`],{cwd:root,encoding:'utf8'})).document;
     const quotes = doc => [...doc.querySelectorAll('blockquote')].map(n=>n.textContent.replace(/\s+/g,' ').trim());
     const actual = quotes(document(file));
-    if (file === 'writing.html') actual.push(...quotes(document('tokyo-game-show-reporting.html')));
+
     assert.deepEqual(actual.sort(),quotes(old).sort(),file);
   }
 });

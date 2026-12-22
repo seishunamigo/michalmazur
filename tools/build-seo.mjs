@@ -252,3 +252,5 @@ for (const [file, config] of Object.entries(pages)) for (const lang of config.la
 const urls = Object.entries(pages).flatMap(([file,config]) => config.langs.map(lang => `  <url><loc>https://mazur.jp${pagePath(file,lang)}</loc></url>`));
 write('sitemap.xml',`<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.join('\n')}\n</urlset>\n`);
 console.log(`Built ${urls.length} static pages. Original language panels and quotations preserved.`);
+
+await import('./optimize.mjs');
