@@ -24,6 +24,7 @@ export const polishLabels = {
   'Watch interview about academic life in Hokkaido and PSX Extreme on YouTube': 'Obejrzyj wywiad o pracy akademickiej na Hokkaido i PSX Extreme na YouTube',
 };
 export const polishAlts = {
+  'A visitor points to a finding on my poster as we discuss it in Sapporo.': 'Rozmawiam z uczestniczką konferencji w Sapporo, która wskazuje jeden z wyników na moim plakacie.',
   'Michal Mazur beside a steaming hot spring in Beppu.': 'Michal Mazur przy parującym gorącym źródle w Beppu.',
   'Michal Mazur at the Persona 5 booth at Tokyo Game Show, wearing a press badge.': 'Michal Mazur przy stoisku Persona 5 na Tokyo Game Show, z identyfikatorem prasowym.',
   'An editorial workspace blending academic books, Japanese urban light, and subtle media culture references.': 'Biurko z książkami akademickimi, światłami japońskiego miasta i odniesieniami do kultury mediów.',
@@ -64,6 +65,7 @@ export const japaneseLabels = {
   'Case studies': '実践の例', 'Essay sections': 'エッセイの構成',
 };
 export const japaneseAlts = {
+  'A visitor points to a finding on my poster as we discuss it in Sapporo.': '札幌のポスター会場で、参加者が研究結果を指しながら私と話している様子。',
   'Michal Mazur standing beside a distinctive traditional Japanese mailbox figure.': '昔ながらの日本の郵便ポストのキャラクターの横に立つマズル ミハウ マチェイ。',
   'Michal Mazur beside a steaming hot spring in Beppu.': '別府の湯けむりが立つ温泉地に立つマズル ミハウ マチェイ。',
   'Michal Mazur at the Persona 5 booth at Tokyo Game Show, wearing a press badge.': '東京ゲームショウの『ペルソナ5』ブースで、プレスパスを着けたマズル ミハウ マチェイ。',
