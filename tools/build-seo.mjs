@@ -109,9 +109,6 @@ function addTopicLinks(doc, file) {
   if (file === 'workshops.html') for (const lang of ['en','pl','ja']) {
     doc.querySelector(`#apu-prefd-spring-2026-${lang} .course-record-evidence`)?.remove();
     doc.querySelector(`#apu-prefd-spring-2026-${lang} .course-record-copy`).insertAdjacentHTML('beforeend', `<p data-topic-link><a href="apu-pre-fd.html">${{en:'Explore the Pre-FD programme and materials',pl:'Program Pre-FD i materiały z warsztatów',ja:'Pre-FDのプログラムと資料'}[lang]} →</a></p>`);
-    const posterCopy = doc.querySelector(`.workshop-artifact-copy[data-lang-panel="${lang}"]`);
-    posterCopy.querySelectorAll('p:not(.eyebrow), a').forEach(n => n.remove());
-    posterCopy.insertAdjacentHTML('beforeend', `<p>${{en:'The original Pre-FD poster, the workshop design and the Spring 2026 record are collected on the programme page.',pl:'Oryginalny plakat Pre-FD, opis projektu warsztatów i dokumentację edycji wiosennej 2026 znajdziesz na stronie programu.',ja:'Pre-FDのオリジナルポスター、ワークショップの設計、2026年春の記録をプログラムのページにまとめています。'}[lang]}</p><a class="text-link" href="apu-pre-fd.html">${{en:'See the programme and materials',pl:'Zobacz program i materiały',ja:'プログラムと資料を見る'}[lang]} →</a>`);
   }
   if (file === 'case-studies.html') for (const lang of ['en','pl','ja']) {
     const study = doc.querySelector(`.case-study-list[data-lang-panel="${lang}"] .case-study`);

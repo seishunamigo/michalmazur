@@ -422,7 +422,7 @@ const translations = {
     contactPublic: "Torii interview",
     contactPublicDetail: "A long-form conversation about living and working in Japan.",
     serviceEyebrow: "Teaching Portfolio",
-    serviceTitle: "Courses, workshops, and seminars built around real learning problems",
+    serviceTitle: "Teaching built around real learning problems",
     serviceDeck:
       "I teach credit-bearing courses, lead practical workshops, and give seminars for university communities. Topics include intercultural communication, EMI, course design, assessment, active learning, and responsible use of AI.",
     teachingChapterLabel: "Explore this teaching portfolio",
@@ -439,7 +439,7 @@ const translations = {
     serviceCtaBody:
       "I can adapt the topic, examples, timing, and participant outputs to your programme, teaching context, and audience.",
     teachingMaterialsEyebrow: "Teaching materials in practice",
-    teachingMaterialsTitle: "Four examples from workshop and course materials.",
+    teachingMaterialsTitle: "Four slides from my courses and workshops.",
     teachingMaterialsDeck:
       "Selected pages from original presentations used in sessions on presentation skills, activity design, feedback, and intercultural communication.",
     teachingMaterialOneTitle: "Giving a presentation a clear story",
@@ -461,8 +461,8 @@ const translations = {
       "An essay about games as cultural systems, everyday life in Japan, public writing, and intercultural education.",
     backTop: "Back to top",
     designStudioEyebrow: "Try the method",
-    designStudioTitle: "Turn a teaching problem into a small activity people can actually do.",
-    designStudioDeck: "This is a compact version of the framework I use in class-design and Pre-FD workshops. Choose a real classroom problem, then shape one workable response through purpose, task, time, grouping, and a visible product.",
+    designStudioTitle: "Turn a teaching problem into a small activity.",
+    designStudioDeck: "This is a short version of the framework I use in class-design and Pre-FD workshops. Choose a problem, then set the purpose, task, time, grouping, and result.",
     designStudioChallengeTitle: "Choose the pressure point",
     designStudioChallengeDeck: "Start with something recognisable. Good teaching design begins with a situation, not a fashionable technique.",
     designStudioResearchEyebrow: "Research anchor",
@@ -839,7 +839,7 @@ const translations = {
     contactPublic: "Wywiad dla Torii",
     contactPublicDetail: "Długa rozmowa o życiu i pracy w Japonii.",
     serviceEyebrow: "Portfolio dydaktyczne",
-    serviceTitle: "Kursy, warsztaty i seminaria opracowane z myślą o rzeczywistych problemach uczenia się",
+    serviceTitle: "Dydaktyka oparta na prawdziwych problemach uczenia się",
     serviceDeck:
       "Prowadzę kursy akademickie, praktyczne warsztaty i seminaria dla społeczności uniwersyteckich. Tematy obejmują komunikację międzykulturową, EMI, projektowanie kursów, ocenianie, aktywne uczenie się i odpowiedzialne korzystanie z AI.",
     teachingChapterLabel: "Przeglądaj portfolio dydaktyczne",
@@ -856,7 +856,7 @@ const translations = {
     serviceCtaBody:
       "Mogę dopasować temat, przykłady, czas i rezultaty uczestników do programu, kontekstu dydaktycznego oraz odbiorców.",
     teachingMaterialsEyebrow: "Materiały dydaktyczne w praktyce",
-    teachingMaterialsTitle: "Cztery przykłady materiałów z kursów i warsztatów.",
+    teachingMaterialsTitle: "Cztery slajdy z moich kursów i warsztatów.",
     teachingMaterialsDeck:
       "Wybrane strony z oryginalnych prezentacji wykorzystywanych podczas sesji o wystąpieniach, projektowaniu aktywności, informacji zwrotnej i komunikacji międzykulturowej.",
     teachingMaterialOneTitle: "Nadać prezentacji wyraźną historię",
@@ -878,8 +878,8 @@ const translations = {
       "Tutorial w grze szybko się kończy. Potem trzeba samemu rozgryźć, na jakich zasadach działa świat. Piszę o tym, co ten odruch ma wspólnego z życiem w Japonii, pracą nad tekstem i prowadzeniem zajęć w międzynarodowej grupie.",
     backTop: "Do góry",
     designStudioEyebrow: "Wypróbuj metodę",
-    designStudioTitle: "Zamień problem dydaktyczny w niewielkie zadanie, które uczestnicy naprawdę mogą wykonać.",
-    designStudioDeck: "To skrócona wersja modelu, z którego korzystam podczas projektowania zajęć i warsztatów Pre-FD. Wybierz rzeczywisty problem z sali, a następnie zaprojektuj możliwe rozwiązanie, określając cel, zadanie, czas, sposób pracy i widoczny rezultat.",
+    designStudioTitle: "Zamień problem dydaktyczny w małą aktywność.",
+    designStudioDeck: "To skrócona wersja modelu, którego używam na warsztatach projektowania zajęć i Pre-FD. Wybierz problem, a potem ustal cel, zadanie, czas, sposób pracy i rezultat.",
     designStudioChallengeTitle: "Wybierz problem",
     designStudioChallengeDeck: "Zacznij od sytuacji, którą da się rozpoznać. Dobre projektowanie dydaktyczne zaczyna się od problemu, nie od modnej techniki.",
     designStudioResearchEyebrow: "Oparcie w badaniach",
@@ -1217,7 +1217,7 @@ translations.ja = {
   contactPublic: "Torii インタビュー",
   contactPublicDetail: "日本での生活と仕事についてのロングインタビュー。",
   serviceEyebrow: "教育ポートフォリオ",
-  serviceTitle: "現実の学びの課題からつくる授業、ワークショップ、セミナー",
+  serviceTitle: "現実の学びの課題からつくる授業と研修",
   serviceDeck: "正課授業、実践的なワークショップ、大学コミュニティ向けのセミナーを担当しています。異文化コミュニケーション、EMI、授業設計、評価、アクティブ・ラーニング、責任あるAI利用を扱います。",
   teachingChapterLabel: "教育ポートフォリオを探す",
   teachingChapterOverview: "概要",
@@ -1233,7 +1233,7 @@ translations.ja = {
   serviceCtaTitle: "貴機関のためのワークショップをご依頼ください。",
   serviceCtaBody: "テーマ、事例、時間、参加者が持ち帰る成果物は、プログラム、教育の文脈、対象者に合わせて調整できます。",
   teachingMaterialsEyebrow: "教材デザインの実例",
-  teachingMaterialsTitle: "授業とワークショップで使用した資料の4例。",
+  teachingMaterialsTitle: "授業とワークショップで使ったスライド4枚。",
   teachingMaterialsDeck: "プレゼンテーション、活動設計、フィードバック、異文化コミュニケーションのセッションで使用したオリジナル資料から選びました。",
   teachingMaterialOneTitle: "プレゼンテーションに明確な物語を与える",
   teachingMaterialOneBody: "4部構成によって、プレゼンテーションの助言を、参加者がすぐ使える記憶に残る計画ツールへ変えます。",
@@ -1246,8 +1246,8 @@ translations.ja = {
   essayBack: "トップページへ戻る",
   backTop: "ページ上部へ",
   designStudioEyebrow: "方法を試す",
-  designStudioTitle: "授業の課題を、実際に行える小さな活動へ変える。",
-  designStudioDeck: "これは、授業設計とPre-FDワークショップで使っている枠組みのコンパクト版です。教室で起きる現実の課題を選び、目的・課題・時間・グループ編成・見える成果を通して、一つの実行可能な応答を形にします。",
+  designStudioTitle: "授業の課題を、小さな活動に変える。",
+  designStudioDeck: "授業設計とPre-FDのワークショップで使っている枠組みの短縮版です。課題を選び、目的・課題・時間・グループ編成・成果を決めます。",
   designStudioChallengeTitle: "課題を一つ選ぶ",
   designStudioChallengeDeck: "まずは身近な状況から始めます。よい授業設計は、流行の手法ではなく、具体的な状況から始まります。",
   designStudioResearchEyebrow: "研究との接点",
@@ -5253,7 +5253,7 @@ document.fonts?.ready?.then(syncHeaderHeight);
     mobile.addEventListener('change', () => setMenu(false));
     syncHeaderHeight();
   }
-  const intro = document.querySelector('.service-hero-actions, .achievements-hero [data-i18n="achievementsDeck"]');
+  const intro = document.querySelector('.achievements-hero [data-i18n="achievementsDeck"]');
   const chapters = document.querySelector('.portfolio-chapter-links');
   if (!intro || !chapters) return;
   const toc = document.createElement('details');
@@ -5268,11 +5268,6 @@ document.fonts?.ready?.then(syncHeaderHeight);
     toc.append(link);
   };
   chapters.querySelectorAll('a').forEach(a => add(a.href, a.querySelector('span')?.textContent || a.textContent));
-  if (document.querySelector('.service-hero-actions')) {
-    add('#apu-prefd-spring-2026-' + lang, 'Foundations of Teaching & Learning (Pre-FD)');
-    add('#teaching-materials', copy[4]);
-    add(portfolioHref('/#contact'), copy[5]);
-  }
   intro.after(toc);
   toc.addEventListener('click', e => { if (e.target.closest('a')) toc.open = false; });
 })();
