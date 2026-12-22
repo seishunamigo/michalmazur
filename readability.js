@@ -48,16 +48,18 @@
   const initArchive = (container, limit, type, index) => {
     if (container.dataset.progressiveArchive) return;
     const items = [...container.children].filter((item) => item instanceof HTMLElement);
-    if (items.length <= limit) return;
+    // Entries marked data-keep-visible never fold away.
+    const foldable = items.slice(limit).filter((item) => !item.hasAttribute("data-keep-visible"));
+    if (!foldable.length) return;
     // Never hide a section that the page menu links to.
-    if (items.slice(limit).some((item) => item.matches("[data-portfolio-chapter-target]"))) return;
+    if (foldable.some((item) => item.matches("[data-portfolio-chapter-target]"))) return;
 
     const archiveId = container.id || `progressive-archive-${pageName.replace(/\W/g, "-")}-${index + 1}`;
     const language = languageFor(container);
     const labels = copy[language][type] || copy[language].records;
-    const additionalCount = items.slice(limit).reduce((sum, item) => sum + (item.querySelectorAll(".record-item").length || 1), 0);
+    const additionalCount = foldable.reduce((sum, item) => sum + (item.querySelectorAll(".record-item").length || 1), 0);
     const hashTarget = window.location.hash ? document.getElementById(decodeURIComponent(window.location.hash.slice(1))) : null;
-    const opensForHash = Boolean(hashTarget && items.slice(limit).some((item) => item === hashTarget || item.contains(hashTarget)));
+    const opensForHash = Boolean(hashTarget && foldable.some((item) => item === hashTarget || item.contains(hashTarget)));
 
     container.id = archiveId;
     container.dataset.progressiveArchive = type;
@@ -79,7 +81,7 @@
 
     const render = (nextExpanded) => {
       expanded = nextExpanded;
-      items.slice(limit).forEach((item) => {
+      foldable.forEach((item) => {
         item.hidden = !expanded;
       });
       container.classList.toggle("is-progressive-collapsed", !expanded);
@@ -97,7 +99,7 @@
     });
     window.addEventListener("hashchange", () => {
       const target = document.getElementById(decodeURIComponent(window.location.hash.slice(1)));
-      if (target && items.slice(limit).some((item) => item === target || item.contains(target))) render(true);
+      if (target && foldable.some((item) => item === target || item.contains(target))) render(true);
     });
 
     render(opensForHash);

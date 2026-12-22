@@ -7433,7 +7433,7 @@ dd {
     max-height: 70vh; overflow: auto; background: var(--paper); color: var(--ink);
     box-shadow: 0 8px 16px #0002;
   }
-  .site-header.menu-open .nav a { display: block; padding: .7rem; text-align: start; }
+  .site-header.menu-open .nav a { display: block; padding: .75rem .7rem; font-size: 1.05rem; line-height: 1.4; text-align: start; }
   .mobile-menu-toggle {
     display: block; border: 1px solid currentColor; background: transparent;
     color: inherit; padding: .45rem; font: inherit; font-weight: 700; cursor: pointer;
@@ -7686,7 +7686,6 @@ html:not(.passport-ready) .stamp-rally-launcher-shell {
    Each card takes most of the screen, so the edge of the next one shows that the row can be swiped. */
 @media (max-width: 720px) {
   main .latest-updates-list,
-  main .course-record-grid,
   main .teaching-materials-grid,
   main .video-grid,
   main .research-map-grid {
@@ -7704,7 +7703,6 @@ html:not(.passport-ready) .stamp-rally-launcher-shell {
   }
 
   main .latest-updates-list > *,
-  main .course-record-grid > *,
   main .teaching-materials-grid > *,
   main .video-grid > *,
   main .research-map-grid > * {
@@ -8805,85 +8803,6 @@ html:not(.passport-ready) .stamp-rally-launcher-shell {
   border-style: dashed;
 }
 
-.stamp-rally-intro {
-  position: fixed;
-  right: 18px;
-  bottom: 82px;
-  z-index: 146;
-  width: min(300px, calc(100vw - 36px));
-  padding: 16px 18px;
-  border: 1px solid #d19c36;
-  background: #fffaf0;
-  box-shadow: 0 18px 44px rgba(5, 32, 30, 0.22);
-  animation: stamp-intro-in 320ms ease-out;
-}
-
-.stamp-rally-intro::after {
-  content: "";
-  position: absolute;
-  right: 46px;
-  bottom: -8px;
-  width: 14px;
-  height: 14px;
-  border-right: 1px solid #d19c36;
-  border-bottom: 1px solid #d19c36;
-  background: #fffaf0;
-  transform: rotate(45deg);
-}
-
-.stamp-rally-intro p {
-  margin: 0;
-  color: var(--ink);
-  font-size: 0.92rem;
-  line-height: 1.45;
-}
-
-.stamp-rally-intro div {
-  display: flex;
-  gap: 8px;
-  margin-top: 12px;
-}
-
-.stamp-rally-intro button {
-  padding: 7px 12px;
-  border: 1px solid var(--teal-deep);
-  background: var(--teal-deep);
-  color: #fff;
-  font: 700 0.8rem/1 var(--font-sans, inherit);
-  cursor: pointer;
-}
-
-.stamp-rally-intro button + button {
-  background: transparent;
-  color: var(--teal-deep);
-}
-
-.stamp-rally-intro[hidden] {
-  display: none;
-}
-
-@keyframes stamp-intro-in {
-  from { opacity: 0; transform: translateY(10px); }
-  to { opacity: 1; transform: none; }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .stamp-rally-intro { animation: none; }
-}
-
-@media (max-width: 720px) {
-  .stamp-rally-intro {
-    top: calc(var(--site-header-height) + 10px);
-    bottom: auto;
-  }
-
-  .stamp-rally-intro::after {
-    top: -8px;
-    bottom: auto;
-    transform: rotate(225deg);
-  }
-}
-
 /* The Passport styles refer to these two font variables; without them their font settings were ignored
    and small stamp labels showed at full text size. */
 :root {
@@ -9026,6 +8945,35 @@ html:not(.passport-ready) .stamp-rally-launcher-shell {
 
 .teach-section .course-record-copy {
   padding: 18px 0 0;
+}
+
+.teach-section .course-record-copy > span {
+  font-size: 0.95rem;
+  font-weight: 750;
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+.teach-section .course-record-copy :is(.course-record-evidence, a) {
+  font-size: 1rem;
+}
+
+.teach-section .course-record-copy > a {
+  margin-top: 0;
+}
+
+@media (max-width: 720px) {
+  .teach-section .course-record-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 40px;
+  }
+}
+
+@media (min-width: 721px) {
+  .teach-section .course-record-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 48px 40px;
+  }
 }
 
 .teach-section .course-record-copy h3 {
@@ -10988,6 +10936,12 @@ main.case-rows-page {
 
 .case-row .case-student-voices cite {
   font-size: 0.95rem;
+}
+
+.case-row-note {
+  margin: 12px 0 0;
+  color: var(--muted);
+  font-size: 1rem;
 }
 
 .case-row-extra {

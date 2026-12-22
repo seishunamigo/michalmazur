@@ -177,7 +177,7 @@ function transform(html, file, lang) {
   doc.head.append(feedLink);
   doc.querySelectorAll('[data-feed-link]').forEach(n => n.setAttribute('href', feedPath(lang)));
   const dictionary = translations[lang];
-  doc.querySelectorAll('[data-i18n]').forEach(n => { const key = n.getAttribute('data-i18n'); if (dictionary[key]) n.textContent = dictionary[key]; });
+  doc.querySelectorAll('[data-i18n]').forEach(n => { const key = n.getAttribute('data-i18n'); if (dictionary[key]) { if (n.hasAttribute('data-i18n-html')) n.innerHTML = dictionary[key]; else n.textContent = dictionary[key]; } });
   doc.querySelectorAll('[data-i18n-aria-label]').forEach(n => { const key = n.getAttribute('data-i18n-aria-label'); if (dictionary[key]) n.setAttribute('aria-label',dictionary[key]); });
   doc.querySelectorAll('[data-person-name], [data-person-name-headline]').forEach(n => { n.textContent = lang === 'ja' ? 'マズル ミハウ マチェイ' : 'Michal Maciej Mazur'; });
   doc.querySelectorAll('[data-lang-panel]').forEach(n => {

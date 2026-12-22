@@ -75,6 +75,7 @@ const translations = {
     navWork: "Practice",
     navWorkshops: "Workshops",
     navTeaching: "Teaching",
+    navCases: "Case studies",
     navWriting: "Writing",
     navBio: "Bio",
     navResearch: "Research",
@@ -135,7 +136,7 @@ const translations = {
     routeBeppuYears: "since 2025",
     routeKrakowBody: "I was already writing about games as Mazzi.",
     routeKrakowLink: "See my writing",
-    routeSapporoBody: "My doctoral research was Co-MIX, a language-learning system. For two years I taught at Nitobe College, where graduate students from all fields learn to solve problems together. Later I led workshops for faculty.",
+    routeSapporoBody: "My doctoral research was Co-MIX, a language-learning system. For two years I taught at <a href='/case-studies.html#case-nitobe-en'>Nitobe College</a>, where graduate students from all fields learn to solve problems together. Later I led workshops for faculty.",
     routeSapporoLink: "See my Hokkaido research",
     routeSapporoPhd: "Read what my PhD was about",
     routeBeppuBody: "At APU I teach, work with faculty, and study how students learn from people unlike themselves.",
@@ -498,6 +499,7 @@ const translations = {
     navWork: "Praktyka",
     navWorkshops: "Warsztaty",
     navTeaching: "Dydaktyka",
+    navCases: "Studia przypadków",
     navWriting: "Teksty",
     navBio: "Bio",
     navResearch: "Badania",
@@ -558,7 +560,7 @@ const translations = {
     routeBeppuYears: "od 2025",
     routeKrakowBody: "Już wtedy pisałem o grach jako Mazzi.",
     routeKrakowLink: "Zobacz teksty",
-    routeSapporoBody: "W doktoracie zbudowałem i badałem Co-MIX, system do nauki języków. Przez dwa lata uczyłem w Nitobe College, gdzie magistranci ze wszystkich kierunków uczą się razem rozwiązywać problemy. Później prowadziłem warsztaty dla kadry.",
+    routeSapporoBody: "W doktoracie zbudowałem i badałem Co-MIX, system do nauki języków. Przez dwa lata uczyłem w <a href='/pl/case-studies.html#case-nitobe-pl'>Nitobe College</a>, gdzie magistranci ze wszystkich kierunków uczą się razem rozwiązywać problemy. Później prowadziłem warsztaty dla kadry.",
     routeSapporoLink: "Zobacz badania z Hokkaido",
     routeSapporoPhd: "Przeczytaj, o czym był mój doktorat",
     routeBeppuBody: "Na APU uczę, wspieram wykładowców i badam, jak studenci uczą się od ludzi innych niż oni sami.",
@@ -1062,6 +1064,7 @@ translations.ja = {
   navWork: "実践",
   navWorkshops: "ワークショップ",
   navTeaching: "教育",
+  navCases: "ケーススタディ",
   navWriting: "執筆",
   navBio: "略歴",
   navResearch: "研究",
@@ -1086,7 +1089,7 @@ translations.ja = {
     routeBeppuYears: "2025年から",
     routeKrakowBody: "当時からMazziの名でゲームについて書いていました。",
     routeKrakowLink: "記事を見る",
-    routeSapporoBody: "博士研究では、語学学習システムCo-MIXを開発しました。その後2年間、あらゆる分野の大学院生がともに課題解決を学ぶ新渡戸カレッジで教え、のちに教員向けワークショップを担当しました。",
+    routeSapporoBody: "博士研究では、語学学習システムCo-MIXを開発しました。その後2年間、あらゆる分野の大学院生がともに課題解決を学ぶ<a href='/ja/case-studies.html#case-nitobe-ja'>新渡戸カレッジ</a>で教え、のちに教員向けワークショップを担当しました。",
     routeSapporoLink: "北海道での研究を見る",
     routeSapporoPhd: "博士研究をやさしく読む",
     routeBeppuBody: "APUで授業と教員支援を担当し、学生が自分と異なる人から何を学ぶのかを研究しています。",
@@ -1383,7 +1386,9 @@ const setLanguage = (lang, { updateAddress = false } = {}) => {
   document.documentElement.lang = lang;
   translatable.forEach((node) => {
     const key = node.dataset.i18n;
-    if (dictionary[key]) {
+    if (dictionary[key] && node.hasAttribute("data-i18n-html")) {
+      node.innerHTML = dictionary[key];
+    } else if (dictionary[key]) {
       node.textContent = dictionary[key];
     }
   });
@@ -4683,9 +4688,6 @@ document.fonts?.ready?.then(syncHeaderHeight);
       traceSaving: "Stamping…",
       traceError: "Couldn’t confirm your mark. Please try again.",
       traceReadError: "The counter is temporarily unavailable.",
-      introText: "Seven stamps are hidden on this site. Try the games and lessons to collect them.",
-      introOpen: "Open the passport",
-      introLater: "Not now",
       badgeEarn: "Passport stamp",
       badgeDone: "Stamp collected",
       toastStamp: "Stamp collected: {name} · {count} of {total}",
@@ -4755,9 +4757,6 @@ document.fonts?.ready?.then(syncHeaderHeight);
       traceSaving: "Odbijam pieczątkę…",
       traceError: "Nie udało się potwierdzić zapisu. Spróbuj ponownie.",
       traceReadError: "Licznik jest chwilowo niedostępny.",
-      introText: "Na stronie ukryto siedem pieczątek. Wypróbuj gry i lekcje, żeby je zebrać.",
-      introOpen: "Otwórz paszport",
-      introLater: "Nie teraz",
       badgeEarn: "Pieczątka do paszportu",
       badgeDone: "Pieczątka zdobyta",
       toastStamp: "Pieczątka zdobyta: {name} · {count} z {total}",
@@ -4827,9 +4826,6 @@ document.fonts?.ready?.then(syncHeaderHeight);
       traceSaving: "印を押しています…",
       traceError: "保存を確認できませんでした。もう一度お試しください。",
       traceReadError: "現在、印の数を表示できません。",
-      introText: "このサイトには7つのスタンプが隠れています。ゲームやレッスンを試して集めてみてください。",
-      introOpen: "パスポートを開く",
-      introLater: "あとで",
       badgeEarn: "パスポートのスタンプ",
       badgeDone: "スタンプ獲得済み",
       toastStamp: "スタンプ獲得：{name}・{total}個中{count}個",
@@ -5029,7 +5025,6 @@ document.fonts?.ready?.then(syncHeaderHeight);
     drawer.classList.toggle("is-open", open);
     scrim.hidden = !open;
     root.classList.toggle("is-open", open);
-    if (open) hideIntro();
     if (open && isComplete()) refreshMarkCount();
     if (open) drawer.querySelector("[data-passport-close]")?.focus({ preventScroll: true });
   };
@@ -5164,29 +5159,6 @@ document.fonts?.ready?.then(syncHeaderHeight);
     });
   }
 
-  const intro = document.createElement("div");
-  intro.className = "stamp-rally-intro";
-  intro.hidden = true;
-  root.append(intro);
-  function hideIntro(remember = true) {
-    intro.hidden = true;
-    if (remember && !state.introSeen) { state.introSeen = true; save(); }
-  }
-  function maybeShowIntro() {
-    if (state.introSeen || unlockedCount() > 0 || state.launcherMinimized) return;
-    if (!document.documentElement.classList.contains("passport-ready")) return;
-    const copy = currentCopy();
-    intro.innerHTML = `<p>${copy.introText}</p><div><button type="button" data-intro-open>${copy.introOpen}</button><button type="button" data-intro-later>${copy.introLater}</button></div>`;
-    intro.querySelector("[data-intro-open]").addEventListener("click", () => { hideIntro(); setOpen(true); });
-    intro.querySelector("[data-intro-later]").addEventListener("click", () => hideIntro());
-    intro.hidden = false;
-  }
-  const introWatcher = () => {
-    if (state.introSeen) return window.removeEventListener("scroll", introWatcher);
-    window.setTimeout(maybeShowIntro, 1200);
-  };
-  window.addEventListener("scroll", introWatcher, { passive: true });
-
   const unlock = (id, options = {}) => {
     if (!stampDefinitions[id] || state.unlocked[id]) return false;
     state.unlocked[id] = Date.now();
@@ -5200,7 +5172,6 @@ document.fonts?.ready?.then(syncHeaderHeight);
         .replace("{count}", String(unlockedCount()))
         .replace("{total}", String(stampOrder.length)), completeNow);
     }
-    hideIntro();
     if (completeNow && !state.completionSeen) {
       state.completionSeen = true;
       save();
