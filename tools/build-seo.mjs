@@ -107,11 +107,6 @@ function addTopicLinks(doc, file) {
     doc.querySelector(`#apu-prefd-spring-2026-${lang} .course-record-evidence`)?.remove();
     doc.querySelector(`#apu-prefd-spring-2026-${lang} .course-record-copy`).insertAdjacentHTML('beforeend', `<p data-topic-link><a href="apu-pre-fd.html">${{en:'Explore the Pre-FD programme and materials',pl:'Program Pre-FD i materiały z warsztatów',ja:'Pre-FDのプログラムと資料'}[lang]} →</a></p>`);
   }
-  if (file === 'case-studies.html') for (const lang of ['en','pl','ja']) {
-    const study = doc.querySelector(`.case-study-list[data-lang-panel="${lang}"] .case-study`);
-    study.querySelector('dl')?.remove();
-    study.querySelector('.case-study-body').insertAdjacentHTML('beforeend', `<p data-topic-link><a href="apu-pre-fd.html">${{en:'Read the Pre-FD case study and see the materials',pl:'Przeczytaj studium przypadku Pre-FD i zobacz materiały',ja:'Pre-FDの実践事例と資料を見る'}[lang]} →</a></p>`);
-  }
 }
 
 function polishAccessibility(doc, lang) {
