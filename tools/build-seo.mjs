@@ -241,6 +241,7 @@ function transform(html, file, lang) {
   doc.querySelectorAll('script[src^="/updates.js?"]').forEach(node => node.setAttribute('src', '/updates.js?v=136'));
   doc.querySelectorAll('link[data-seo-layout]').forEach(n => n.remove());
   doc.head.insertAdjacentHTML('beforeend','<link data-seo-layout rel="stylesheet" href="/seo-layout.css?v=2">');
+  if (file === 'apu-pre-fd.html') doc.head.insertAdjacentHTML('beforeend', '<link rel="stylesheet" href="/pre-fd.css?v=1">');
   if (['index.html', 'essay-games-culture-intercultural-learning.html', 'workshops.html', 'apu-pre-fd.html', 'tokyo-game-show-reporting.html'].includes(file)) {
     for (const [selector, attr, url] of [
       ['link[href^="/styles.css?"]', 'href', '/styles.css?v=134'],
