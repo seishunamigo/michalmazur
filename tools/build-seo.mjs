@@ -84,10 +84,10 @@ function renderUpdates(doc, lang) {
   }
 }
 
-function topicSource(file) {
+function topicSource(file, source = file) {
   const doc = parseHTML(sources['workshops.html']).document;
   doc.querySelectorAll('[data-topic-link]').forEach(n => n.remove());
-  doc.querySelector('main').outerHTML = read(`content/topics/${file}`);
+  doc.querySelector('main').outerHTML = read(`content/topics/${source}`);
   // Use the existing header, footer and interactive passport; no invented dates or quotes.
   doc.querySelectorAll('script[type="application/ld+json"]').forEach(n => n.remove());
   return '<!doctype html>\n' + doc.documentElement.outerHTML;
@@ -241,7 +241,7 @@ function transform(html, file, lang) {
   doc.querySelectorAll('script[src^="/updates.js?"]').forEach(node => node.setAttribute('src', '/updates.js?v=136'));
   doc.querySelectorAll('link[data-seo-layout]').forEach(n => n.remove());
   doc.head.insertAdjacentHTML('beforeend','<link data-seo-layout rel="stylesheet" href="/seo-layout.css?v=2">');
-  if (file === 'apu-pre-fd.html') doc.head.insertAdjacentHTML('beforeend', '<link rel="stylesheet" href="/pre-fd.css?v=1">');
+  if (file === 'apu-pre-fd.html') doc.head.insertAdjacentHTML('beforeend', '<link rel="stylesheet" href="/pre-fd.css?v=2">');
   if (['index.html', 'essay-games-culture-intercultural-learning.html', 'workshops.html', 'apu-pre-fd.html', 'tokyo-game-show-reporting.html'].includes(file)) {
     for (const [selector, attr, url] of [
       ['link[href^="/styles.css?"]', 'href', '/styles.css?v=134'],
@@ -255,7 +255,7 @@ function transform(html, file, lang) {
     });
   }
   if (file === 'co-mix.html') doc.querySelectorAll('meta[property="og:image"], meta[name="twitter:image"]').forEach(node => {
-    node.content = 'https://mazur.jp/assets/co-mix/co-mix-share.png';
+    node.content = `https://mazur.jp/assets/co-mix/co-mix-share${lang === 'pl' ? '' : '-' + lang}.png`;
   });
   // Cookie-free visit statistics.
   doc.querySelectorAll('script[data-goatcounter]').forEach(n => n.remove());
@@ -272,8 +272,10 @@ function transform(html, file, lang) {
 }
 
 for (const file of ['apu-pre-fd.html','tokyo-game-show-reporting.html','co-mix.html']) sources[file] = topicSource(file);
+// The PhD page has one source file per language: its story and quiz differ in each.
+for (const lang of ['en','ja']) sources[`co-mix.html@${lang}`] = topicSource('co-mix.html', `co-mix.${lang}.html`);
 for (const [file, config] of Object.entries(pages)) for (const lang of config.langs) {
-  write(lang === 'en' ? file : `${lang}/${file}`, transform(sources[file],file,lang));
+  write(lang === 'en' ? file : `${lang}/${file}`, transform(sources[`${file}@${lang}`] || sources[file],file,lang));
 }
 for (const lang of ['en','pl','ja']) write(feedPath(lang).slice(1), feed(lang));
 const urls = Object.entries(pages).flatMap(([file,config]) => config.langs.map(lang => `  <url><loc>https://mazur.jp${pagePath(file,lang)}</loc></url>`));

@@ -9,7 +9,7 @@ Edit the **English files in the main folder** (`index.html`, `writing.html`, `re
 - Photo descriptions (`alt`) shared by all languages: their Polish and Japanese versions are in `tools/accessibility-copy.mjs`.
 - Text of buttons, menus and labels: `script.js`. Each word has an English, a Polish and a Japanese line.
 - Tokyo Game Show and Pre-FD pages: edit `content/topics/…`, not the pages in the main folder.
-- Co-MIX page about the doctorate (Polish only, `/pl/co-mix.html`): edit `content/topics/co-mix.html`, `co-mix.css` and `co-mix.js`. After changing the CSS or JS, raise the `?v=` number in `content/topics/co-mix.html`.
+- Co-MIX page about the doctorate (`/co-mix.html`, `/pl/co-mix.html`, `/ja/co-mix.html`): each language has its own file, because the story and quiz differ: `content/topics/co-mix.html` (Polish), `co-mix.en.html` and `co-mix.ja.html`. The quiz words and messages for all three are at the top of `co-mix.js`. After changing `co-mix.css` or `co-mix.js`, raise the `?v=` number in all three files.
 - Illustrations are in `assets/illustrations/`. They contain no Polish text, so all languages share them.
 
 ## Adding a new talk, award or article to "Latest"
