@@ -40,7 +40,7 @@ window.identitySiteUpdates = {
         height: 680,
         alt: {
           en: "Lecture title slide with Michal Mazur on Zoom.",
-          pl: "Slajd tytułowy i Michał Mazur na ekranie Zooma.",
+          pl: "Slajd tytułowy i Michal Mazur na ekranie Zooma.",
           ja: "講演のタイトルスライドとZoom画面に映るマズル・ミハウ。"
         }
       },
@@ -93,7 +93,7 @@ window.identitySiteUpdates = {
         height: 810,
         alt: {
           en: "Michal Mazur receiving the EDLSC Faculty Award at APU.",
-          pl: "Michał Mazur odbiera EDLSC Faculty Award na APU.",
+          pl: "Michal Mazur odbiera EDLSC Faculty Award na APU.",
           ja: "APUの表彰式でEDLSC Faculty Awardを受け取るマズル ミハウ。"
         }
       },

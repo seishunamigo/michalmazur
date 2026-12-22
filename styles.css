@@ -11687,3 +11687,499 @@ html:not(.passport-ready) .stamp-rally-launcher-shell {
     scroll-snap-align: start;
   }
 }
+
+/* Writing page, Konbini: the same heading type, frames and captions as the other PSX Extreme pages,
+   and its spread sits in the "printed page" set as the newest card. */
+.konbini h2 {
+  color: var(--teal-deep);
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: clamp(1.9rem, 3.1vw, 3rem);
+  font-weight: 650;
+  line-height: 1.02;
+}
+
+.konbini img.konbini-cover {
+  box-sizing: border-box;
+  padding: 10px;
+  background:
+    linear-gradient(135deg, rgba(214, 166, 76, 0.18), transparent 56%),
+    #eee5d7;
+  border: 1px solid var(--line);
+  box-shadow: 0 14px 30px rgba(24, 32, 32, 0.1);
+}
+
+.writing-page-sample--konbini {
+  grid-column: 1 / -1;
+}
+
+.writing-page-sample--konbini .writing-page-sample-image {
+  aspect-ratio: 1680 / 1192;
+}
+
+.konbini .writing-page-sample-image img {
+  height: 100%;
+  box-shadow: 0 5px 18px rgba(24, 32, 32, 0.11);
+}
+
+.konbini > .konbini-spread {
+  grid-column: 1 / -1;
+  margin: 0;
+}
+
+/* Case studies and the essay: the same sticky section menu as the other portfolio pages.
+   These pages sit in narrower centred columns, so the bar reaches the screen edges from the column's centre. */
+.page-chapter-nav {
+  margin-inline: calc(50% - 50vw);
+  margin-block: 0 8px;
+}
+
+.essay-shell > .page-chapter-nav {
+  margin-top: 0;
+}
+
+/* Tokyo Game Show story: clock, surprises, pocket items, locked choices, the cover and the ending list. */
+.writing-gamebook-status .writing-gamebook-clock {
+  font-variant-numeric: tabular-nums;
+}
+
+.writing-gamebook-event {
+  margin: 14px 0 0;
+  padding: 12px 14px;
+  color: #f4efe4 !important;
+  background: rgba(231, 183, 86, 0.14);
+  border: 1px dashed rgba(231, 183, 86, 0.7);
+  font-size: 0.95rem !important;
+  line-height: 1.45 !important;
+  animation: gamebook-pop 360ms ease-out;
+}
+
+.writing-gamebook-event b {
+  color: #e7b756;
+}
+
+.writing-gamebook-event em {
+  display: block;
+  margin-top: 4px;
+  color: #e7b756;
+  font-style: normal;
+  font-weight: 700;
+}
+
+.writing-gamebook-event.is-item {
+  border-style: solid;
+}
+
+.writing-gamebook-kit {
+  display: grid;
+  grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr);
+  gap: 12px;
+}
+
+.writing-gamebook-kit .writing-gamebook-notebook {
+  margin-bottom: 0;
+}
+
+.writing-gamebook-pocket span.is-new {
+  border-color: #e7b756;
+  color: #fff;
+  animation: gamebook-pop 360ms ease-out;
+}
+
+.writing-gamebook-choice {
+  position: relative;
+}
+
+.writing-gamebook-choice .writing-gamebook-time {
+  position: absolute;
+  top: 10px;
+  right: 12px;
+  color: #e7b756;
+  font-size: 0.72rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.writing-gamebook-choice strong {
+  padding-right: 64px;
+}
+
+.writing-gamebook-choice.is-special {
+  border-color: rgba(231, 183, 86, 0.75);
+  background: rgba(231, 183, 86, 0.1);
+}
+
+.writing-gamebook-choice.is-locked {
+  cursor: not-allowed;
+  opacity: 0.55;
+  border-style: dashed;
+}
+
+.writing-gamebook-choice.is-locked:hover {
+  transform: none;
+  background: rgba(231, 183, 86, 0.1);
+}
+
+.writing-gamebook-choice.is-locked span {
+  font-style: italic;
+}
+
+.writing-gamebook-cover-block {
+  margin: 20px 0 0;
+}
+
+.writing-gamebook-cover {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  max-width: 420px;
+  aspect-ratio: 4 / 5;
+  margin: 10px 0 0;
+  padding: 22px;
+  overflow: hidden;
+  color: #fff;
+  background:
+    linear-gradient(180deg, rgba(6, 26, 29, 0.55), rgba(6, 26, 29, 0.15) 50%, rgba(6, 26, 29, 0.94)),
+    var(--cover-photo, none) center / cover,
+    #0b2a2e;
+  border: 1px solid rgba(231, 183, 86, 0.55);
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.35);
+  animation: gamebook-cover-in 520ms ease-out;
+}
+
+.writing-gamebook-cover-masthead {
+  position: absolute;
+  top: 18px;
+  left: 22px;
+  right: 22px;
+}
+
+.writing-gamebook-cover-masthead b {
+  display: block;
+  color: #e7b756 !important;
+  font-size: clamp(2.2rem, 9vw, 3.4rem) !important;
+  font-weight: 900;
+  letter-spacing: 0.02em !important;
+  line-height: 0.95;
+}
+
+.writing-gamebook-cover-masthead small {
+  display: block;
+  margin-top: 6px;
+  font-size: 0.66rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.writing-gamebook-cover-headline {
+  margin: 0 !important;
+  color: #fff !important;
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: clamp(1.6rem, 5vw, 2.1rem) !important;
+  font-weight: 700;
+  line-height: 1.05 !important;
+}
+
+.writing-gamebook-cover-lines {
+  margin: 12px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.writing-gamebook-cover-lines li {
+  position: relative;
+  padding-left: 18px;
+  color: #f4efe4;
+  font-size: 0.86rem;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.writing-gamebook-cover-lines li::before {
+  content: "";
+  position: absolute;
+  top: 0.5em;
+  left: 0;
+  width: 9px;
+  height: 9px;
+  background: #e7b756;
+}
+
+.writing-gamebook-cover-grade {
+  position: absolute;
+  top: 34%;
+  right: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  width: 96px;
+  height: 96px;
+  border: 4px solid #e7b756;
+  border-radius: 50%;
+  color: #e7b756;
+  text-align: center;
+  transform: rotate(-9deg);
+  animation: gamebook-stamp 480ms 260ms ease-out both;
+}
+
+.writing-gamebook-cover-grade small {
+  max-width: 70px;
+  font-size: 0.5rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
+  line-height: 1.1;
+  text-transform: uppercase;
+}
+
+.writing-gamebook-cover-grade b {
+  display: block !important;
+  margin: 0 !important;
+  color: #e7b756 !important;
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: 2.3rem !important;
+  letter-spacing: 0 !important;
+  line-height: 1 !important;
+  text-transform: none !important;
+}
+
+.writing-gamebook-editor {
+  max-width: 420px;
+  color: #f4efe4 !important;
+}
+
+.writing-gamebook-editor b {
+  display: inline !important;
+  color: #e7b756 !important;
+  font-size: inherit !important;
+  letter-spacing: 0 !important;
+  text-transform: none !important;
+}
+
+.writing-gamebook-result.is-secret {
+  border-left-color: #fff;
+  background: linear-gradient(135deg, rgba(231, 183, 86, 0.22), rgba(255, 255, 255, 0.06) 60%);
+}
+
+.writing-gamebook-result > strong.is-new::after {
+  content: " ★";
+}
+
+.writing-gamebook-endings {
+  margin: 20px 0 0;
+  padding: 12px 14px;
+  background: rgba(2, 20, 23, 0.4);
+  border: 1px solid rgba(231, 183, 86, 0.3);
+}
+
+.writing-gamebook-endings summary {
+  cursor: pointer;
+  color: #e7b756;
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.writing-gamebook-endings ol {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+  margin: 12px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.writing-gamebook-endings li {
+  padding: 8px 10px;
+  border: 1px dashed rgba(216, 231, 225, 0.35);
+  color: #d8e7e1;
+  font-size: 0.8rem;
+  line-height: 1.35;
+}
+
+.writing-gamebook-endings li b {
+  display: block;
+  color: #fff !important;
+  font-size: 0.82rem !important;
+  letter-spacing: 0 !important;
+  text-transform: none !important;
+}
+
+.writing-gamebook-endings li.is-found {
+  border-style: solid;
+  border-color: rgba(231, 183, 86, 0.6);
+}
+
+.writing-gamebook-endings li.is-current {
+  background: rgba(231, 183, 86, 0.16);
+}
+
+.writing-gamebook-endings li span {
+  display: block;
+  margin-top: 3px;
+  font-style: italic;
+}
+
+@keyframes gamebook-pop {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: none; }
+}
+
+@keyframes gamebook-cover-in {
+  from { opacity: 0; transform: translateY(14px) rotate(-1deg); }
+  to { opacity: 1; transform: none; }
+}
+
+@keyframes gamebook-stamp {
+  from { opacity: 0; transform: rotate(-30deg) scale(1.8); }
+  to { opacity: 1; transform: rotate(-9deg) scale(1); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .writing-gamebook-event,
+  .writing-gamebook-pocket span.is-new,
+  .writing-gamebook-cover,
+  .writing-gamebook-cover-grade {
+    animation: none;
+  }
+}
+
+@media (max-width: 720px) {
+  .writing-gamebook-kit,
+  .writing-gamebook-endings ol {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+/* Co-MIX lesson: stars, the word collection and the one-week-later bonus round. */
+.comix-scene-stars {
+  color: var(--gold-ink);
+  font-size: 0.82em;
+  letter-spacing: 0.04em;
+  white-space: nowrap;
+}
+
+.is-active > .comix-scene-stars,
+[aria-pressed="true"] > .comix-scene-stars {
+  color: #f2c76c;
+}
+
+.comix-collection {
+  margin: 14px 0 0;
+  padding: 14px 16px;
+  border: 1px solid var(--line);
+  background: #fffaf0;
+}
+
+.comix-collection-head {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 6px 16px;
+  color: var(--teal-deep);
+  font-size: 0.78rem;
+  font-weight: 800;
+}
+
+.comix-collection-head span {
+  color: var(--gold-ink);
+}
+
+.comix-collection ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 10px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.comix-collection li {
+  min-width: 46px;
+  padding: 6px 10px;
+  border: 1px dashed rgba(3, 73, 73, 0.35);
+  color: var(--muted);
+  font-size: 0.9rem;
+  font-weight: 700;
+  text-align: center;
+}
+
+.comix-collection li.is-found {
+  border-style: solid;
+  border-color: var(--teal-deep);
+  background: var(--teal-deep);
+  color: #fff;
+}
+
+.comix-collection li.is-new {
+  animation: comix-collect 420ms ease-out;
+}
+
+.comix-collection p {
+  margin: 10px 0 0;
+  color: var(--muted);
+  font-size: 0.78rem;
+}
+
+.comix-recap-start {
+  margin-right: 8px;
+  border-color: var(--gold) !important;
+  background: var(--gold) !important;
+  color: #1d1a12 !important;
+}
+
+.comix-recap > span {
+  display: block;
+  margin-bottom: 8px;
+  color: var(--red);
+  font-size: 0.66rem;
+  font-weight: 900;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.comix-recap .comix-recap-question {
+  color: var(--teal-deep) !important;
+  font-size: 0.95rem !important;
+  font-weight: 800 !important;
+}
+
+.comix-recap .comix-recap-score {
+  color: var(--teal-deep) !important;
+  font-family: "Source Serif 4", Georgia, serif !important;
+  font-size: 1.4rem !important;
+  font-weight: 700 !important;
+}
+
+.comix-recap .comix-demo-reuse-options button.is-correct {
+  background: var(--teal-deep);
+  color: #fff;
+  opacity: 1;
+}
+
+.comix-recap .comix-demo-reuse-options button.is-incorrect {
+  border-color: var(--red);
+  color: var(--red);
+  opacity: 1;
+}
+
+@keyframes comix-collect {
+  0% { transform: scale(0.6); opacity: 0; }
+  70% { transform: scale(1.12); }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .comix-collection li.is-new { animation: none; }
+}
+
+/* Correction under a quoted excerpt. */
+.writing-excerpt .writing-excerpt-note {
+  margin-top: 6px;
+  color: var(--muted);
+  font-size: 0.85rem;
+  font-style: italic;
+}

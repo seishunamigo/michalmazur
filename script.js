@@ -80,7 +80,7 @@ const translations = {
     navResearch: "Research",
     navAchievements: "Public Record",
     navContact: "Contact",
-    achievementsEyebrow: "Achievements & Appearances",
+    achievementsEyebrow: "Public record",
     achievementsTitle: "Selected achievements and public appearances.",
     achievementsDeck: "Academic appointments, invited talks, teaching projects, community activities, interviews, and institutional profiles.",
     achievementsChapterLabel: "Explore this public record",
@@ -202,6 +202,7 @@ const translations = {
     timelineFourTitle: "Evidence from the classroom",
     timelineFourBody: "A 15-week study makes intercultural learning visible through students’ reflection and practice.",
     timelineFourLink: "Read the study ↗",
+    timelineFiveYear: "2025–now",
     timelineFiveTitle: "APU, Beppu",
     timelineFiveBody: "At APU, I teach and work on intercultural learning, faculty development, and public communication.",
     timelineFiveLink: "Read the APU profile ↗",
@@ -239,6 +240,16 @@ const translations = {
     caseFourBody:
       "From Hokkaido University workshops to a 2024 invited lecture at Kitami Institute of Technology, I frame AI as a tool for design and inquiry that still requires verification and academic judgment.",
     casePageLink: "Read case studies",
+    caseChapterLabel: "Jump to a case",
+    caseChapterPrefd: "APU Pre-FD",
+    caseChapterIntercultural: "Intercultural communication",
+    caseChapterGames: "Video Games in Society",
+    caseChapterSpace: "Space management",
+    essayChapterLabel: "In this essay",
+    essayChapterTutorial: "The tutorial ends quickly",
+    essayChapterJapan: "Japan is not a bonus map",
+    essayChapterMagazine: "Magazine and university",
+    essayChapterTogether: "Reading worlds together",
     caseStudiesEyebrow: "Selected Practice",
     caseStudiesTitle: "Four selected teaching and facilitation projects.",
     caseStudiesDeck:
@@ -481,7 +492,7 @@ const translations = {
     navResearch: "Badania",
     navAchievements: "Dorobek",
     navContact: "Kontakt",
-    achievementsEyebrow: "Osiągnięcia i wystąpienia",
+    achievementsEyebrow: "Dorobek",
     achievementsTitle: "Wybrane osiągnięcia i wystąpienia publiczne.",
     achievementsDeck: "Stanowiska akademickie, zaproszone wykłady, projekty dydaktyczne, działania społeczne, wywiady i profile instytucjonalne.",
     achievementsChapterLabel: "Przejdź przez dorobek",
@@ -603,6 +614,7 @@ const translations = {
     timelineFourTitle: "Dowody z klasy",
     timelineFourBody: "Piętnastotygodniowe badanie uwidacznia uczenie międzykulturowe poprzez refleksję i praktykę studentów.",
     timelineFourLink: "Przeczytaj badanie ↗",
+    timelineFiveYear: "2025–obecnie",
     timelineFiveTitle: "APU, Beppu",
     timelineFiveBody: "Na APU zajmuję się dydaktyką, uczeniem międzykulturowym, rozwojem kadry i komunikacją publiczną.",
     timelineFiveLink: "Przeczytaj profil APU ↗",
@@ -640,6 +652,16 @@ const translations = {
     caseFourBody:
       "Od warsztatów na Hokkaido University po zaproszony wykład w Kitami Institute of Technology w 2024 roku pokazuję AI jako narzędzie projektowania i dociekania, które nadal wymaga weryfikacji i akademickiego osądu.",
     casePageLink: "Przeczytaj studia przypadków",
+    caseChapterLabel: "Przejdź do przykładu",
+    caseChapterPrefd: "APU Pre-FD",
+    caseChapterIntercultural: "Komunikacja międzykulturowa",
+    caseChapterGames: "Video Games in Society",
+    caseChapterSpace: "Program kosmiczny",
+    essayChapterLabel: "W tym eseju",
+    essayChapterTutorial: "Tutorial szybko się kończy",
+    essayChapterJapan: "Japonia nie jest mapą bonusową",
+    essayChapterMagazine: "Magazyn i uniwersytet",
+    essayChapterTogether: "Czytanie światów razem",
     caseStudiesEyebrow: "Wybrana praktyka",
     caseStudiesTitle: "Cztery wybrane projekty dydaktyczne i facylitacyjne.",
     caseStudiesDeck:
@@ -781,7 +803,7 @@ const translations = {
       "Szczególnie interesuje mnie współpraca z centrami dydaktyki akademickiej, programami międzynarodowymi, szkołami doktorskimi oraz zespołami rozwijającymi wielojęzyczne i międzykulturowe środowiska uczenia się.",
     contactSignature: "W sprawach dydaktyki, badań, pracy redakcyjnej i rozmów publicznych możesz napisać po angielsku, polsku lub japońsku.",
     contactAddressLabel: "Do",
-    contactAddressName: "Michał Maciej Mazur",
+    contactAddressName: "Michal Maciej Mazur",
     contactAddressPlace: "Beppu, prefektura Ōita, Japonia",
     contactMailboxTagline: "Dobre pytania są mile widziane",
     contactStampCaption: "mazur.jp · poczta lotnicza",
@@ -792,7 +814,7 @@ const translations = {
     downloadBrief: "Pobierz opis warsztatów (PDF, EN)",
     contactProfilesEyebrow: "Przydatne adresy",
     contactProfilesTitle: "Profile formalne, dorobek badawczy i praca publiczna.",
-    contactInstagramEyebrow: "From Japan, Mostly",
+    contactInstagramEyebrow: "Głównie z Japonii",
     contactInstagramTitle: "Mniejsze rzeczy, które nie potrzebują osobnego miejsca w CV.",
     contactInstagramBody: "Wpisy o Japonii, grach, podróżach, książkach i codziennych obserwacjach.",
     contactInstagram: "Obserwuj @mazzipl",
@@ -902,7 +924,7 @@ translations.ja = {
   researchMapOneTitle: "多言語の教室",
   researchMapOneBody: "教室活動と振り返りを通して、違い、自信、帰属意識を捉えます。",
   researchMapOneEvidenceTitle: "15週間の授業研究",
-  researchMapOneEvidenceBody: "critical incidents、振り返り課題、2023年の査読論文。",
+  researchMapOneEvidenceBody: "クリティカル・インシデント、振り返り課題、2023年の査読論文。",
   researchMapTwoTitle: "語学学習システム",
   researchMapTwoBody: "英語と日本語の語彙を、NLP、システム設計、ユーザー評価から研究します。",
   researchMapTwoEvidenceTitle: "NLPシステム設計",
@@ -943,6 +965,16 @@ translations.ja = {
   galleryCaptionTwo: "英語で教えること：質問のための余白",
   galleryCaptionThree: "準備、テクノロジー、そして存在感",
   galleryCaptionFour: "多様な視点でできた教室",
+  caseChapterLabel: "事例を選ぶ",
+  caseChapterPrefd: "APU Pre-FD",
+  caseChapterIntercultural: "異文化コミュニケーション",
+  caseChapterGames: "Video Games in Society",
+  caseChapterSpace: "宇宙マネジメント",
+  essayChapterLabel: "このエッセイの流れ",
+  essayChapterTutorial: "チュートリアルはすぐに終わる",
+  essayChapterJapan: "日本はボーナスマップではない",
+  essayChapterMagazine: "ゲーム雑誌と大学",
+  essayChapterTogether: "世界を一緒に読む",
   caseStudiesEyebrow: "実践の例",
   caseStudiesTitle: "教育・ファシリテーションの四つの事例。",
   caseStudiesDeck: "どの事例も具体的な教育上の問題から始まり、設計上の応答を示し、参加者が何を行い、つくり、持ち帰れたかという根拠で結びます。",
@@ -1033,7 +1065,7 @@ translations.ja = {
   identityStrip: "教育開発センター・国際プログラム・大学院・多言語で教えるチームのために",
   startHereEyebrow: "ここから始める",
   startHereNavLabel: "ポートフォリオを巡る三つの入口",
-  startHereTitle: "探しているものに最も近い仕事から、ご覧ください。",
+  startHereTitle: "関心に近い分野からご覧ください。",
   startHereDeck: "教育・ファカルティ・ディベロップメント、研究、執筆から選べます。それぞれの入口から関連するプロジェクトと資料へ進みます。",
   startHereTeachingAudience: "教育者・教育機関の方へ",
   startHereTeachingTitle: "教育とファカルティ・ディベロップメント",
@@ -1049,23 +1081,24 @@ translations.ja = {
   startHereWritingLink: "執筆を見る →",
   trajectoryEyebrow: "背景",
   trajectoryTitle: "クラクフ、北海道、別府での学びと仕事。",
-  trajectoryBodyOne: "クラクフで言語と文学を学んだ後、MEXT奨学生として来日し、北海道大学で情報科学の博士号を取得しました。専門は自然言語処理です。",
+  trajectoryBodyOne: "クラクフで言語と文学を学んだ後、文部科学省の国費留学生として来日し、北海道大学で情報科学の博士号を取得しました。専門は自然言語処理です。",
   trajectoryBodyTwo: "約30年にわたりMazziとしてポーランドの読者に執筆してきました。大学では、語学学習システム、自然言語処理、異文化クラスルーム、ファカルティ・ディベロップメントに取り組んできました。",
   timelineEyebrow: "いくつかの座標",
   timelineTitle: "研究・教育・執筆の主な歩み。",
   timelineOneTitle: "日本での出発",
-  timelineOneBody: "MEXT奨学生として来日し、言語のあいだで生きる日々の仕事を学び始めます。",
+  timelineOneBody: "文部科学省の国費留学生として来日し、複数の言語のあいだで暮らし、働く日々が始まりました。",
   timelineOneLink: "活動記録を見る ↗",
   timelineTwoTitle: "情報科学の博士研究",
   timelineTwoBody: "北海道大学の情報科学博士課程を経て、文脈、選択、学習者経験を中心に据えるCo-MIXの語学学習システム研究へ進みました。",
   timelineTwoLink: "Co-MIXの研究を見る ↗",
   timelineThreeTitle: "ファカルティ・ディベロップメント研修",
-  timelineThreeBody: "英語で教えることと異文化コミュニケーションについての招待ワークショップが、研究の問いを生きた教室の仕事へつなげます。",
+  timelineThreeBody: "英語で教えることと異文化コミュニケーションをテーマにした招待ワークショップを通じて、研究上の問いを実際の教室での実践へつなげました。",
   timelineThreeLink: "教育実践を見る ↗",
   timelineFourTitle: "教室からの根拠",
   timelineFourBody: "15週間の研究が、学生の振り返りと実践を通じて異文化学習を可視化しました。",
   timelineFourLink: "研究を読む ↗",
-  timelineFiveTitle: "APU・別府",
+  timelineFiveYear: "2025年–現在",
+    timelineFiveTitle: "APU・別府",
   timelineFiveBody: "APUでは、異文化学習、ファカルティ・ディベロップメント、教育、パブリック・コミュニケーションに取り組んでいます。",
   timelineFiveLink: "APUのプロフィールを読む ↗",
   bioEyebrow: "仕事の進め方",
@@ -1095,7 +1128,7 @@ translations.ja = {
   workshopEyebrow: "ワークショップのご案内",
   workshopTitle: "教職員、大学院生、教育チームのための依頼型セッション。",
   workshopModelEyebrow: "設計の原則",
-  workshopModelTitle: "月曜日にすぐ使えるものを持ち帰れるように。",
+  workshopModelTitle: "次の授業ですぐ使えるものを持ち帰れるように。",
   workshopModelBody: "理論は簡潔にし、実際の授業、難しい対話、プログラム上の判断に取り組む時間を十分に取ります。テンプレート、仲間からのフィードバック、リハーサル、振り返りによって、所属機関に合った実用的な成果物と次の一歩をつくります。",
   workshopOutputOne: "1枚の授業設計図",
   workshopOutputTwo: "整合性のある学習活動",
@@ -1113,7 +1146,7 @@ translations.ja = {
   proofThreeLabel: "2022年・AGH科学技術大学",
   proofThreeTitle: "国際的な教育についての招待講演",
   proofThreeBody: "ポーランド、日本、イタリアにおける教育を比較し、異文化的な文脈を議論の中心に置いたウェビナーです。",
-  proofFourLabel: "2025–26年・立命館スペースマネジメントプログラム",
+  proofFourLabel: "2025–26年・立命館宇宙マネジメントプログラム",
   proofFourTitle: "学際的な宇宙分野教育のファシリテーター",
   proofFourBody: "2年間にわたり、異文化コミュニケーション、リーダーシップ、プレゼンテーション、フィードバック、国際プロジェクト協働を、多様な学生コホートとともに支えてきました。",
   bridgeEyebrow: "大学とメディアでの仕事",
@@ -1153,7 +1186,7 @@ translations.ja = {
   downloadBrief: "ワークショップ概要をダウンロード（英語PDF）",
   contactProfilesEyebrow: "関連リンク",
   contactProfilesTitle: "所属、研究、発信を確認できる公式リンク。",
-  contactInstagramEyebrow: "From Japan, Mostly",
+  contactInstagramEyebrow: "主に日本から",
   contactInstagramTitle: "CVの見出しには入らない、小さな日々の記録。",
   contactInstagramBody: "日本、ゲーム、旅、本、日々の観察についての投稿です。",
   contactInstagram: "@mazzipl を見る",
@@ -1742,6 +1775,25 @@ const coMixCopy = {
     attemptMany: " after {count} attempts and staged support",
     nextScene: "Continue to the next scene",
     restart: "Run the story again",
+    sessionStars: "Stars · {count} of 9",
+    sceneStars: "Stars for this scene: {stars}",
+    starRule: "3 stars: right first time, no clues. 2 stars: one clue or a second try.",
+    collection: "Word collection · {count} of {total}",
+    collectionHint: "Click highlighted words in the story to collect them. Try Stretch to meet more words.",
+    recapButton: "Try the one-week-later challenge",
+    recapKicker: "Bonus round",
+    recapTitle: "One week later: do you still remember?",
+    recapIntro: "Quick questions from Aiko's whole day, using the words you met. Choose the meaning.",
+    recapQuestion: "{number} of {total} · What does {word} mean?",
+    recapCorrect: "Yes.",
+    recapIncorrect: "Not this time: {word} means {meaning}.",
+    recapScore: "You remembered {score} of {total}.",
+    recapResults: [
+      "This is normal: one meeting is rarely enough. Run the story again and watch the words come back.",
+      "Good start. The words you missed are a reason for a second reading.",
+      "Strong recall. Meeting the words in context helped them stay.",
+      "Perfect recall. Every word came back after a week of imaginary time.",
+    ],
   },
   pl: {
     questions: {
@@ -1795,6 +1847,25 @@ const coMixCopy = {
     attemptMany: " po {count} próbach i etapowej podpowiedzi",
     nextScene: "Przejdź do kolejnej sceny",
     restart: "Przejdź historię jeszcze raz",
+    sessionStars: "Gwiazdki · {count} z 9",
+    sceneStars: "Gwiazdki za tę scenę: {stars}",
+    starRule: "3 gwiazdki: dobrze za pierwszym razem i bez podpowiedzi. 2 gwiazdki: jedna podpowiedź albo druga próba.",
+    collection: "Kolekcja słów · {count} z {total}",
+    collectionHint: "Klikaj wyróżnione słowa w historii, żeby je zebrać. Wybierz tryb „Wyzwanie”, żeby spotkać więcej słów.",
+    recapButton: "Sprawdź się tydzień później",
+    recapKicker: "Runda bonusowa",
+    recapTitle: "Tydzień później: czy nadal pamiętasz?",
+    recapIntro: "Kilka szybkich pytań z całego dnia Aiko, ze słowami, które już znasz. Wybierz znaczenie.",
+    recapQuestion: "{number} z {total} · Co znaczy {word}?",
+    recapCorrect: "Tak.",
+    recapIncorrect: "Tym razem nie: {word} znaczy {meaning}.",
+    recapScore: "Pamiętasz {score} z {total}.",
+    recapResults: [
+      "To normalne: jedno spotkanie ze słowem rzadko wystarcza. Przejdź historię jeszcze raz i zobacz, jak słowa wracają.",
+      "Dobry początek. Słowa, które umknęły, to dobry powód, żeby przeczytać historię jeszcze raz.",
+      "Bardzo dobrze. Spotkanie słów w kontekście pomogło je zapamiętać.",
+      "Wszystko pamiętasz. Każde słowo wróciło po tygodniu wyobrażonego czasu.",
+    ],
   },
 };
 
@@ -1845,6 +1916,8 @@ document.querySelectorAll("[data-comix-demo]").forEach((demo) => {
   let hintLevel = 0;
   let choicesVisible = false;
   const completedScenes = new Set();
+  const sceneStars = {};
+  const collected = { "en-ja": new Set(), "jp-en": new Set() };
   let learning = { read: true, notice: false, recall: false, reuse: false };
   const sceneOrder = ["arrival", "task", "support"];
 
@@ -1872,6 +1945,142 @@ document.querySelectorAll("[data-comix-demo]").forEach((demo) => {
     if (sessionLabel) sessionLabel.textContent = ui.session.replace("{count}", String(completedScenes.size));
   };
 
+  const starText = (count) => `${"★".repeat(count)}${"☆".repeat(3 - count)}`;
+  const totalStars = () => Object.values(sceneStars).reduce((sum, value) => sum + value, 0);
+  const allTargets = () => {
+    const words = new Map();
+    sceneOrder.forEach((sceneName) => {
+      const example = currentMode().scenes[sceneName];
+      [...example.light, ...example.rich].forEach((part) => {
+        if (typeof part !== "string" && !words.has(part.word)) words.set(part.word, part);
+      });
+    });
+    return [...words.values()];
+  };
+  const progressPanel = demo.querySelector("[data-comix-progress]");
+  const collectionPanel = document.createElement("div");
+  collectionPanel.className = "comix-collection";
+  collectionPanel.setAttribute("aria-live", "polite");
+  progressPanel?.after(collectionPanel);
+  const renderCollection = () => {
+    const targets = allTargets();
+    const have = collected[mode];
+    collectionPanel.replaceChildren();
+    const head = document.createElement("div");
+    head.className = "comix-collection-head";
+    const label = document.createElement("strong");
+    label.textContent = ui.collection.replace("{count}", String(targets.filter((t) => have.has(t.word)).length)).replace("{total}", String(targets.length));
+    const stars = document.createElement("span");
+    stars.textContent = ui.sessionStars.replace("{count}", String(totalStars()));
+    head.append(label, stars);
+    const list = document.createElement("ul");
+    targets.forEach((target) => {
+      const item = document.createElement("li");
+      const found = have.has(target.word);
+      item.className = found ? "is-found" : "";
+      item.lang = currentMode().language === "en" ? "ja" : "en";
+      item.textContent = found ? target.word : "?";
+      if (found) item.title = target.meaning;
+      list.append(item);
+    });
+    const hint = document.createElement("p");
+    hint.textContent = targets.every((t) => have.has(t.word)) ? ui.starRule : ui.collectionHint;
+    collectionPanel.append(head, list, hint);
+  };
+  const collect = (word) => {
+    if (!word || collected[mode].has(word)) return;
+    collected[mode].add(word);
+    renderCollection();
+    collectionPanel.querySelectorAll("li.is-found").forEach((item) => {
+      if (item.textContent === word) item.classList.add("is-new");
+    });
+  };
+
+  const startRecap = () => {
+    if (!completePanel) return;
+    const everyone = allTargets();
+    const seen = everyone.filter((target) => collected[mode].has(target.word));
+    const pool = seen.length >= 3 ? seen : everyone;
+    const questions = [...pool].sort(() => Math.random() - 0.5).slice(0, 5);
+    let index = 0;
+    let score = 0;
+    const box = document.createElement("div");
+    box.className = "comix-recap";
+    completePanel.replaceChildren(box);
+    const ask = () => {
+      box.replaceChildren();
+      const kicker = document.createElement("span");
+      kicker.textContent = ui.recapKicker;
+      const title = document.createElement("strong");
+      title.textContent = ui.recapTitle;
+      box.append(kicker, title);
+      if (index >= questions.length) {
+        const result = document.createElement("p");
+        result.className = "comix-recap-score";
+        result.textContent = ui.recapScore.replace("{score}", String(score)).replace("{total}", String(questions.length));
+        const comment = document.createElement("p");
+        comment.textContent = ui.recapResults[score === questions.length ? 3 : score >= 3 ? 2 : score >= 2 ? 1 : 0];
+        const again = document.createElement("button");
+        again.type = "button";
+        again.textContent = ui.restart;
+        again.addEventListener("click", () => {
+          completedScenes.clear();
+          Object.keys(sceneStars).forEach((key) => delete sceneStars[key]);
+          scene = sceneOrder[0];
+          restoreCompletePanel();
+          resetLearning();
+          updateButtons();
+          render();
+          passage?.focus({ preventScroll: true });
+        });
+        box.append(result, comment, again);
+        if (score === questions.length) {
+          demo.classList.add("is-celebrating");
+          window.setTimeout(() => demo.classList.remove("is-celebrating"), 900);
+        }
+        return;
+      }
+      const target = questions[index];
+      const intro = document.createElement("p");
+      intro.textContent = index === 0 ? ui.recapIntro : "";
+      const prompt = document.createElement("p");
+      prompt.className = "comix-recap-question";
+      prompt.textContent = ui.recapQuestion.replace("{number}", String(index + 1)).replace("{total}", String(questions.length)).replace("{word}", target.word);
+      const options = [target, ...everyone.filter((t) => t.meaning !== target.meaning).sort(() => Math.random() - 0.5).slice(0, 2)]
+        .sort(() => Math.random() - 0.5);
+      const row = document.createElement("div");
+      row.className = "comix-demo-reuse-options";
+      const note = document.createElement("p");
+      note.className = "comix-demo-reuse-feedback";
+      note.setAttribute("aria-live", "polite");
+      options.forEach((option) => {
+        const button = document.createElement("button");
+        button.type = "button";
+        button.textContent = option.meaning;
+        button.addEventListener("click", () => {
+          const correct = option === target;
+          if (correct) score += 1;
+          row.querySelectorAll("button").forEach((item) => { item.disabled = true; });
+          button.classList.add(correct ? "is-correct" : "is-incorrect");
+          note.textContent = correct ? ui.recapCorrect : ui.recapIncorrect.replace("{word}", target.word).replace("{meaning}", target.meaning);
+          note.classList.toggle("is-incorrect", !correct);
+          collect(target.word);
+          index += 1;
+          window.setTimeout(ask, correct ? 700 : 1500);
+        });
+        row.append(button);
+      });
+      if (intro.textContent) box.append(intro);
+      box.append(prompt, row, note);
+      row.querySelector("button")?.focus({ preventScroll: true });
+    };
+    ask();
+  };
+  const completeTemplate = completePanel ? [...completePanel.childNodes] : [];
+  const restoreCompletePanel = () => {
+    if (completePanel && !completePanel.contains(completeTitle)) completePanel.replaceChildren(...completeTemplate);
+  };
+
   const setFeedback = (message = "", isIncorrect = false) => {
     if (!feedback) return;
     feedback.textContent = message;
@@ -1887,6 +2096,7 @@ document.querySelectorAll("[data-comix-demo]").forEach((demo) => {
     if (wordExample) wordExample.textContent = target.example ? `${ui.exampleLabel}: ${target.example} — ${target.translation}` : "";
     if (wordWhy) wordWhy.textContent = `${ui.whyLabel}: ${demo.dataset.comixUi === "pl" ? ui.whyGeneric : (target.why || ui.whyGeneric)}`;
     learning.notice = true;
+    collect(target.word);
     updateProgress();
   };
 
@@ -1965,13 +2175,26 @@ document.querySelectorAll("[data-comix-demo]").forEach((demo) => {
           reuseOptions.querySelectorAll("button").forEach((item) => { item.disabled = true; });
           if (completePanel) completePanel.hidden = false;
           if (completeTitle) completeTitle.textContent = ui.completeTitle;
+          const stars = attempts <= 1 && hintLevel === 0 && !meaningsVisible ? 3 : attempts <= 2 && hintLevel <= 1 ? 2 : 1;
+          sceneStars[scene] = Math.max(sceneStars[scene] || 0, stars);
           if (completeBody) {
             const attemptText = attempts === 1
               ? ui.attemptOnce
               : ui.attemptMany.replace("{count}", String(attempts));
-            completeBody.textContent = ui.completeBody.replace("{attempts}", attemptText);
+            completeBody.textContent = `${ui.completeBody.replace("{attempts}", attemptText)} ${ui.sceneStars.replace("{stars}", starText(stars))}`;
           }
           if (nextButton) nextButton.textContent = completedScenes.size === sceneOrder.length ? ui.restart : ui.nextScene;
+          completePanel?.querySelector(".comix-recap-start")?.remove();
+          if (completedScenes.size === sceneOrder.length && completePanel) {
+            const recapButton = document.createElement("button");
+            recapButton.type = "button";
+            recapButton.className = "comix-recap-start";
+            recapButton.textContent = ui.recapButton;
+            recapButton.addEventListener("click", startRecap);
+            nextButton?.before(recapButton);
+          }
+          renderCollection();
+          updateButtons();
           updateProgress();
         }
       });
@@ -2020,9 +2243,12 @@ document.querySelectorAll("[data-comix-demo]").forEach((demo) => {
       hintText.textContent = "";
     }
     if (hintButton) hintButton.textContent = ui.hintButton;
+    restoreCompletePanel();
+    completePanel?.querySelector(".comix-recap-start")?.remove();
     renderTargets(targets);
     renderAnswerChoices();
     renderReuse();
+    renderCollection();
     updateProgress();
   };
 
@@ -2033,7 +2259,10 @@ document.querySelectorAll("[data-comix-demo]").forEach((demo) => {
     choicesVisible = false;
     if (hintButton) hintButton.disabled = false;
     learning = { read: true, notice: false, recall: false, reuse: false };
-    if (resetSession) completedScenes.clear();
+    if (resetSession) {
+      completedScenes.clear();
+      Object.keys(sceneStars).forEach((key) => delete sceneStars[key]);
+    }
   };
 
   const updateButtons = () => {
@@ -2047,6 +2276,18 @@ document.querySelectorAll("[data-comix-demo]").forEach((demo) => {
       button.classList.toggle("is-active", active);
       button.classList.toggle("is-complete", completedScenes.has(button.dataset.comixScene));
       button.setAttribute("aria-pressed", String(active));
+      let badge = button.querySelector(".comix-scene-stars");
+      const earned = sceneStars[button.dataset.comixScene];
+      if (earned && !badge) {
+        badge = document.createElement("span");
+        badge.className = "comix-scene-stars";
+        badge.setAttribute("aria-hidden", "true");
+        button.append(badge);
+      }
+      if (badge) {
+        if (earned) badge.textContent = ` ${starText(earned)}`;
+        else badge.remove();
+      }
     });
     densityButtons.forEach((button) => {
       const active = button.dataset.comixDensity === density;
@@ -2064,6 +2305,7 @@ document.querySelectorAll("[data-comix-demo]").forEach((demo) => {
     if (correct) {
       learning.notice = true;
       learning.recall = true;
+      collect(currentTarget()?.word);
       renderReuse();
       updateProgress();
     } else {
@@ -2141,6 +2383,7 @@ document.querySelectorAll("[data-comix-demo]").forEach((demo) => {
   nextButton?.addEventListener("click", () => {
     if (completedScenes.size === sceneOrder.length) {
       completedScenes.clear();
+      Object.keys(sceneStars).forEach((key) => delete sceneStars[key]);
       scene = sceneOrder[0];
     } else {
       const nextIncomplete = sceneOrder.find((item) => !completedScenes.has(item));
@@ -2768,16 +3011,323 @@ const writingGamebookCopy = {
   },
 };
 
+// Extra content for the Tokyo Game Show story: the clock, chance encounters, pocket items,
+// the secret ending and the magazine cover shown at every ending.
+const writingGamebookExtras = {
+  en: {
+    clock: "Clock",
+    timeLeft: "{left} left",
+    hallClosed: "hall closing",
+    pocket: "Pocket",
+    pocketEmpty: "Empty, apart from a pen.",
+    locked: "Needs: {item}",
+    surprise: "Surprise",
+    added: "Added to your pocket: {item}",
+    endings: "Endings",
+    secretEnding: "Secret ending",
+    notFound: "Not found yet",
+    coverHeading: "Your cover",
+    coverMasthead: "PRESS PASS",
+    coverIssue: "Tokyo Game Show special · fictional cover",
+    editorGrade: "Editor's grade",
+    editorSays: "Editor's note",
+    saveCover: "Save the cover (PNG)",
+    shareCover: "Share the cover",
+    coverSaved: "Cover saved",
+    coverFootnote: "mazur.jp · a fictional cover from an interactive story",
+    gradeComments: {
+      "A+": "Hold the front page. Nobody else got that moment.",
+      A: "Clear, vivid and on time. I would run it as it is.",
+      B: "Good material. Cut the first paragraph and open with your best detail.",
+      C: "There is a story in here. Next time: more notes, fewer queues.",
+    },
+    itemNames: {
+      businessCard: "the student team's business card",
+      demoCode: "a demo code card",
+      tip: "a colleague's tip",
+    },
+    extraNotes: {
+      cosplay: "a stranger's sword",
+      mascot: "a mascot in the corridor",
+      legend: "the legend at the side stage",
+    },
+    coverLines: {
+      crowd: "Inside the human weather system",
+      queue: "The queue as a ritual",
+      missingInvite: "The invitation that vanished",
+      quietBooth: "Quiet booths, loud ideas",
+      water: "Yes, the water is very shiny",
+      student: "The makers at the folding tables",
+      redWire: "We cut the red wire",
+      merch: "Why fans queue for a T-shirt",
+      train: "One stop past Chiba",
+      player: "What players actually do",
+      cosplay: "Holding a stranger's sword",
+      mascot: "Cornered by a mascot",
+      legend: "A legend at the side stage",
+    },
+    encounters: {
+      cosplay: { text: "A cosplayer in full armour asks you to hold their sword while they fix a strap. Now you know exactly how heavy fandom is.", note: "cosplay", time: 10 },
+      vending: { text: "A vending machine offers cold green tea at exactly the right moment. One bar of energy comes back.", energy: 1, time: 5 },
+      pr: { text: "A PR person mistakes you for someone important and presses a demo code card into your hand.", item: "demoCode", time: 5 },
+      colleague: { text: "An old colleague from another magazine leans over: a legendary producer may drop by the side stage this afternoon.", item: "tip", time: 5 },
+      lanyard: { text: "Your lanyard snaps. Fifteen minutes and a borrowed strip of tape later, you are official again.", time: 15 },
+      mascot: { text: "A giant mascot blocks the corridor and will not move until you take a photo together.", note: "mascot", time: 10 },
+    },
+    arrivals: {
+      invite: "While you wait, the desk clerk mentions that a legendary producer may visit the side stage later.",
+      studentProject: "Before you sit down, the team lead hands you a business card with a hand-drawn controller on it.",
+      waterDemo: "On the way out, the host gives everyone a demo code card for the big game.",
+    },
+    newChoices: {
+      sideHall: [{ label: "Follow the tip to the side stage", detail: "If the rumour is true, the quiet end of the hall is about to get loud.", next: "sideStage", requires: "tip", note: "legend", energy: -1, time: 20 }],
+      studentProject: [{ label: "Take the team's card to the side stage", detail: "If the rumour is true, someone there should see this cardboard controller.", next: "sideStage", requires: "tip", note: "legend", energy: -1, time: 20 }],
+      showFloor: [{ label: "Use the demo code at the legendary game", detail: "The card says ‘priority’. Time to find out what that means here.", next: "fastDemo", requires: "demoCode", note: "player", energy: 0, time: 30 }],
+      monsterLine: [{ label: "Remember the demo code in your pocket", detail: "Somewhere there is a shorter queue for people with cards like yours.", next: "fastDemo", requires: "demoCode", note: "player", energy: 0, time: 15 }],
+      humanMoment: [{ label: "Follow the tip to the side stage", detail: "The room is warm. The rumour says the next one will be warmer.", next: "sideStage", requires: "tip", note: "legend", energy: -1, time: 20 }],
+    },
+    scenes: {
+      fastDemo: {
+        title: "Priority, it turns out, means a different queue. A shorter one.",
+        body: "Fifteen minutes later you are holding the controller. The game is loud, generous and exactly as polished as promised. The person beside you wears a staff badge and quietly watches players’ hands rather than the screen.",
+        choices: [
+          { label: "Write about what your hands remember", detail: "Weight, rhythm, the moment the controller stopped feeling new.", next: "detail", note: "player", energy: -1, time: 20 },
+          { label: "Ask the developer what they watch for", detail: "People who make games often look at players, not pixels.", next: "humanMoment", note: "player", energy: 0, time: 20 },
+          { label: "Mention the side-stage rumour", detail: "The developer smiles in a way that sounds like confirmation.", next: "sideStage", requires: "tip", note: "legend", energy: -1, time: 20 },
+        ],
+      },
+      sideStage: {
+        title: "The side stage is half empty. Then it isn’t.",
+        body: "A legendary producer steps up for an unannounced ten-minute chat. Thirty people become three hundred. You are close enough to ask one question, if you are quick and polite.",
+        choices: [
+          { label: "Ask the question every magazine asks", detail: "Safe, quotable and almost identical to every other report.", next: "detail", note: "legend", energy: -1, time: 20 },
+          { label: "Introduce the student team and their cardboard controller", detail: "A small booth, a big name and a hand-drawn business card.", next: "perfectDay", requires: "businessCard", note: "student", energy: -1, time: 30 },
+          { label: "Watch the faces in the crowd instead", detail: "Three hundred people leaning forward is also a quotation.", next: "humanMoment", note: "player", energy: 0, time: 15 },
+        ],
+      },
+      closingEnd: {
+        kind: "Your field note became a race against the clock",
+        title: "The announcement says the hall is closing. Your notebook disagrees.",
+        body: "Staff begin folding the signs while you are still writing. You did not see everything; nobody ever does. What you have is a day measured in queues, doors and small decisions, and a reader can follow that.",
+        lesson: "Editorial move: when time runs out, let the clock become the structure of the piece.",
+        lead: "Tokyo Game Show ended for me at exactly two o’clock, somewhere near",
+      },
+      perfectDay: {
+        kind: "Secret ending · The perfect day",
+        title: "A legend, a student team and a cardboard controller in the same photo.",
+        body: "You walk the producer twelve metres to a folding table. The students go silent, then all start talking at once. He presses the cardboard button, laughs at the steam and asks how they wired it. You no longer need your question. You only need to write down what happens next.",
+        lesson: "Editorial move: sometimes the best thing a reporter can do is connect people, then step out of the frame.",
+        lead: "The best interview at Tokyo Game Show was one I did not conduct. It happened beside",
+      },
+    },
+    headlines: {
+      detail: "The Show in Five Small Details",
+      crowdEnd: "We Never Got In. Here Is What We Saw.",
+      inboxEnd: "The Email That Never Came",
+      redWireEnd: "We Cut the Red Wire",
+      trainEnd: "One Stop Past Chiba",
+      exhaustionEnd: "Out of Energy, Full of Notes",
+      closingEnd: "Four Hours, One Badge",
+      perfectDay: "The Legend Pressed the Cardboard Button",
+    },
+    hints: {
+      detail: "Collect a few good details and stop at the right moment.",
+      crowdEnd: "Stay with the queue.",
+      inboxEnd: "Trust your inbox a little too much.",
+      redWireEnd: "Every student project needs a brave volunteer.",
+      trainEnd: "Chase one more story than your body allows.",
+      exhaustionEnd: "Spend your energy faster than your time.",
+      closingEnd: "Use all four hours.",
+      perfectDay: "Some people at the show should meet. Keep their card and listen to rumours.",
+    },
+  },
+  pl: {
+    clock: "Zegar",
+    timeLeft: "zostało {left}",
+    hallClosed: "hala się zamyka",
+    pocket: "Kieszeń",
+    pocketEmpty: "Pusto, nie licząc długopisu.",
+    locked: "Potrzebne: {item}",
+    surprise: "Niespodzianka",
+    added: "Do kieszeni trafia: {item}",
+    endings: "Zakończenia",
+    secretEnding: "Ukryte zakończenie",
+    notFound: "Jeszcze nieodkryte",
+    coverHeading: "Twoja okładka",
+    coverMasthead: "PRESS PASS",
+    coverIssue: "Wydanie specjalne z Tokyo Game Show · okładka fikcyjna",
+    editorGrade: "Ocena redaktora",
+    editorSays: "Uwaga redaktora",
+    saveCover: "Zapisz okładkę (PNG)",
+    shareCover: "Udostępnij okładkę",
+    coverSaved: "Okładka zapisana",
+    coverFootnote: "mazur.jp · fikcyjna okładka z interaktywnej opowieści",
+    gradeComments: {
+      "A+": "Zatrzymać druk! Nikt inny nie ma tej sceny.",
+      A: "Jasno, plastycznie i na czas. Puszczam bez poprawek.",
+      B: "Dobry materiał. Wytnij pierwszy akapit i zacznij od najlepszego szczegółu.",
+      C: "Gdzieś tu jest tekst. Następnym razem: więcej notatek, mniej kolejek.",
+    },
+    itemNames: {
+      businessCard: "wizytówka studenckiego zespołu",
+      demoCode: "karta z kodem do dema",
+      tip: "cynk od kolegi po fachu",
+    },
+    extraNotes: {
+      cosplay: "miecz nieznajomej osoby",
+      mascot: "maskotka na korytarzu",
+      legend: "legenda na bocznej scenie",
+    },
+    extraNotesGenitive: {
+      cosplay: "miecza nieznajomej osoby",
+      mascot: "maskotki na korytarzu",
+      legend: "legendy na bocznej scenie",
+    },
+    coverLines: {
+      crowd: "W środku ludzkiego frontu atmosferycznego",
+      queue: "Kolejka jako rytuał",
+      missingInvite: "Zaproszenie, które zniknęło",
+      quietBooth: "Ciche stoiska, głośne pomysły",
+      water: "Tak, woda naprawdę błyszczy",
+      student: "Twórcy przy składanych stolikach",
+      redWire: "Przecięliśmy czerwony kabel",
+      merch: "Dlaczego fani stoją w kolejce po koszulkę",
+      train: "Jedna stacja za Chibą",
+      player: "Co naprawdę robią gracze",
+      cosplay: "Z cudzym mieczem w ręku",
+      mascot: "Osaczeni przez maskotkę",
+      legend: "Legenda na bocznej scenie",
+    },
+    encounters: {
+      cosplay: { text: "Osoba w pełnej zbroi cosplayowej prosi, żebyś potrzymał jej miecz, kiedy poprawia pasek. Teraz już wiesz, ile waży fandom.", note: "cosplay", time: 10 },
+      vending: { text: "Automat oferuje zimną zieloną herbatę dokładnie w odpowiedniej chwili. Wraca jedna kreska energii.", energy: 1, time: 5 },
+      pr: { text: "Ktoś z działu PR bierze cię za ważną osobę i wciska ci kartę z kodem do dema.", item: "demoCode", time: 5 },
+      colleague: { text: "Dawny kolega z innej redakcji pochyla się i szepcze: po południu na bocznej scenie może pojawić się legendarny producent.", item: "tip", time: 5 },
+      lanyard: { text: "Pęka smycz od identyfikatora. Piętnaście minut i pożyczony kawałek taśmy później znów jesteś oficjalnie akredytowany.", time: 15 },
+      mascot: { text: "Wielka maskotka blokuje korytarz i nie ruszy się, dopóki nie zrobicie sobie wspólnego zdjęcia.", note: "mascot", time: 10 },
+    },
+    arrivals: {
+      invite: "Kiedy czekasz, osoba przy stanowisku wspomina, że później na bocznej scenie może pojawić się legendarny producent.",
+      studentProject: "Zanim zdążysz usiąść, lider zespołu wręcza ci wizytówkę z ręcznie narysowanym kontrolerem.",
+      waterDemo: "Przy wyjściu prowadzący rozdaje wszystkim karty z kodem do dema wielkiej gry.",
+    },
+    newChoices: {
+      sideHall: [{ label: "Idź za cynkiem na boczną scenę", detail: "Jeśli plotka jest prawdziwa, cichy koniec hali zaraz zrobi się głośny.", next: "sideStage", requires: "tip", note: "legend", energy: -1, time: 20 }],
+      studentProject: [{ label: "Zabierz wizytówkę zespołu na boczną scenę", detail: "Jeśli plotka się potwierdzi, ktoś tam powinien zobaczyć ten kartonowy kontroler.", next: "sideStage", requires: "tip", note: "legend", energy: -1, time: 20 }],
+      showFloor: [{ label: "Użyj kodu przy legendarnej grze", detail: "Na karcie jest napisane „priorytet”. Czas sprawdzić, co to tu znaczy.", next: "fastDemo", requires: "demoCode", note: "player", energy: 0, time: 30 }],
+      monsterLine: [{ label: "Przypomnij sobie o kodzie w kieszeni", detail: "Gdzieś jest krótsza kolejka dla ludzi z takimi kartami.", next: "fastDemo", requires: "demoCode", note: "player", energy: 0, time: 15 }],
+      humanMoment: [{ label: "Idź za cynkiem na boczną scenę", detail: "W tej sali jest ciepło. Plotka mówi, że w następnej będzie goręcej.", next: "sideStage", requires: "tip", note: "legend", energy: -1, time: 20 }],
+    },
+    scenes: {
+      fastDemo: {
+        title: "Okazuje się, że „priorytet” to inna kolejka. Krótsza.",
+        body: "Piętnaście minut później trzymasz kontroler. Gra jest głośna, hojna i dokładnie tak dopracowana, jak obiecywano. Osoba obok ma identyfikator zespołu i po cichu patrzy na dłonie graczy, a nie na ekran.",
+        choices: [
+          { label: "Opisz, co zapamiętały twoje dłonie", detail: "Ciężar, rytm i moment, w którym kontroler przestał być nowy.", next: "detail", note: "player", energy: -1, time: 20 },
+          { label: "Zapytaj twórcę, na co patrzy", detail: "Ludzie, którzy robią gry, często obserwują graczy, a nie piksele.", next: "humanMoment", note: "player", energy: 0, time: 20 },
+          { label: "Wspomnij o plotce z bocznej sceny", detail: "Uśmiech twórcy brzmi jak potwierdzenie.", next: "sideStage", requires: "tip", note: "legend", energy: -1, time: 20 },
+        ],
+      },
+      sideStage: {
+        title: "Boczna scena jest w połowie pusta. A potem już nie.",
+        body: "Legendarny producent wchodzi na scenę na niezapowiedzianą, dziesięciominutową rozmowę. Trzydzieści osób zamienia się w trzysta. Stoisz na tyle blisko, żeby zadać jedno pytanie, jeśli zrobisz to szybko i grzecznie.",
+        choices: [
+          { label: "Zadaj pytanie, które zadaje każda redakcja", detail: "Bezpieczne, łatwe do zacytowania i niemal identyczne jak w innych relacjach.", next: "detail", note: "legend", energy: -1, time: 20 },
+          { label: "Przedstaw mu studencki zespół i ich kartonowy kontroler", detail: "Małe stoisko, wielkie nazwisko i ręcznie rysowana wizytówka.", next: "perfectDay", requires: "businessCard", note: "student", energy: -1, time: 30 },
+          { label: "Zamiast tego patrz na twarze w tłumie", detail: "Trzysta osób pochylonych do przodu to też cytat.", next: "humanMoment", note: "player", energy: 0, time: 15 },
+        ],
+      },
+      closingEnd: {
+        kind: "Twoja notatka stała się wyścigiem z czasem",
+        title: "Komunikat mówi, że hala się zamyka. Twój notatnik się z tym nie zgadza.",
+        body: "Obsługa składa tablice, a ty wciąż piszesz. Nie zobaczyłeś wszystkiego, nikt nigdy nie widzi. Masz za to dzień zmierzony kolejkami, drzwiami i drobnymi decyzjami, a za czymś takim czytelnik potrafi pójść.",
+        lesson: "Ruch redakcyjny: kiedy kończy się czas, niech zegar stanie się konstrukcją tekstu.",
+        lead: "Tokyo Game Show skończyło się dla mnie punktualnie o czternastej, gdzieś w pobliżu {detailGenitive}",
+      },
+      perfectDay: {
+        kind: "Ukryte zakończenie · Idealny dzień",
+        title: "Legenda, studencki zespół i kartonowy kontroler na jednym zdjęciu.",
+        body: "Prowadzisz producenta dwanaście metrów do składanego stolika. Studenci najpierw milkną, a potem zaczynają mówić wszyscy naraz. On naciska kartonowy przycisk, śmieje się z pary i pyta, jak to podłączyli. Twoje pytanie nie jest już potrzebne. Wystarczy zapisać, co dzieje się dalej.",
+        lesson: "Ruch redakcyjny: czasem najlepsze, co może zrobić reporter, to połączyć ludzi i wyjść z kadru.",
+        lead: "Najlepszy wywiad na Tokyo Game Show przeprowadził ktoś inny. Wydarzył się w pobliżu {detailGenitive}",
+      },
+    },
+    headlines: {
+      detail: "Targi w pięciu drobnych szczegółach",
+      crowdEnd: "Nie weszliśmy. Oto, co zobaczyliśmy",
+      inboxEnd: "Mail, który nigdy nie przyszedł",
+      redWireEnd: "Przecięliśmy czerwony kabel",
+      trainEnd: "Jedna stacja za Chibą",
+      exhaustionEnd: "Bez energii, z pełnym notatnikiem",
+      closingEnd: "Cztery godziny, jedna akredytacja",
+      perfectDay: "Legenda nacisnęła kartonowy przycisk",
+    },
+    hints: {
+      detail: "Zbierz kilka dobrych szczegółów i zatrzymaj się w porę.",
+      crowdEnd: "Zostań przy kolejce.",
+      inboxEnd: "Zaufaj skrzynce odbiorczej odrobinę za bardzo.",
+      redWireEnd: "Każdy studencki projekt potrzebuje odważnego ochotnika.",
+      trainEnd: "Goń o jedną historię więcej, niż pozwala ci ciało.",
+      exhaustionEnd: "Wydawaj energię szybciej niż czas.",
+      closingEnd: "Wykorzystaj wszystkie cztery godziny.",
+      perfectDay: "Niektórzy ludzie na targach powinni się poznać. Zachowaj wizytówkę i słuchaj plotek.",
+    },
+  },
+};
+
+// How long each existing choice takes, in minutes (scene: [first, second, third choice]). Anything else takes 30.
+const writingGamebookChoiceMinutes = {
+  start: [30, 30, 20],
+  crowd: [30, 30, 20],
+  queueLogic: [20, 40, 20],
+  invite: [30, 20, 90],
+  sideHall: [30, 60, 20],
+  showFloor: [40, 30, 90],
+  waterDemo: [20, 15, 20],
+  studentProject: [10, 30, 20],
+  monsterLine: [40, 30, 60],
+  merchLine: [40, 90],
+  humanMoment: [20, 60],
+};
+
 document.querySelectorAll("[data-writing-gamebook]").forEach((gamebook) => {
   const language = gamebook.dataset.gameLanguage === "pl" ? "pl" : "en";
-  const copy = writingGamebookCopy[language];
+  const extras = writingGamebookExtras[language];
+  const copy = { ...writingGamebookCopy[language], ...extras.scenes };
+  copy.notes = { ...copy.notes, ...extras.extraNotes };
+  if (copy.leadNotesGenitive) copy.leadNotesGenitive = { ...copy.leadNotesGenitive, ...extras.extraNotesGenitive };
+
+  // Give every choice a duration, add the choices that need an item, and mark scenes that hand you something.
+  Object.entries(writingGamebookCopy[language]).forEach(([id, scene]) => {
+    if (!scene?.choices) return;
+    const minutes = writingGamebookChoiceMinutes[id] || [];
+    copy[id] = {
+      ...scene,
+      choices: [
+        ...scene.choices.map((choice, index) => ({ time: minutes[index] ?? 30, ...choice })),
+        ...(extras.newChoices[id] || []),
+      ],
+    };
+  });
+  const sceneItems = { invite: "tip", studentProject: "businessCard", waterDemo: "demoCode" };
+  Object.entries(sceneItems).forEach(([id, item]) => {
+    if (copy[id]) copy[id] = { ...copy[id], gives: item, arrival: extras.arrivals[id] };
+  });
+
   const stage = gamebook.querySelector("[data-writing-game-stage]");
-  const endingIds = ["detail", "crowdEnd", "inboxEnd", "redWireEnd", "trainEnd", "exhaustionEnd"];
+  const endingIds = ["detail", "crowdEnd", "inboxEnd", "redWireEnd", "trainEnd", "exhaustionEnd", "closingEnd", "perfectDay"];
+  const secretEndings = ["perfectDay"];
+  const dayLength = 240;
   const storageKey = `mazur-writing-gamebook-endings-${language}`;
   let currentId = "start";
   let step = 1;
   let energy = 4;
+  let minutes = 0;
   let notes = [];
+  let items = [];
+  let usedEncounters = [];
+  let encounter = null;
+  let arrivalItem = null;
   let visited = ["start"];
   let history = [];
   let discoveredEndings = new Set();
@@ -2797,55 +3347,71 @@ document.querySelectorAll("[data-writing-gamebook]").forEach((gamebook) => {
     }
   };
 
-  const snapshot = () => ({ currentId, step, energy, notes: [...notes], visited: [...visited] });
+  const element = (tag, className, text) => {
+    const node = document.createElement(tag);
+    if (className) node.className = className;
+    if (text !== undefined) node.textContent = text;
+    return node;
+  };
+
+  const snapshot = () => ({
+    currentId, step, energy, minutes, encounter, arrivalItem,
+    notes: [...notes], items: [...items], usedEncounters: [...usedEncounters], visited: [...visited],
+  });
 
   const restore = (state) => {
     if (!state) return;
-    currentId = state.currentId;
-    step = state.step;
-    energy = state.energy;
+    ({ currentId, step, energy, minutes, encounter, arrivalItem } = state);
     notes = [...state.notes];
+    items = [...state.items];
+    usedEncounters = [...state.usedEncounters];
     visited = [...state.visited];
     render();
   };
 
+  const clockText = (elapsed) => {
+    const total = 10 * 60 + Math.min(elapsed, dayLength);
+    return `${Math.floor(total / 60)}:${String(total % 60).padStart(2, "0")}`;
+  };
+
+  const durationText = (value) => {
+    const hours = Math.floor(value / 60);
+    const rest = value % 60;
+    if (language === "pl") return hours ? `${hours} godz.${rest ? ` ${rest} min` : ""}` : `${rest} min`;
+    return hours ? `${hours} h${rest ? ` ${rest} min` : ""}` : `${rest} min`;
+  };
+
   const createStatus = () => {
-    const status = document.createElement("div");
-    const scene = document.createElement("span");
-    const notebook = document.createElement("span");
-    const fieldEnergy = document.createElement("span");
-    status.className = "writing-gamebook-status";
-    scene.textContent = copy.scene.replace("{step}", String(step));
-    notebook.textContent = `${copy.notebook}: ${notes.length}`;
-    fieldEnergy.textContent = `${copy.energy}: ${"●".repeat(energy)}${"○".repeat(4 - energy)}`;
-    const discoveries = document.createElement("span");
-    discoveries.textContent = `${copy.discoveries}: ${discoveredEndings.size}/${endingIds.length}`;
+    const status = element("div", "writing-gamebook-status");
+    const left = Math.max(0, dayLength - minutes);
+    const clock = element("span", "writing-gamebook-clock",
+      `${extras.clock}: ${clockText(minutes)} · ${left ? extras.timeLeft.replace("{left}", durationText(left)) : extras.hallClosed}`);
+    if (left <= 60) clock.classList.add("is-low");
+    const fieldEnergy = element("span", "", `${copy.energy}: ${"●".repeat(energy)}${"○".repeat(4 - energy)}`);
     if (energy <= 1) fieldEnergy.classList.add("is-low");
-    status.append(scene, notebook, fieldEnergy, discoveries);
+    status.append(
+      element("span", "", copy.scene.replace("{step}", String(step))),
+      clock,
+      fieldEnergy,
+      element("span", "", `${copy.discoveries}: ${discoveredEndings.size}/${endingIds.length}`),
+    );
     return status;
   };
 
   const createRoute = (allowUndo = false) => {
-    const route = document.createElement("div");
-    const label = document.createElement("strong");
+    const route = element("div", "writing-gamebook-route");
     const trail = document.createElement("ol");
-    route.className = "writing-gamebook-route";
-    label.textContent = copy.route;
     visited.forEach((id, index) => {
-      const item = document.createElement("li");
+      const item = element("li", index === visited.length - 1 ? "is-current" : "", String(index + 1).padStart(2, "0"));
       const title = copy[id]?.title || id;
-      item.textContent = String(index + 1).padStart(2, "0");
       item.title = title;
       item.setAttribute("aria-label", title);
-      if (index === visited.length - 1) item.classList.add("is-current");
       trail.append(item);
     });
-    route.append(label, trail);
+    route.append(element("strong", "", copy.route), trail);
     if (allowUndo && history.length) {
-      const undo = document.createElement("button");
+      const undo = element("button", "writing-gamebook-undo", `↶ ${copy.back}`);
       undo.type = "button";
-      undo.className = "writing-gamebook-undo";
-      undo.textContent = `↶ ${copy.back}`;
       undo.addEventListener("click", () => restore(history.pop()));
       route.append(undo);
     }
@@ -2853,26 +3419,23 @@ document.querySelectorAll("[data-writing-gamebook]").forEach((gamebook) => {
   };
 
   const createNotebook = () => {
-    const notebook = document.createElement("div");
-    const label = document.createElement("strong");
-    const content = document.createElement("div");
-    notebook.className = "writing-gamebook-notebook";
-    label.textContent = copy.notebook;
-    if (notes.length === 0) {
-      content.textContent = copy.notebookEmpty;
-    } else {
-      notes.forEach((note) => {
-        const chip = document.createElement("span");
-        chip.textContent = copy.notes[note];
-        content.append(chip);
-      });
-    }
-    notebook.append(label, content);
-    return notebook;
+    const wrap = element("div", "writing-gamebook-kit");
+    const notebook = element("div", "writing-gamebook-notebook");
+    const noteList = document.createElement("div");
+    if (notes.length === 0) noteList.textContent = copy.notebookEmpty;
+    notes.forEach((note) => noteList.append(element("span", "", copy.notes[note])));
+    notebook.append(element("strong", "", `${copy.notebook} · ${notes.length}`), noteList);
+    const pocket = element("div", "writing-gamebook-notebook writing-gamebook-pocket");
+    const itemList = document.createElement("div");
+    if (items.length === 0) itemList.textContent = extras.pocketEmpty;
+    items.forEach((item) => itemList.append(element("span", item === arrivalItem || item === encounter?.item ? "is-new" : "", extras.itemNames[item])));
+    pocket.append(element("strong", "", extras.pocket), itemList);
+    wrap.append(notebook, pocket);
+    return wrap;
   };
 
   const buildLead = (scene) => {
-    const preferredNotes = ["water", "student", "redWire", "queue", "crowd", "merch", "train", "missingInvite", "player", "quietBooth"];
+    const preferredNotes = ["legend", "water", "student", "redWire", "queue", "crowd", "merch", "cosplay", "mascot", "train", "missingInvite", "player", "quietBooth"];
     const firstNote = preferredNotes.find((note) => notes.includes(note));
     const detail = firstNote ? copy.notes[firstNote] : copy.pressPass.toLowerCase();
     const detailGenitive = firstNote ? copy.leadNotesGenitive?.[firstNote] : copy.pressPass.toLowerCase();
@@ -2885,38 +3448,269 @@ document.querySelectorAll("[data-writing-gamebook]").forEach((gamebook) => {
     currentId = "start";
     step = 1;
     energy = 4;
+    minutes = 0;
     notes = [];
+    items = [];
+    usedEncounters = [];
+    encounter = null;
+    arrivalItem = null;
     visited = ["start"];
     history = [];
     render();
   };
 
-  const createScorecard = () => {
-    const humanNotes = ["student", "redWire", "player", "crowd"];
-    const accessNotes = ["missingInvite", "quietBooth", "student"];
-    const scores = [
+  const scores = () => {
+    const humanNotes = ["student", "redWire", "player", "crowd", "cosplay", "mascot"];
+    const accessNotes = ["missingInvite", "quietBooth", "student", "legend"];
+    return [
       Math.max(1, Math.min(4, notes.length)),
-      Math.max(1, Math.min(4, 1 + notes.filter((note) => accessNotes.includes(note)).length * 2)),
+      Math.max(1, Math.min(4, 1 + notes.filter((note) => accessNotes.includes(note)).length + items.length)),
       Math.max(1, Math.min(4, 1 + notes.filter((note) => humanNotes.includes(note)).length)),
       Math.max(1, energy),
     ];
-    const scorecard = document.createElement("section");
-    const heading = document.createElement("strong");
-    const grid = document.createElement("div");
-    scorecard.className = "writing-gamebook-scorecard";
-    heading.textContent = copy.scorecard;
-    grid.className = "writing-gamebook-scores";
-    scores.forEach((score, index) => {
+  };
+
+  const gradeFor = (id) => {
+    if (id === "perfectDay") return "A+";
+    const total = scores().reduce((sum, value) => sum + value, 0);
+    if (total >= 13) return "A";
+    if (total >= 10) return "B";
+    return "C";
+  };
+
+  const createScorecard = () => {
+    const scorecard = element("section", "writing-gamebook-scorecard");
+    const grid = element("div", "writing-gamebook-scores");
+    scores().forEach((score, index) => {
       const item = document.createElement("div");
-      const label = document.createElement("span");
-      const meter = document.createElement("i");
-      label.textContent = copy.scoreLabels[index];
-      meter.textContent = `${"■".repeat(score)}${"□".repeat(4 - score)}`;
-      item.append(label, meter);
+      item.append(element("span", "", copy.scoreLabels[index]), element("i", "", `${"■".repeat(score)}${"□".repeat(4 - score)}`));
       grid.append(item);
     });
-    scorecard.append(heading, grid);
+    scorecard.append(element("strong", "", copy.scorecard), grid);
     return scorecard;
+  };
+
+  const coverLines = () => {
+    const order = ["legend", "student", "redWire", "water", "cosplay", "mascot", "merch", "queue", "crowd", "train", "missingInvite", "player", "quietBooth"];
+    return order.filter((note) => notes.includes(note)).slice(0, 3).map((note) => extras.coverLines[note]);
+  };
+
+  // A canvas copy of the cover, so people can keep or share it.
+  const drawCover = (headline, lines, grade) => {
+    const canvas = document.createElement("canvas");
+    canvas.width = 1080;
+    canvas.height = 1350;
+    const context = canvas.getContext("2d");
+    const photo = gamebook.querySelector(".writing-gamebook-visual img");
+    context.fillStyle = "#0b2a2e";
+    context.fillRect(0, 0, 1080, 1350);
+    try {
+      if (photo?.complete && photo.naturalWidth) {
+        const scale = Math.max(1080 / photo.naturalWidth, 1350 / photo.naturalHeight);
+        const width = photo.naturalWidth * scale;
+        const height = photo.naturalHeight * scale;
+        context.globalAlpha = 0.42;
+        context.drawImage(photo, (1080 - width) / 2, (1350 - height) / 2, width, height);
+        context.globalAlpha = 1;
+      }
+    } catch {
+      context.globalAlpha = 1;
+    }
+    const shade = context.createLinearGradient(0, 0, 0, 1350);
+    shade.addColorStop(0, "rgba(6, 26, 29, 0.55)");
+    shade.addColorStop(0.55, "rgba(6, 26, 29, 0.2)");
+    shade.addColorStop(1, "rgba(6, 26, 29, 0.92)");
+    context.fillStyle = shade;
+    context.fillRect(0, 0, 1080, 1350);
+    const serif = '"Source Serif 4", Georgia, serif';
+    const sans = 'Inter, "Helvetica Neue", Arial, sans-serif';
+    context.fillStyle = "#e7b756";
+    context.font = `900 150px ${sans}`;
+    context.textBaseline = "top";
+    context.fillText(extras.coverMasthead, 64, 56, 952);
+    context.fillStyle = "#ffffff";
+    context.font = `700 30px ${sans}`;
+    context.fillText(extras.coverIssue.toUpperCase(), 68, 222, 944);
+    const wrap = (text, font, maxWidth) => {
+      context.font = font;
+      const words = text.split(" ");
+      const rows = [];
+      let row = "";
+      words.forEach((word) => {
+        const test = row ? `${row} ${word}` : word;
+        if (context.measureText(test).width > maxWidth && row) {
+          rows.push(row);
+          row = word;
+        } else {
+          row = test;
+        }
+      });
+      if (row) rows.push(row);
+      return rows;
+    };
+    const headlineRows = wrap(headline, `700 92px ${serif}`, 940);
+    let y = 1350 - 120 - lines.length * 52 - headlineRows.length * 100;
+    context.fillStyle = "#ffffff";
+    context.font = `700 92px ${serif}`;
+    headlineRows.forEach((row) => {
+      context.fillText(row, 64, y);
+      y += 100;
+    });
+    y += 18;
+    context.font = `600 36px ${sans}`;
+    lines.forEach((line) => {
+      context.fillStyle = "#e7b756";
+      context.fillRect(66, y + 14, 18, 18);
+      context.fillStyle = "#f4efe4";
+      context.fillText(line, 104, y, 900);
+      y += 52;
+    });
+    context.save();
+    context.translate(880, 410);
+    context.rotate(-0.16);
+    context.strokeStyle = "#e7b756";
+    context.lineWidth = 8;
+    context.beginPath();
+    context.arc(0, 0, 112, 0, Math.PI * 2);
+    context.stroke();
+    context.fillStyle = "#e7b756";
+    context.textAlign = "center";
+    context.font = `800 21px ${sans}`;
+    context.fillText(extras.editorGrade.toUpperCase(), 0, -62, 160);
+    context.font = `900 96px ${serif}`;
+    context.fillText(grade, 0, -28);
+    context.restore();
+    context.fillStyle = "rgba(255, 255, 255, 0.72)";
+    context.font = `500 26px ${sans}`;
+    context.fillText(extras.coverFootnote, 64, 1290, 952);
+    return canvas;
+  };
+
+  const createCover = (id, scene, grade) => {
+    const headline = extras.headlines[id] || scene.title;
+    const lines = coverLines();
+    const cover = element("figure", "writing-gamebook-cover");
+    cover.setAttribute("aria-label", `${extras.coverHeading}: ${headline}`);
+    const masthead = element("div", "writing-gamebook-cover-masthead");
+    masthead.append(element("b", "", extras.coverMasthead), element("small", "", extras.coverIssue));
+    const title = element("p", "writing-gamebook-cover-headline", headline);
+    const list = element("ul", "writing-gamebook-cover-lines");
+    lines.forEach((line) => list.append(element("li", "", line)));
+    const stamp = element("div", "writing-gamebook-cover-grade");
+    stamp.append(element("small", "", extras.editorGrade), element("b", "", grade));
+    cover.append(masthead, stamp, title, list);
+    const photo = gamebook.querySelector(".writing-gamebook-visual img");
+    if (photo?.currentSrc || photo?.src) cover.style.setProperty("--cover-photo", `url("${photo.currentSrc || photo.src}")`);
+
+    const comment = element("p", "writing-gamebook-editor");
+    comment.append(element("b", "", `${extras.editorSays}: `), document.createTextNode(extras.gradeComments[grade]));
+
+    const actions = element("div", "writing-gamebook-actions");
+    const status = element("span", "writing-gamebook-copy-status");
+    status.setAttribute("aria-live", "polite");
+    const fileName = `press-pass-${id}.png`;
+    const makeBlob = () => new Promise((resolve) => drawCover(headline, lines, grade).toBlob(resolve, "image/png"));
+    const save = element("button", "writing-gamebook-restart writing-gamebook-copy", extras.saveCover);
+    save.type = "button";
+    save.addEventListener("click", async () => {
+      const blob = await makeBlob();
+      if (!blob) return;
+      const link = document.createElement("a");
+      link.href = URL.createObjectURL(blob);
+      link.download = fileName;
+      document.body.append(link);
+      link.click();
+      link.remove();
+      window.setTimeout(() => URL.revokeObjectURL(link.href), 4000);
+      status.textContent = extras.coverSaved;
+    });
+    actions.append(save);
+    if (navigator.share && navigator.canShare) {
+      const share = element("button", "writing-gamebook-restart writing-gamebook-replay", extras.shareCover);
+      share.type = "button";
+      share.addEventListener("click", async () => {
+        const blob = await makeBlob();
+        const file = blob && new File([blob], fileName, { type: "image/png" });
+        if (!file || !navigator.canShare({ files: [file] })) return;
+        try {
+          await navigator.share({ files: [file], title: headline, text: `${headline} · mazur.jp/writing.html` });
+        } catch {
+          // Closing the share sheet is not an error worth showing.
+        }
+      });
+      actions.append(share);
+    }
+    const section = element("section", "writing-gamebook-cover-block");
+    section.append(element("strong", "", extras.coverHeading), cover, comment, actions, status);
+    return section;
+  };
+
+  const createEndingList = () => {
+    const list = element("details", "writing-gamebook-endings");
+    const summary = element("summary", "", `${extras.endings}: ${discoveredEndings.size}/${endingIds.length}`);
+    const endingList = document.createElement("ol");
+    endingIds.forEach((id) => {
+      const found = discoveredEndings.has(id);
+      const item = element("li", found ? "is-found" : "");
+      const label = found ? extras.headlines[id] : secretEndings.includes(id) ? extras.secretEnding : extras.notFound;
+      item.append(element("b", "", label));
+      if (!found) item.append(element("span", "", extras.hints[id]));
+      if (id === currentId) item.classList.add("is-current");
+      endingList.append(item);
+    });
+    list.append(summary, endingList);
+    return list;
+  };
+
+  const pickEncounter = () => {
+    if (Math.random() > 0.4) return null;
+    const options = Object.entries(extras.encounters).filter(([id, value]) => {
+      if (usedEncounters.includes(id)) return false;
+      if (value.item && items.includes(value.item)) return false;
+      if (value.energy && energy >= 4) return false;
+      return true;
+    });
+    if (!options.length) return null;
+    const [id, value] = options[Math.floor(Math.random() * options.length)];
+    return { id, ...value };
+  };
+
+  const choose = (choice) => {
+    history.push(snapshot());
+    step += 1;
+    energy = Math.max(0, Math.min(4, energy + (choice.energy || 0)));
+    minutes += choice.time ?? 30;
+    if (choice.note && !notes.includes(choice.note)) notes = [...notes, choice.note];
+    encounter = null;
+    arrivalItem = null;
+    let next = choice.next;
+    if (copy[next]?.choices) {
+      if (energy === 0) next = "exhaustionEnd";
+      else if (minutes >= dayLength) next = "closingEnd";
+    }
+    if (copy[next]?.choices) {
+      const scene = copy[next];
+      if (scene.gives && !items.includes(scene.gives)) {
+        items = [...items, scene.gives];
+        arrivalItem = scene.gives;
+      }
+      if (next !== "start") {
+        encounter = pickEncounter();
+        if (encounter) {
+          usedEncounters = [...usedEncounters, encounter.id];
+          minutes += encounter.time || 0;
+          energy = Math.max(0, Math.min(4, energy + (encounter.energy || 0)));
+          if (encounter.item && !items.includes(encounter.item)) items = [...items, encounter.item];
+          if (encounter.note && !notes.includes(encounter.note)) notes = [...notes, encounter.note];
+        }
+      }
+    }
+    currentId = next;
+    visited = [...visited, currentId];
+    render();
+    stage.querySelector("h3")?.focus({ preventScroll: true });
+    const top = stage.getBoundingClientRect().top;
+    if (top < 0 || top > window.innerHeight * 0.6) stage.scrollIntoView({ behavior: "smooth", block: "start" });
   };
 
   const render = () => {
@@ -2925,77 +3719,64 @@ document.querySelectorAll("[data-writing-gamebook]").forEach((gamebook) => {
     stage.replaceChildren();
 
     if (scene.choices) {
-      const heading = document.createElement("h3");
-      const body = document.createElement("p");
-      const choices = document.createElement("div");
-      heading.textContent = scene.title;
-      body.textContent = scene.body;
-      choices.className = "writing-gamebook-choices";
+      const heading = element("h3", "", scene.title);
+      heading.tabIndex = -1;
+      const parts = [createStatus(), createRoute(true)];
+      if (arrivalItem && scene.arrival) {
+        const card = element("p", "writing-gamebook-event is-item");
+        card.append(element("b", "", extras.added.replace("{item}", extras.itemNames[arrivalItem])), document.createTextNode(` ${scene.arrival}`));
+        parts.push(card);
+      }
+      if (encounter) {
+        const card = element("p", "writing-gamebook-event");
+        card.append(element("b", "", `${extras.surprise}: `), document.createTextNode(encounter.text));
+        if (encounter.item) card.append(element("em", "", ` ${extras.added.replace("{item}", extras.itemNames[encounter.item])}`));
+        parts.push(card);
+      }
+      const choices = element("div", "writing-gamebook-choices");
       scene.choices.forEach((choice) => {
-        const button = document.createElement("button");
-        const label = document.createElement("strong");
-        const detail = document.createElement("span");
+        const needs = [].concat(choice.requires || []);
+        const missing = needs.filter((item) => !items.includes(item));
+        const button = element("button", `writing-gamebook-choice${needs.length ? " is-special" : ""}`);
         button.type = "button";
-        button.className = "writing-gamebook-choice";
-        label.textContent = choice.label;
-        detail.textContent = choice.detail;
-        button.append(label, detail);
-        button.addEventListener("click", () => {
-          history.push(snapshot());
-          step += 1;
-          energy = Math.max(0, Math.min(4, energy + (choice.energy || 0)));
-          if (choice.note && !notes.includes(choice.note)) notes = [...notes, choice.note];
-          currentId = energy === 0 && copy[choice.next]?.choices ? "exhaustionEnd" : choice.next;
-          visited = [...visited, currentId];
-          render();
-        });
+        const label = element("strong", "", choice.label);
+        const detail = element("span", "", missing.length
+          ? extras.locked.replace("{item}", missing.map((item) => extras.itemNames[item]).join(", "))
+          : choice.detail);
+        const time = element("small", "writing-gamebook-time", `${durationText(choice.time ?? 30)}`);
+        button.append(label, detail, time);
+        if (missing.length) {
+          button.disabled = true;
+          button.classList.add("is-locked");
+        } else {
+          button.addEventListener("click", () => choose(choice));
+        }
         choices.append(button);
       });
-      stage.append(createStatus(), createRoute(true), heading, body, createNotebook(), choices);
+      parts.push(heading, element("p", "", scene.body), createNotebook(), choices);
+      stage.append(...parts);
       return;
     }
 
+    const isNew = !discoveredEndings.has(currentId);
     if (endingIds.includes(currentId)) {
       discoveredEndings.add(currentId);
       saveDiscoveries();
     }
 
-    const result = document.createElement("div");
-    const kind = document.createElement("strong");
-    const heading = document.createElement("h3");
-    const body = document.createElement("p");
-    const leadLabel = document.createElement("strong");
-    const lead = document.createElement("p");
-    const lessonLabel = document.createElement("strong");
-    const lesson = document.createElement("p");
-    const actions = document.createElement("div");
-    const restartButton = document.createElement("button");
-    const replayButton = document.createElement("button");
-    const copyLeadButton = document.createElement("button");
-    const copyStatus = document.createElement("span");
-    result.className = "writing-gamebook-result";
-    kind.textContent = scene.kind;
-    heading.textContent = scene.title;
-    body.textContent = scene.body;
-    leadLabel.textContent = copy.possibleLead;
-    lead.className = "writing-gamebook-lead";
-    lead.textContent = `“${buildLead(scene)}”`;
-    lessonLabel.textContent = copy.editorialMove;
-    lesson.className = "writing-gamebook-lesson";
-    lesson.textContent = scene.lesson;
-    document.dispatchEvent(new CustomEvent("identity:stamp", { detail: { id: "tgs-survivor" } }));
-    actions.className = "writing-gamebook-actions";
-    restartButton.type = "button";
-    restartButton.className = "writing-gamebook-restart";
-    restartButton.textContent = copy.restart;
-    replayButton.type = "button";
-    replayButton.className = "writing-gamebook-restart writing-gamebook-replay";
-    replayButton.textContent = copy.replay;
-    copyLeadButton.type = "button";
-    copyLeadButton.className = "writing-gamebook-restart writing-gamebook-copy";
-    copyLeadButton.textContent = copy.copyLead;
-    copyStatus.className = "writing-gamebook-copy-status";
+    const grade = gradeFor(currentId);
+    const result = element("div", `writing-gamebook-result${secretEndings.includes(currentId) ? " is-secret" : ""}`);
+    const heading = element("h3", "", scene.title);
+    heading.tabIndex = -1;
+    const lead = element("p", "writing-gamebook-lead", `“${buildLead(scene)}”`);
+    const actions = element("div", "writing-gamebook-actions");
+    const restartButton = element("button", "writing-gamebook-restart", copy.restart);
+    const replayButton = element("button", "writing-gamebook-restart writing-gamebook-replay", copy.replay);
+    const copyLeadButton = element("button", "writing-gamebook-restart writing-gamebook-copy", copy.copyLead);
+    const copyStatus = element("span", "writing-gamebook-copy-status");
+    [restartButton, replayButton, copyLeadButton].forEach((button) => { button.type = "button"; });
     copyStatus.setAttribute("aria-live", "polite");
+    document.dispatchEvent(new CustomEvent("identity:stamp", { detail: { id: "tgs-survivor" } }));
     restartButton.addEventListener("click", restart);
     replayButton.addEventListener("click", () => restore(history.pop()));
     copyLeadButton.addEventListener("click", async () => {
@@ -3007,7 +3788,15 @@ document.querySelectorAll("[data-writing-gamebook]").forEach((gamebook) => {
       }
     });
     actions.append(copyLeadButton, replayButton, restartButton);
-    result.append(createStatus(), createRoute(), kind, heading, body, createNotebook(), createScorecard(), leadLabel, lead, lessonLabel, lesson, actions, copyStatus);
+    const kind = element("strong", isNew ? "is-new" : "", scene.kind);
+    result.append(
+      createStatus(), createRoute(), kind, heading, element("p", "", scene.body),
+      createCover(currentId, scene, grade),
+      createNotebook(), createScorecard(),
+      element("strong", "", copy.possibleLead), lead,
+      element("strong", "", copy.editorialMove), element("p", "writing-gamebook-lesson", scene.lesson),
+      actions, copyStatus, createEndingList(),
+    );
     stage.append(result);
   };
 
@@ -3444,7 +4233,7 @@ document.fonts?.ready?.then(syncHeaderHeight);
         writing: "Korespondent kultury",
       },
       routeFinish: "Kończysz ją jako Czytelnik Pomiędzy Światami.",
-      noteLabel: "Wiadomość od Michała",
+      noteLabel: "Wiadomość od Michala",
       note: "Dziękuję za odwiedzenie części poświęconych dydaktyce, badaniom, pisaniu i dorobkowi publicznemu.",
       storyLabel: "Jeszcze jedna historia",
       storyTitle: "28 marca 2009 · Podróż bez daty powrotu",
@@ -3456,9 +4245,9 @@ document.fonts?.ready?.then(syncHeaderHeight);
         "Tak jednak nie było. Hokkaido nauczyło mnie, że każde przybycie mieści w sobie przyszłe pożegnania; przeprowadzka do Beppu kazała rozpocząć jeszcze raz. Człowiek nie odnajduje siebie raz na zawsze. Robi to wielokrotnie — w kolejnym języku, kolejnej sali i następnej wersji domu.",
       ],
       storyClose: "To, co z zewnątrz wyglądało jak odwaga, od środka było lękiem owiniętym w nadzieję.",
-      storyPhotoAlt: "Michał żegna się z rodzicami przed lotniskiem w Krakowie i przeprowadzką do Japonii w 2009 roku",
+      storyPhotoAlt: "Michal żegna się z rodzicami przed lotniskiem w Krakowie i przeprowadzką do Japonii w 2009 roku",
       storyPhotoCaption: "Kraków, 28 marca 2009. Ostatnia rozmowa z rodzicami przed wylotem do Japonii.",
-      storyGroupPhotoAlt: "Michał z rodziną i przyjaciółmi przed lotniskiem w Krakowie, przed wyjazdem do Japonii w 2009 roku",
+      storyGroupPhotoAlt: "Michal z rodziną i przyjaciółmi przed lotniskiem w Krakowie, przed wyjazdem do Japonii w 2009 roku",
       storyGroupPhotoCaption: "Szerszy kadr pożegnania: osoby, które przyszły odprowadzić mnie przed podróżą w jedną stronę.",
       traceTitle: "Pieczęć odwiedzających",
       traceSave: "Zostaw ślad",
