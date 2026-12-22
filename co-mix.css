@@ -111,3 +111,77 @@
 .phd nav.cm-ch{top:var(--site-header-height,74px)}
 .phd section{scroll-margin-top:calc(var(--site-header-height,74px) + 50px)}
 .phd .cm-err dt{font-size:clamp(17px,1.7vw,20px);text-transform:none;letter-spacing:0;overflow-wrap:anywhere}
+
+/* The ten story cards at the top of the page. */
+.cs{--teal:#0f3f42;--gold:#d6a64c;--rust:#a33d35;--paper:#fcfaf5;--sand:#efe8d6;--ink:#16201f;--serif:var(--cm-serif);--top:var(--site-header-height,74px);display:flex;flex-direction:column;justify-content:center;min-height:calc(100svh - var(--top));padding:14px 0 12px;background:var(--teal)}
+.cs-row{--w:min(1040px,86vw);display:flex;gap:18px;padding:0 calc((100% - var(--w))/2);overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;outline:0;cursor:grab}
+.cs-row::-webkit-scrollbar{display:none}
+.cs-row.drag{cursor:grabbing;scroll-snap-type:none;user-select:none}
+.cs-card{flex:0 0 var(--w);scroll-snap-align:center;scroll-snap-stop:always;display:grid;grid-template-columns:1.08fr 1fr;min-height:min(600px,calc(100svh - var(--top) - 226px));background:var(--paper);overflow:hidden}
+.f-rust .cs-pic{background:var(--rust);color:#fff}.f-teal .cs-pic{background:#1b5558}.f-gold .cs-pic{background:var(--gold)}.f-sand .cs-pic{background:var(--sand)}
+.cs-pic{display:grid;align-items:center;padding:30px;background:#fff0}
+.cs-pic>svg{display:block;width:100%;height:auto;max-height:520px}
+.cs-txt{display:flex;flex-direction:column;justify-content:center;gap:14px;padding:34px 40px}
+.phd .cs h1,.phd .cs h2{margin:0;font:700 clamp(27px,3.4vw,42px)/1.1 var(--serif);text-wrap:balance}
+.phd .cs-txt p{margin:0;font-size:18px}
+.cs .w{padding:0 .22em;background:var(--gold);color:var(--ink);font-weight:700}
+.phd .cs-poster p{margin:0;font:700 clamp(25px,3.3vw,40px)/1.42 var(--serif)}
+.cs-dots{display:grid;grid-template-columns:repeat(8,1fr);gap:clamp(7px,1.2vw,14px)}
+.cs-dots i{aspect-ratio:1;border-radius:50%;background:var(--teal);transform:scale(0);transition:transform .35s cubic-bezier(.3,1.6,.5,1) var(--d)}
+.cs-dots i.n{background:none;border:3px solid var(--teal)}
+.on .cs-dots i{transform:none}
+.cs-four{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.cs-four figure{margin:0}.cs-four svg{display:block;width:100%;height:auto}
+.cs-four figcaption{margin-top:7px;font-weight:700;font-size:16px;line-height:1.25}
+.cs-quiz{display:grid;gap:12px;margin-top:4px;padding-top:16px;border-top:2px solid var(--teal)}
+.cs-quiz>div{display:flex;flex-wrap:wrap;gap:10px}
+.cs-quiz>p:first-child{font-weight:700}
+.phd .cs button{font:inherit;cursor:pointer}
+.phd .cs .cs-quiz button{min-height:46px;padding:8px 18px;border:2px solid var(--teal);background:none;color:var(--teal);font-weight:700}
+.phd .cs .cs-quiz button:hover{background:var(--teal);color:#fff}
+.phd .cs .cs-quiz button.yes{background:var(--teal);color:#fff}.phd .cs .cs-quiz button.no{border-color:var(--rust);color:var(--rust);text-decoration:line-through;background:none}
+.phd .cs-quiz .cs-ans{min-height:3em;font-size:16px;line-height:1.5}
+.cs :focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.cs-card :focus-visible{outline-color:var(--rust)}
+.cs-bar{display:grid;grid-template-columns:auto 1fr auto;gap:22px;align-items:center;width:min(1040px,86vw);margin:26px auto 0}
+.phd .cs .cs-nav{width:52px;height:52px;border:0;border-radius:50%;background:var(--gold);color:var(--ink);font-size:23px!important;font-weight:700}
+.cs-nav:disabled{opacity:.35;cursor:default}
+.cs-track{position:relative;height:56px;margin:0 12px}
+.cs-rail{position:absolute;left:0;right:0;top:27px;height:9px;border-block:3px solid #8fb0ae;background:repeating-linear-gradient(90deg,#8fb0ae 0 3px,#0000 3px 13px)}
+.cs-stops{position:absolute;inset:0;display:flex;justify-content:space-between}
+.phd .cs .cs-stops button{position:relative;width:0;border:0;padding:0;background:none;color:#dce8e6}
+.phd .cs .cs-stops button::before{content:"";position:absolute;left:-7px;top:24px;width:14px;height:14px;border-radius:50%;background:var(--teal);border:3px solid #dce8e6}
+.phd .cs .cs-stops button::after{content:"";position:absolute;left:-18px;top:8px;width:36px;height:46px}
+.phd .cs .cs-stops button.past::before{background:var(--gold);border-color:var(--gold)}
+.cs-stops span{position:absolute;top:44px;left:0;transform:translateX(-50%);white-space:nowrap;font-size:14px;font-weight:600;opacity:0}
+.phd .cs .cs-stops button[aria-current] span{opacity:1}
+.phd .cs .cs-stops button:first-child span{left:-7px;transform:none}.phd .cs .cs-stops button:last-child span{left:auto;right:-7px;transform:none}
+.cs-train{position:absolute;left:0;top:-3px;width:62px;margin-left:-31px;pointer-events:none}
+.cs-train svg{display:block;width:100%}
+.phd .cs-hint{max-width:none;margin:14px 0 0;text-align:center;color:#dce8e6;font-size:15px;transition:opacity .4s}
+.phd .cs-hint.off{opacity:0}
+@media(max-width:820px){
+.cs{padding-top:10px}
+.cs-row{--w:88vw;gap:10px}
+.cs-card{grid-template-columns:minmax(0,1fr);grid-template-rows:1fr auto;min-height:calc(100svh - var(--top) - 180px)}
+.cs-pic{padding:20px 18px}
+.cs-pic>svg{max-height:36svh}
+.cs-txt{justify-content:flex-start;gap:10px;padding:20px 18px 24px}
+.phd .cs-txt p{font-size:17px}
+.cs-dots{grid-template-columns:repeat(10,1fr);gap:8px}
+.cs-four{gap:12px}.cs-four figcaption{font-size:15px}
+.cs-bar{width:88vw;grid-template-columns:1fr;margin-top:12px}.phd .cs .cs-nav{display:none}
+.cs-track{margin:0 20px;height:62px}
+.cs-train{width:50px;margin-left:-25px;top:2px}
+.phd .cs-hint{margin-top:0}
+}
+
+@media(max-width:820px){.cs-card:has(.cs-quiz) .cs-pic{padding:14px 18px}.cs-card:has(.cs-quiz) .cs-pic>svg{max-height:19svh}.cs-card:has(.cs-quiz) .cs-txt{padding:14px 18px 10px;gap:8px}.cs-quiz{gap:8px;padding-top:10px}.phd .cs-quiz .cs-ans{min-height:4.5em;font-size:15.5px;line-height:1.45}.cs{position:relative}}
+
+
+.phd .cs-back,.phd .cs-more{color:#fff;font-weight:600}
+.phd .cs-back{width:min(1040px,86vw);margin:0 auto 12px}
+.phd .cs-more{align-self:center;margin-top:6px;padding:8px}
+@media(max-width:820px){.phd .cs-back{width:88vw;margin-bottom:8px;font-size:15.5px}.phd .cs-more{margin-top:0;font-size:15.5px}}
+.phd .cm-hero{padding-top:clamp(44px,6vw,84px);border-top:1px solid #3d6669}
+.phd .cm-hero h2{margin-bottom:.6em}
