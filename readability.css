@@ -86,10 +86,6 @@ main h3 {
   width: min(1180px, calc(100% - 40px));
 }
 
-.achievements-page > .portfolio-chapter-nav {
-  margin-inline: 0;
-}
-
 .section {
   padding-block: 78px;
 }
@@ -193,17 +189,6 @@ main h3 {
 
 .course-record-copy {
   padding: 26px;
-}
-
-.portfolio-chapter-links a {
-  border-radius: 2px;
-}
-
-.portfolio-chapter-links a:hover,
-.portfolio-chapter-links a:focus-visible {
-  background: rgba(255, 253, 248, 0.94);
-  border-color: rgba(214, 166, 76, 0.72);
-  outline: none;
 }
 
 @media (max-width: 860px) {
@@ -318,10 +303,6 @@ main h3 {
   .service-hero {
     padding-top: 16px;
     padding-bottom: 40px;
-  }
-
-  .portfolio-chapter-nav {
-    top: calc(var(--site-header-height) + 2px);
   }
 
   .stamp-rally-launcher-shell {
@@ -450,19 +431,6 @@ main h3 {
 
   .teaching-scope-grid article {
     min-height: 0;
-  }
-
-  .portfolio-chapter-nav-inner {
-    padding-block: 8px;
-  }
-
-  .portfolio-chapter-label {
-    margin-bottom: 5px;
-  }
-
-  .portfolio-chapter-links a {
-    min-width: min(68vw, 170px);
-    padding: 7px 9px;
   }
 }
 

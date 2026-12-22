@@ -97,7 +97,6 @@ const translations = {
     researchChapterProjects: "Projects & publications",
     researchChapterFieldwork: "Fieldwork & collaboration",
     researchChapterMethod: "Try the method",
-    chapterSwipeHint: "Swipe →",
     researchMapEyebrow: "Research map",
     researchMapTitle: "One question, four research contexts.",
     researchMapDeck: "The contexts change, but the puzzle stays the same: being in the same place is not yet learning from each other.",
@@ -135,7 +134,7 @@ const translations = {
     apuBandEyebrow: "My academic home now",
     apuBandTitle: "Intercultural education and faculty development at APU.",
     apuBandBody: "Based in Beppu, I work on intercultural education, faculty development, and public communication at APU.",
-    videoEyebrow: "Watch & Listen",
+    videoEyebrow: "Interviews and recordings",
     videoTitle: "Selected videos and recorded conversations.",
     videoDeck: "Course introductions, interviews, and public conversations about education, Japan, games, and intercultural communication.",
     videoConversationLabel: "Video conversation · 2024",
@@ -515,7 +514,6 @@ const translations = {
     researchChapterProjects: "Projekty i publikacje",
     researchChapterFieldwork: "Badania terenowe i współprace",
     researchChapterMethod: "Wypróbuj metodę",
-    chapterSwipeHint: "Przesuń →",
     researchMapEyebrow: "Mapa badań",
     researchMapTitle: "Jedno pytanie, cztery konteksty badawcze.",
     researchMapDeck: "Konteksty się zmieniają, ale zagadka pozostaje ta sama: przebywanie w jednym miejscu to jeszcze nie uczenie się od siebie nawzajem.",
@@ -553,7 +551,7 @@ const translations = {
     apuBandEyebrow: "Mój obecny dom akademicki",
     apuBandTitle: "Edukacja międzykulturowa i rozwój dydaktyczny kadry na APU.",
     apuBandBody: "Mieszkam w Beppu i pracuję na APU nad edukacją międzykulturową, rozwojem dydaktycznym kadry i komunikacją publiczną.",
-    videoEyebrow: "Zobacz i posłuchaj",
+    videoEyebrow: "Wywiady i nagrania",
     videoTitle: "Wybrane nagrania i rozmowy.",
     videoDeck: "Prezentacje kursów, wywiady oraz rozmowy o edukacji, Japonii, grach i komunikacji międzykulturowej.",
     videoConversationLabel: "Rozmowa wideo · 2024",
@@ -914,7 +912,7 @@ translations.ja = {
   achievementsTitle: "主な実績とパブリックな活動。",
   achievementsDeck: "大学での職歴、招待講演、教育プロジェクト、地域活動、インタビュー、所属機関による紹介を掲載しています。",
   achievementsChapterLabel: "活動記録を見る",
-  achievementsChapterAcademic: "学術",
+  achievementsChapterAcademic: "学術活動",
   achievementsChapterInvitations: "招待・研修",
   achievementsChapterCommunity: "地域活動",
   achievementsChapterVoice: "インタビュー",
@@ -950,7 +948,7 @@ translations.ja = {
   researchMapFourEvidenceTitle: "年間の実施",
   researchMapFourEvidenceBody: "2025〜26年のファシリテーション、観察、共同学会発表。",
   researchMapCaption: "これらのプロジェクトは、教室、システム設計、フィールドワーク、プログラム実施の根拠をつないでいます。",
-  videoEyebrow: "見る・聞く",
+  videoEyebrow: "インタビューと収録",
   videoTitle: "主な動画と収録インタビュー。",
   videoDeck: "教育、日本、ゲーム、異文化コミュニケーションに関する授業紹介、インタビュー、公開対話です。",
   videoConversationLabel: "動画対談・2024年",
@@ -1225,7 +1223,6 @@ translations.ja = {
   teachingChapterWorkshops: "ワークショップ・セミナー",
   teachingChapterMaterials: "教材・エビデンス",
   teachingChapterTryMethod: "方法を試す",
-  chapterSwipeHint: "スワイプ →",
   workshopHeroContact: "ワークショップについて問い合わせる",
   workshopHeroBrief: "ワークショップ概要（英語PDF）",
   workshopStartEmail: "ワークショップについて相談する",
@@ -1428,7 +1425,9 @@ const scrollToHeaderAnchor = (target, behavior = "smooth") => {
   if (!target) return;
   const headerHeight = header?.getBoundingClientRect().height || 0;
   const breathingRoom = window.matchMedia("(max-width: 720px)").matches ? 20 : 28;
-  const top = window.scrollY + target.getBoundingClientRect().top - headerHeight - breathingRoom;
+  const sectionMenu = document.querySelector(".portfolio-chapter-nav");
+  const sectionMenuHeight = sectionMenu && sectionMenu.compareDocumentPosition(target) & Node.DOCUMENT_POSITION_FOLLOWING ? sectionMenu.getBoundingClientRect().height : 0;
+  const top = window.scrollY + target.getBoundingClientRect().top - headerHeight - sectionMenuHeight - breathingRoom;
   window.scrollTo({ top: Math.max(0, top), behavior });
 };
 
@@ -4235,7 +4234,42 @@ document.querySelectorAll("[data-copy-from]").forEach((button) => {
 
 document.querySelectorAll("[data-portfolio-chapter-nav]").forEach((chapterNavigation) => {
   const chapterLinks = [...chapterNavigation.querySelectorAll("[data-portfolio-chapter-link]")];
+  const chapterList = chapterNavigation.querySelector(".portfolio-chapter-links");
+  const chapterLabel = chapterNavigation.querySelector(".portfolio-chapter-label");
   let activeChapter = "";
+
+  // On phones and tablets one button names the current section and opens the full list.
+  const toggle = document.createElement("button");
+  toggle.type = "button";
+  toggle.className = "chapter-toggle";
+  toggle.innerHTML = '<span><small></small><strong></strong></span><i aria-hidden="true"></i>';
+  chapterList.id = chapterList.id || "chapter-list";
+  toggle.setAttribute("aria-controls", chapterList.id);
+  chapterList.before(toggle);
+  const progress = document.createElement("span");
+  progress.className = "chapter-progress";
+  progress.setAttribute("aria-hidden", "true");
+  chapterNavigation.append(progress);
+  const setListOpen = (open) => {
+    chapterNavigation.classList.toggle("is-open", open);
+    toggle.setAttribute("aria-expanded", String(open));
+  };
+  const nameCurrentChapter = () => {
+    const current = chapterLinks.find((link) => link.dataset.portfolioChapterLink === activeChapter) || chapterLinks[0];
+    toggle.querySelector("small").textContent = chapterLabel?.textContent || "";
+    toggle.querySelector("strong").textContent = current?.textContent.trim() || "";
+  };
+  setListOpen(false);
+  toggle.addEventListener("click", () => setListOpen(!chapterNavigation.classList.contains("is-open")));
+  document.addEventListener("click", (event) => {
+    if (!chapterNavigation.contains(event.target)) setListOpen(false);
+  });
+  document.addEventListener("keydown", (event) => {
+    if (event.key !== "Escape" || !chapterNavigation.classList.contains("is-open")) return;
+    setListOpen(false);
+    toggle.focus();
+  });
+
   const getVisibleChapterTargets = () => [...document.querySelectorAll("[data-portfolio-chapter-target]")]
     .filter((target) => !target.hidden && target.getClientRects().length > 0);
 
@@ -4252,13 +4286,12 @@ document.querySelectorAll("[data-portfolio-chapter-nav]").forEach((chapterNaviga
 
     if (activeChapter === chapter) return;
     activeChapter = chapter;
-    const activeLink = chapterLinks.find((link) => link.dataset.portfolioChapterLink === chapter);
-    if (activeLink && window.matchMedia("(max-width: 860px)").matches) {
-      activeLink.scrollIntoView({ behavior: "smooth", block: "nearest", inline: "center" });
-    }
+    nameCurrentChapter();
   };
 
   const updateChapter = () => {
+    const scrollable = document.documentElement.scrollHeight - window.innerHeight;
+    progress.style.transform = `scaleX(${scrollable > 0 ? Math.min(1, window.scrollY / scrollable) : 0})`;
     const targets = getVisibleChapterTargets();
     if (targets.length === 0) return;
     const headerOffset = header?.getBoundingClientRect().height || 0;
@@ -4285,6 +4318,7 @@ document.querySelectorAll("[data-portfolio-chapter-nav]").forEach((chapterNaviga
       const headerOffset = header?.getBoundingClientRect().height || 0;
       const chapterOffset = chapterNavigation.getBoundingClientRect().height || 0;
       const top = window.scrollY + target.getBoundingClientRect().top - headerOffset - chapterOffset - 24;
+      setListOpen(false);
       window.scrollTo({ top, behavior: "smooth" });
       if (target.id) window.history.replaceState(null, "", `#${target.id}`);
       setActiveChapter(chapter);
@@ -4294,8 +4328,12 @@ document.querySelectorAll("[data-portfolio-chapter-nav]").forEach((chapterNaviga
   window.addEventListener("scroll", updateChapter, { passive: true });
   window.addEventListener("resize", updateChapter);
   document.addEventListener("identity:languagechange", () => {
-    window.requestAnimationFrame(updateChapter);
+    window.requestAnimationFrame(() => {
+      updateChapter();
+      nameCurrentChapter();
+    });
   });
+  nameCurrentChapter();
   updateChapter();
 });
 
@@ -5253,21 +5291,4 @@ document.fonts?.ready?.then(syncHeaderHeight);
     mobile.addEventListener('change', () => setMenu(false));
     syncHeaderHeight();
   }
-  const intro = document.querySelector('.achievements-hero [data-i18n="achievementsDeck"]');
-  const chapters = document.querySelector('.portfolio-chapter-links');
-  if (!intro || !chapters) return;
-  const toc = document.createElement('details');
-  toc.className = 'page-contents';
-  const summary = document.createElement('summary');
-  summary.textContent = copy[1];
-  toc.append(summary);
-  const add = (url, label) => {
-    const link = document.createElement('a');
-    link.href = url;
-    link.textContent = label;
-    toc.append(link);
-  };
-  chapters.querySelectorAll('a').forEach(a => add(a.href, a.querySelector('span')?.textContent || a.textContent));
-  intro.after(toc);
-  toc.addEventListener('click', e => { if (e.target.closest('a')) toc.open = false; });
 })();

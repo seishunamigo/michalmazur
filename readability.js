@@ -35,7 +35,8 @@
     ],
     "writing.html": [[".writing-portfolio .writing-list", 4, "writing"]],
     "workshops.html": [[".workshop-menu-grid", 3, "workshops"]],
-    "achievements.html": [[".achievement-grid", 6, "records"]],
+    // On phones, older years of the public record open with one tap.
+    "achievements.html": window.matchMedia("(max-width: 860px)").matches ? [[".record-years", 2, "records"]] : [],
   };
 
   const languageFor = (container) => {
@@ -48,11 +49,13 @@
     if (container.dataset.progressiveArchive) return;
     const items = [...container.children].filter((item) => item instanceof HTMLElement);
     if (items.length <= limit) return;
+    // Never hide a section that the page menu links to.
+    if (items.slice(limit).some((item) => item.matches("[data-portfolio-chapter-target]"))) return;
 
     const archiveId = container.id || `progressive-archive-${pageName.replace(/\W/g, "-")}-${index + 1}`;
     const language = languageFor(container);
     const labels = copy[language][type] || copy[language].records;
-    const additionalCount = items.length - limit;
+    const additionalCount = items.slice(limit).reduce((sum, item) => sum + (item.querySelectorAll(".record-item").length || 1), 0);
     const hashTarget = window.location.hash ? document.getElementById(decodeURIComponent(window.location.hash.slice(1))) : null;
     const opensForHash = Boolean(hashTarget && items.slice(limit).some((item) => item === hashTarget || item.contains(hashTarget)));
 
