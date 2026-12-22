@@ -15,7 +15,6 @@ const portfolioHref = (href, lang = document.documentElement.lang) => {
   const file = url.pathname.replace(/^\/(?:pl\/|ja\/)?/, "") || "index.html";
   const files = new Set(["index.html", "workshops.html", "research.html", "writing.html", "case-studies.html", "achievements.html", "updates.html", "essay-games-culture-intercultural-learning.html", "apu-pre-fd.html", "tokyo-game-show-reporting.html"]);
   if (!files.has(file)) return url.pathname + url.search + url.hash;
-  if (lang === "ja" && file === "tokyo-game-show-reporting.html") lang = "en";
   const prefix = lang === "en" ? "/" : `/${lang}/`;
   return prefix + (file === "index.html" ? "" : file) + url.search + url.hash.replace(/-(en|pl|ja)$/, `-${lang}`);
 };

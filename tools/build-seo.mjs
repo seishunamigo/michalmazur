@@ -78,6 +78,9 @@ function topicSource(file) {
 
 function addTopicLinks(doc, file) {
   doc.querySelectorAll('[data-topic-link]').forEach(n => n.remove());
+  if (file === 'writing.html') {
+    doc.querySelector('#key-tgs-ja')?.insertAdjacentHTML('beforeend', '<p data-topic-link><a class="text-link" href="tokyo-game-show-reporting.html">東京ゲームショウの取材写真と記事の抜粋を見る →</a></p>');
+  }
   if (file === 'writing.html') for (const lang of ['en', 'pl']) {
     const article = doc.querySelector(`#key-tgs-${lang}`);
     article.querySelector('details')?.remove();
