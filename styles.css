@@ -841,7 +841,7 @@ dd {
 
 .writing-field-notes-grid {
   display: grid;
-  grid-template-columns: minmax(130px, 0.66fr) repeat(2, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 12px;
   align-items: stretch;
 }
@@ -904,7 +904,7 @@ dd {
 .writing-field-note figcaption span {
   margin-top: 4px;
   color: #e3efeb;
-  font-size: 0.73rem;
+  font-size: 0.95rem;
   line-height: 1.34;
 }
 
@@ -10856,5 +10856,59 @@ main .page-section.research-publications {
 @media (max-width: 640px) {
   .research-lesson .comix-demo {
     padding: 48px 18px 24px;
+  }
+}
+
+/* One text scale for the redesigned pages: page title, section, group, entry, body, and small text that never drops below 15px. */
+main .writing-cta h2,
+main .case-cta h2,
+.research-lesson .comix-demo-heading h2 {
+  font-size: clamp(2rem, 3.3vw, 3rem);
+  line-height: 1.06;
+  text-wrap: balance;
+}
+
+.research-map-core h2 {
+  font-size: clamp(1.9rem, 3.3vw, 3rem);
+}
+
+.record-meta,
+.book-row .writing-book-copy > .record-meta,
+main .record-links a,
+main .route-note,
+main .writing-excerpt summary,
+.record-strip figcaption,
+.record-media figcaption,
+.konbini-print figcaption,
+.magazine-about figcaption,
+.research-map-stat,
+.research-map-method {
+  font-size: 0.95rem;
+}
+
+.record-body > p,
+.record-body > .record-formal {
+  font-size: 1.05rem;
+}
+
+.record-body > .record-formal {
+  color: var(--muted);
+}
+
+.research-map-lens {
+  font-size: 1.1rem;
+}
+
+.research-map-stat b {
+  font-size: clamp(2.2rem, 3vw, 2.7rem);
+}
+
+.publication-list .record-item h3 {
+  font-size: 1.3rem;
+}
+
+@media (min-width: 901px) {
+  .research-map-stat {
+    align-self: start;
   }
 }

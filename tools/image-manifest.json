@@ -103,21 +103,21 @@
       }
     ]
   },
-  "/assets/documentary/hokkaido-lecture.jpg": {
-    "width": 1490,
-    "height": 1600,
+  "/assets/documentary/intercultural-competencies-workshop-2024.jpg": {
+    "width": 2161,
+    "height": 1620,
     "variants": [
       {
-        "src": "/assets/optimized/documentary/hokkaido-lecture-480.webp",
+        "src": "/assets/optimized/documentary/intercultural-competencies-workshop-2024-480.webp",
         "width": 480
       },
       {
-        "src": "/assets/optimized/documentary/hokkaido-lecture-960.webp",
+        "src": "/assets/optimized/documentary/intercultural-competencies-workshop-2024-960.webp",
         "width": 960
       },
       {
-        "src": "/assets/optimized/documentary/hokkaido-lecture-1490.webp",
-        "width": 1490
+        "src": "/assets/optimized/documentary/intercultural-competencies-workshop-2024-1920.webp",
+        "width": 1920
       }
     ]
   },
@@ -841,21 +841,21 @@
     "width": 444,
     "height": 250
   },
-  "/assets/writing/tokyo-game-show-2011-press.jpg": {
-    "width": 1800,
-    "height": 1195,
+  "/assets/writing/tokyo-game-show-2011-press-badges.jpg": {
+    "width": 1600,
+    "height": 2000,
     "variants": [
       {
-        "src": "/assets/optimized/writing/tokyo-game-show-2011-press-480.webp",
+        "src": "/assets/optimized/writing/tokyo-game-show-2011-press-badges-480.webp",
         "width": 480
       },
       {
-        "src": "/assets/optimized/writing/tokyo-game-show-2011-press-960.webp",
+        "src": "/assets/optimized/writing/tokyo-game-show-2011-press-badges-960.webp",
         "width": 960
       },
       {
-        "src": "/assets/optimized/writing/tokyo-game-show-2011-press-1800.webp",
-        "width": 1800
+        "src": "/assets/optimized/writing/tokyo-game-show-2011-press-badges-1600.webp",
+        "width": 1600
       }
     ]
   },
