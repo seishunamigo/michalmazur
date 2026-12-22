@@ -11609,3 +11609,81 @@ html:not(.passport-ready) .stamp-rally-launcher-shell {
     object-position: center 35%;
   }
 }
+
+/* Contact: "From Japan, mostly", a small curated strip of everyday photographs
+   that links to Instagram, stored on the site itself (no Instagram script, no tracking). */
+.from-japan {
+  display: grid;
+  grid-template-columns: minmax(220px, 0.8fr) minmax(0, 2.2fr);
+  gap: clamp(20px, 3vw, 36px);
+  align-items: end;
+  margin-top: 30px;
+  padding-top: 26px;
+  border-top: 1px solid var(--line);
+}
+
+.from-japan-copy h3 {
+  margin: 8px 0 10px;
+  color: var(--teal-deep);
+  font-family: "Source Serif 4", Georgia, serif;
+  font-size: clamp(1.3rem, 2vw, 1.7rem);
+  font-weight: 650;
+  line-height: 1.1;
+}
+
+.from-japan-copy p:not(.eyebrow) {
+  margin: 0 0 14px;
+  color: var(--muted);
+  line-height: 1.5;
+}
+
+.from-japan-photos {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.from-japan-photos figure {
+  margin: 0;
+}
+
+.from-japan-photos img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  border-radius: 4px;
+  background: var(--surface);
+}
+
+.from-japan-photos figcaption {
+  margin-top: 6px;
+  color: var(--muted);
+  font-size: 0.78rem;
+  line-height: 1.3;
+}
+
+@media (max-width: 720px) {
+  .from-japan {
+    grid-template-columns: 1fr;
+  }
+
+  .from-japan-photos {
+    grid-auto-flow: column;
+    grid-auto-columns: 62%;
+    grid-template-columns: none;
+    overflow-x: auto;
+    overscroll-behavior-x: contain;
+    scroll-snap-type: x mandatory;
+    padding-bottom: 10px;
+    scrollbar-width: thin;
+  }
+
+  .from-japan-photos > li {
+    scroll-snap-align: start;
+  }
+}
