@@ -6,6 +6,7 @@ A short checklist for everyday changes. The technical details are in `tools/READ
 
 Edit the **English files in the main folder** (`index.html`, `writing.html`, `research.html` and so on). Each of them already holds the Polish and Japanese text in panels marked `data-lang-panel="pl"` and `data-lang-panel="ja"`. The build writes the `pl/` and `ja/` pages from these files.
 
+- Photo descriptions (`alt`) shared by all languages: their Polish and Japanese versions are in `tools/accessibility-copy.mjs`.
 - Text of buttons, menus and labels: `script.js`. Each word has an English, a Polish and a Japanese line.
 - Tokyo Game Show and Pre-FD pages: edit `content/topics/…`, not the pages in the main folder.
 
@@ -52,3 +53,7 @@ If `npm` is not available, the site still works as long as the changed `.html`, 
 ## Things not to publish
 
 The site setting `_config.yml` already keeps internal files offline, such as `tools/`, `README` files, `node_modules/`, `tmp/` and `_to_delete/`.
+
+## Visit statistics and the visitors' stamp
+
+Both use GoatCounter: `https://mazzijp.goatcounter.com`. The build adds its script to every page. The Passport stamp is counted there as visits to `/passport-stamp`. The public number needs the setting "Allow adding visitor counts on your website". To leave your own visits out, open `https://mazur.jp/#toggle-goatcounter` once in each browser you use.

@@ -12560,3 +12560,243 @@ html:not(.passport-ready) .stamp-rally-launcher-shell {
 .research-map-lens:lang(ja) {
   font-style: normal;
 }
+
+/* Passport: clearer progress, a preview of every stamp, labels beside the activities, and a one-time introduction. */
+.stamp-rally-progressbar {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 5px;
+  margin: 18px 0 20px;
+}
+
+.stamp-rally-progressbar i {
+  height: 8px;
+  border-radius: 4px;
+  background: rgba(18, 63, 61, 0.12);
+}
+
+.stamp-rally-progressbar i.is-on {
+  background: var(--stamp-tone);
+}
+
+.stamp-rally-item:not(.is-unlocked) .stamp-rally-stamp {
+  opacity: 0.16;
+  filter: grayscale(1);
+  mix-blend-mode: normal;
+}
+
+.stamp-rally-item.is-unlocked {
+  border-color: var(--stamp-tone);
+  background: #fffdf7;
+}
+
+.stamp-rally-item.is-unlocked .stamp-rally-item-copy > span {
+  color: var(--stamp-tone);
+}
+
+.stamp-rally-toast {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.stamp-rally-toast button {
+  flex: 0 0 auto;
+  padding: 5px 10px;
+  border: 1px solid #d19c36;
+  background: transparent;
+  color: #f2c76c;
+  font: inherit;
+  cursor: pointer;
+}
+
+.stamp-rally-toast button:hover,
+.stamp-rally-toast button:focus-visible {
+  background: #d19c36;
+  color: #113f3c;
+}
+
+.passport-badge {
+  --stamp-tone: #6f7775;
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 10px;
+  max-width: 100%;
+  margin: 14px 0 4px;
+  padding: 7px 14px 7px 7px;
+  border: 1px solid var(--stamp-tone);
+  border-radius: 999px;
+  background: rgba(255, 253, 247, 0.92);
+  color: var(--ink);
+  font: 600 0.8rem/1.3 var(--font-sans, inherit);
+  text-align: left;
+  cursor: pointer;
+}
+
+.passport-badge > span {
+  display: grid;
+  place-items: center;
+  width: 26px;
+  height: 26px;
+  border: 2px solid var(--stamp-tone);
+  border-radius: 50%;
+  color: var(--stamp-tone);
+  font-weight: 900;
+  transform: rotate(-6deg);
+}
+
+.passport-badge b {
+  color: var(--stamp-tone);
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.passport-badge em {
+  font-style: normal;
+}
+
+.passport-badge:hover,
+.passport-badge:focus-visible {
+  background: var(--stamp-tone);
+  color: #fff;
+}
+
+.passport-badge:hover b,
+.passport-badge:focus-visible b,
+.passport-badge:hover > span,
+.passport-badge:focus-visible > span {
+  color: #fff;
+  border-color: #fff;
+}
+
+.passport-badge.is-done {
+  background: transparent;
+  border-style: dashed;
+}
+
+.stamp-rally-intro {
+  position: fixed;
+  right: 18px;
+  bottom: 82px;
+  z-index: 146;
+  width: min(300px, calc(100vw - 36px));
+  padding: 16px 18px;
+  border: 1px solid #d19c36;
+  background: #fffaf0;
+  box-shadow: 0 18px 44px rgba(5, 32, 30, 0.22);
+  animation: stamp-intro-in 320ms ease-out;
+}
+
+.stamp-rally-intro::after {
+  content: "";
+  position: absolute;
+  right: 46px;
+  bottom: -8px;
+  width: 14px;
+  height: 14px;
+  border-right: 1px solid #d19c36;
+  border-bottom: 1px solid #d19c36;
+  background: #fffaf0;
+  transform: rotate(45deg);
+}
+
+.stamp-rally-intro p {
+  margin: 0;
+  color: var(--ink);
+  font-size: 0.92rem;
+  line-height: 1.45;
+}
+
+.stamp-rally-intro div {
+  display: flex;
+  gap: 8px;
+  margin-top: 12px;
+}
+
+.stamp-rally-intro button {
+  padding: 7px 12px;
+  border: 1px solid var(--teal-deep);
+  background: var(--teal-deep);
+  color: #fff;
+  font: 700 0.8rem/1 var(--font-sans, inherit);
+  cursor: pointer;
+}
+
+.stamp-rally-intro button + button {
+  background: transparent;
+  color: var(--teal-deep);
+}
+
+.stamp-rally-intro[hidden] {
+  display: none;
+}
+
+@keyframes stamp-intro-in {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .stamp-rally-intro { animation: none; }
+}
+
+@media (max-width: 720px) {
+  .stamp-rally-intro {
+    top: calc(var(--site-header-height) + 10px);
+    bottom: auto;
+  }
+
+  .stamp-rally-intro::after {
+    top: -8px;
+    bottom: auto;
+    transform: rotate(225deg);
+  }
+}
+
+/* The Passport styles refer to these two font variables; without them their font settings were ignored
+   and small stamp labels showed at full text size. */
+:root {
+  --font-sans: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-serif: "Source Serif 4", Georgia, serif;
+}
+
+/* Homepage contact: one action in the postcard, then two aligned rows of links. */
+.contact-actions .contact-email {
+  border-color: var(--teal-deep);
+  background: var(--teal-deep);
+  color: #fff;
+}
+
+.contact-actions .contact-email:hover,
+.contact-actions .contact-email:focus-visible {
+  border-color: var(--red);
+  background: var(--red);
+}
+
+.contact-elsewhere {
+  display: grid;
+  grid-template-columns: 170px minmax(0, 1fr);
+  margin-top: 0;
+  padding: 18px 0;
+}
+
+.contact-prepare {
+  margin-top: 34px;
+}
+
+.contact-elsewhere a:not([target])::after {
+  content: none;
+}
+
+@media (max-width: 720px) {
+  .contact-elsewhere {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .contact-elsewhere ul {
+    display: grid;
+    gap: 12px;
+  }
+}

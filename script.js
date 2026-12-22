@@ -402,6 +402,11 @@ const translations = {
     cvLink: "Academic CV (PDF)",
     inviteLink: "For organisers: bios, photos and formats",
     downloadBrief: "Download workshop brief (PDF)",
+    contactPrepareEyebrow: "Before you write",
+    fromJapanEveryday: "Everyday Japan",
+    fromJapanOnsen: "Beppu · Hot springs",
+    fromJapanTgs: "Tokyo Game Show",
+    fromJapanTalk: "Talking games and Japan",
     contactProfilesEyebrow: "Useful addresses",
     contactProfilesTitle: "Formal profiles, research records, and public work.",
     contactInstagramEyebrow: "From Japan, Mostly",
@@ -814,6 +819,11 @@ const translations = {
     cvLink: "CV naukowe (PDF, EN)",
     inviteLink: "Dla organizatorów: biogramy, zdjęcia i formaty",
     downloadBrief: "Pobierz opis warsztatów (PDF, EN)",
+    contactPrepareEyebrow: "Zanim napiszesz",
+    fromJapanEveryday: "Japońska codzienność",
+    fromJapanOnsen: "Beppu · Gorące źródła",
+    fromJapanTgs: "Tokyo Game Show",
+    fromJapanTalk: "Rozmowy o grach i Japonii",
     contactProfilesEyebrow: "Przydatne adresy",
     contactProfilesTitle: "Profile formalne, dorobek badawczy i praca publiczna.",
     contactInstagramEyebrow: "Głównie z Japonii",
@@ -1187,7 +1197,12 @@ translations.ja = {
   cvLink: "英文CV（PDF）",
   inviteLink: "主催者の方へ：プロフィール・写真・形式",
   downloadBrief: "ワークショップ概要をダウンロード（英語PDF）",
-  contactProfilesEyebrow: "関連リンク",
+  contactPrepareEyebrow: "ご連絡の前に",
+    fromJapanEveryday: "日本の日常",
+    fromJapanOnsen: "別府・温泉",
+    fromJapanTgs: "東京ゲームショウ",
+    fromJapanTalk: "ゲームと日本を語る",
+    contactProfilesEyebrow: "関連リンク",
   contactProfilesTitle: "所属、研究、発信を確認できる公式リンク。",
   contactInstagramEyebrow: "主に日本から",
   contactInstagramTitle: "CVの見出しには入らない、小さな日々の記録。",
@@ -4550,8 +4565,8 @@ document.fonts?.ready?.then(syncHeaderHeight);
       minimize: "Hide passport shortcut",
       restore: "Restore Explorer Passport",
       title: "Explorer Passport",
-      deck: "This is a small stamp-rally game across the site. Open the seven routes below, complete the indicated action in each one, and collect a stamp as you go.",
-      rewardHint: "Collect all seven stamps to unlock one final, personal page.",
+      deck: "Seven stamps are hidden in the interactive parts of this site. You earn each one by doing something: build a teaching activity, finish a language lesson, reach an ending in the reporting story, or open a source behind the work.",
+      rewardHint: "Collect all seven to open a personal story from the day I left for Japan.",
       progress: "{count} of {total} stamps",
       close: "Close passport",
       reset: "Reset this passport",
@@ -4606,14 +4621,24 @@ document.fonts?.ready?.then(syncHeaderHeight);
       traceSaving: "Stamping…",
       traceError: "Couldn’t confirm your mark. Please try again.",
       traceReadError: "The counter is temporarily unavailable.",
+      introText: "Seven stamps are hidden on this site. Try the games and lessons to collect them.",
+      introOpen: "Open the passport",
+      introLater: "Not now",
+      badgeEarn: "Passport stamp",
+      badgeDone: "Stamp collected",
+      toastStamp: "Stamp collected: {name} · {count} of {total}",
+      toastOpen: "Open",
+      traceOffline: "The shared counter is offline at the moment. Your stamp is saved in this browser and will be added when it is back.",
+      traceLocal: "Thank you. Your stamp is saved in this browser.",
+      badges: {"classroom-architect": "Build an activity and copy it to earn this stamp.", "code-mixing": "Finish one full lesson loop to earn this stamp.", "tgs-survivor": "Reach any ending to earn this stamp.", "follow-the-thread": "Open a video or poster below to earn this stamp.", "evidence-hunter": "Open a DOI or publication record to earn this stamp.", "field-correspondent": "Open an article excerpt or source to earn this stamp."},
     },
     pl: {
       launcher: "Paszport",
       minimize: "Ukryj skrót paszportu",
       restore: "Przywróć Paszport odkrywcy",
       title: "Paszport odkrywcy",
-      deck: "To mała gra polegająca na zbieraniu pieczątek na całej stronie. Otwórz siedem tras poniżej, wykonaj zadanie wskazane przy każdej z nich i po drodze zbieraj pieczątki.",
-      rewardHint: "Zbierz wszystkie siedem pieczątek, aby odblokować ostatnią, osobistą stronę.",
+      deck: "Na stronie ukryto siedem pieczątek, w jej interaktywnych częściach. Każdą zdobywasz, robiąc coś konkretnego: tworząc aktywność dydaktyczną, kończąc lekcję językową, docierając do zakończenia opowieści reporterskiej albo otwierając źródło, na którym opiera się praca.",
+      rewardHint: "Zbierz wszystkie siedem, aby otworzyć osobistą historię z dnia, w którym wyjechałem do Japonii.",
       progress: "Pieczątki: {count} z {total}",
       close: "Zamknij paszport",
       reset: "Wyczyść ten paszport",
@@ -4668,14 +4693,24 @@ document.fonts?.ready?.then(syncHeaderHeight);
       traceSaving: "Odbijam pieczątkę…",
       traceError: "Nie udało się potwierdzić zapisu. Spróbuj ponownie.",
       traceReadError: "Licznik jest chwilowo niedostępny.",
+      introText: "Na stronie ukryto siedem pieczątek. Wypróbuj gry i lekcje, żeby je zebrać.",
+      introOpen: "Otwórz paszport",
+      introLater: "Nie teraz",
+      badgeEarn: "Pieczątka do paszportu",
+      badgeDone: "Pieczątka zdobyta",
+      toastStamp: "Pieczątka zdobyta: {name} · {count} z {total}",
+      toastOpen: "Otwórz",
+      traceOffline: "Wspólny licznik jest teraz niedostępny. Twoja pieczątka jest zapisana w tej przeglądarce i zostanie dodana, gdy licznik wróci.",
+      traceLocal: "Dziękuję. Twoja pieczątka jest zapisana w tej przeglądarce.",
+      badges: {"classroom-architect": "Stwórz aktywność i skopiuj ją, żeby zdobyć tę pieczątkę.", "code-mixing": "Ukończ jedną pełną pętlę lekcji, żeby zdobyć tę pieczątkę.", "tgs-survivor": "Dotrzyj do dowolnego zakończenia, żeby zdobyć tę pieczątkę.", "follow-the-thread": "Otwórz film lub plakat poniżej, żeby zdobyć tę pieczątkę.", "evidence-hunter": "Otwórz DOI lub rekord publikacji, żeby zdobyć tę pieczątkę.", "field-correspondent": "Otwórz fragment artykułu lub źródło, żeby zdobyć tę pieczątkę."},
     },
     ja: {
       launcher: "パスポート",
       minimize: "パスポートの表示を小さくする",
       restore: "探検パスポートを戻す",
       title: "探検パスポート",
-      deck: "これはサイトをめぐる小さなスタンプラリーです。下の7つのルートを開き、それぞれに書かれた操作を行って、スタンプを集めてください。",
-      rewardHint: "7つすべてのスタンプを集めると、最後の個人的なページが開きます。",
+      deck: "このサイトのインタラクティブな場所に、7つのスタンプが隠れています。授業活動をつくる、語学レッスンを終える、取材ストーリーのエンディングにたどり着く、研究や記事の出典を開く。何かを実際に試すと、スタンプがもらえます。",
+      rewardHint: "7つすべて集めると、私が日本へ旅立った日の個人的な物語が開きます。",
       progress: "スタンプ {count} / {total}",
       close: "パスポートを閉じる",
       reset: "パスポートをリセット",
@@ -4730,6 +4765,16 @@ document.fonts?.ready?.then(syncHeaderHeight);
       traceSaving: "印を押しています…",
       traceError: "保存を確認できませんでした。もう一度お試しください。",
       traceReadError: "現在、印の数を表示できません。",
+      introText: "このサイトには7つのスタンプが隠れています。ゲームやレッスンを試して集めてみてください。",
+      introOpen: "パスポートを開く",
+      introLater: "あとで",
+      badgeEarn: "パスポートのスタンプ",
+      badgeDone: "スタンプ獲得済み",
+      toastStamp: "スタンプ獲得：{name}・{total}個中{count}個",
+      toastOpen: "開く",
+      traceOffline: "現在、共有カウンターに接続できません。あなたの印はこのブラウザに保存され、復旧後に追加されます。",
+      traceLocal: "ありがとうございます。あなたの印はこのブラウザに保存されました。",
+      badges: {"classroom-architect": "活動をつくってコピーすると、このスタンプがもらえます。", "code-mixing": "レッスンのループを一つ終えると、このスタンプがもらえます。", "tgs-survivor": "どれか一つのエンディングにたどり着くと、このスタンプがもらえます。", "follow-the-thread": "下の動画やポスターを開くと、このスタンプがもらえます。", "evidence-hunter": "DOIや出版記録を開くと、このスタンプがもらえます。", "field-correspondent": "記事の抜粋や出典を開くと、このスタンプがもらえます。"},
     },
   };
 
@@ -4745,12 +4790,11 @@ document.fonts?.ready?.then(syncHeaderHeight);
     delete state.unlocked["follow-the-thread"];
     state.completionSeen = false;
   }
-  const markKey = storageKey + "-visitor-mark";
-  let visitorId;
+  // "-v2": the shared count moved to GoatCounter and started again from zero.
+  const markKey = storageKey + "-visitor-mark-v2";
   let marked = false;
   try {
-    visitorId = localStorage.getItem(markKey + "-id");
-    marked = localStorage.getItem(markKey + "-saved") === "yes";
+    marked = localStorage.getItem(markKey + "-saved") === "yes" || localStorage.getItem(markKey + "-pending") === "yes";
   } catch { /* Visitors can still stamp once during this session. */ }
   for (const key of ["trace", "traceCount", "traceApproved", "traceFeed"]) delete state[key];
 
@@ -4777,47 +4821,64 @@ document.fonts?.ready?.then(syncHeaderHeight);
       alt: "2009年3月28日、クラクフから日本へ向かうKlamka Zapadła航空の搭乗券",
     },
   };
-  const markEndpoint = "https://nznypktoifwbrskklrmz.supabase.co/functions/v1/passport-stamp";
+  // The shared count lives in GoatCounter as visits to this virtual path; only the number is public.
+  const markSite = "https://mazzijp.goatcounter.com";
+  const markPath = "/passport-stamp";
   let markCount = null;
   let readingCount = false;
   let savingMark = false;
   let markError = "";
-  async function requestCount(visitor) {
-    const options = visitor ? {
-      method: "POST", headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ visitor }),
-    } : {};
-    const response = await fetch(markEndpoint, { ...options, cache: "no-store", signal: AbortSignal.timeout(15000) });
-    if (!response.ok) throw new Error("Counter unavailable");
-    const { count } = await response.json();
-    if (!Number.isSafeInteger(count) || count < 0) throw new Error("Invalid stamp count");
-    markCount = Math.max(count, markCount ?? 0);
+  const stored = (name) => { try { return localStorage.getItem(markKey + name); } catch { return null; } };
+  const store = (name, value) => {
+    try { value === null ? localStorage.removeItem(markKey + name) : localStorage.setItem(markKey + name, value); } catch { /* this visit only */ }
+  };
+
+  async function readCount() {
+    const response = await fetch(`${markSite}/counter/${encodeURIComponent(markPath)}.json`, { signal: AbortSignal.timeout(10000) });
+    if (!response.ok && response.status !== 404) throw new Error("Counter unavailable");
+    // A path without visits answers 404. The number arrives as text with thousands separators.
+    const count = response.ok ? Number(String((await response.json()).count).replace(/\D/g, "")) : 0;
+    // GoatCounter may answer with a number that is a few hours old, so include this visitor's own stamp.
+    const before = stored("-base");
+    markCount = before === null ? count : Math.max(count, Number(before) + 1);
+  }
+
+  async function sendMark() {
+    const query = new URLSearchParams({ p: markPath, t: "Passport: visitor stamp", ns: "true", rnd: Math.random().toString(36).slice(2, 7) });
+    // The answer is not readable from this page; the promise only fails when the request could not be sent.
+    await fetch(`${markSite}/count?${query}`, { method: "POST", mode: "no-cors", keepalive: true, signal: AbortSignal.timeout(10000) });
+    store("-saved", "yes");
+    store("-pending", null);
+    store("-base", String(markCount ?? 0));
+    if (markCount !== null) markCount += 1;
   }
 
   async function refreshMarkCount() {
     if (!isComplete() || readingCount) return;
     readingCount = true;
-    if (markError === "traceReadError") markError = "";
     renderTrace(currentCopy());
-    try { await requestCount(); }
-    catch { if (markCount === null && !markError) markError = "traceReadError"; }
-    finally { readingCount = false; renderTrace(currentCopy()); }
+    try { await readCount(); } catch { /* Without the number, the stamp itself still works. */ }
+    if (stored("-pending") === "yes") {
+      try { await sendMark(); markError = ""; } catch { markError = "traceLocal"; }
+    }
+    readingCount = false;
+    renderTrace(currentCopy());
   }
 
   async function leaveMark() {
-    if (!isComplete() || savingMark || marked) return;
+    if (!isComplete() || savingMark || readingCount || marked) return;
     savingMark = true;
     markError = "";
     renderTrace(currentCopy());
-    try {
-      try { visitorId = localStorage.getItem(markKey + "-id") || visitorId; } catch {}
-      visitorId ||= crypto.randomUUID();
-      try { localStorage.setItem(markKey + "-id", visitorId); } catch {}
-      await requestCount(visitorId);
-      marked = true;
-      try { localStorage.setItem(markKey + "-saved", "yes"); } catch {}
-    } catch { markError = "traceError"; }
-    finally { savingMark = false; renderTrace(currentCopy()); }
+    try { await sendMark(); }
+    catch {
+      // Keep the visitor's stamp in this browser; it is sent the next time the passport is opened.
+      store("-pending", "yes");
+      markError = "traceOffline";
+    }
+    marked = true;
+    savingMark = false;
+    renderTrace(currentCopy());
   }
 
   const routeStarted = () => {
@@ -4848,7 +4909,7 @@ document.fonts?.ready?.then(syncHeaderHeight);
       </div>
       <p class="stamp-rally-deck" data-passport-deck></p>
       <p class="stamp-rally-reward-hint" data-passport-reward-hint></p>
-      <div class="stamp-rally-route" aria-hidden="true"><span></span><i></i><span></span><i></i><span></span><i></i><span></span></div>
+      <div class="stamp-rally-progressbar" aria-hidden="true" data-passport-bar></div>
       <div class="stamp-rally-grid" data-passport-grid></div>
       <section class="stamp-rally-reward" data-passport-reward hidden></section>
       <button class="stamp-rally-reset" type="button" data-passport-reset></button>
@@ -4883,7 +4944,14 @@ document.fonts?.ready?.then(syncHeaderHeight);
 
   const showToast = (message, completed = false) => {
     clearTimeout(toastTimer);
-    toast.textContent = message;
+    toast.replaceChildren();
+    const toastText = document.createElement("span");
+    toastText.textContent = message;
+    const toastButton = document.createElement("button");
+    toastButton.type = "button";
+    toastButton.textContent = currentCopy().toastOpen;
+    toastButton.addEventListener("click", () => setOpen(true));
+    toast.append(toastText, toastButton);
     toast.classList.toggle("is-complete", completed);
     toast.hidden = false;
     window.requestAnimationFrame(() => toast.classList.add("is-visible"));
@@ -4899,6 +4967,7 @@ document.fonts?.ready?.then(syncHeaderHeight);
     drawer.classList.toggle("is-open", open);
     scrim.hidden = !open;
     root.classList.toggle("is-open", open);
+    if (open) hideIntro();
     if (open && isComplete()) refreshMarkCount();
     if (open) drawer.querySelector("[data-passport-close]")?.focus({ preventScroll: true });
   };
@@ -4956,7 +5025,7 @@ document.fonts?.ready?.then(syncHeaderHeight);
     }
     section.querySelector("h4").textContent = copy.traceTitle;
     const button = section.querySelector("button");
-    button.disabled = marked || savingMark;
+    button.disabled = marked || savingMark || readingCount;
     button.classList.toggle("is-stamped", marked);
     button.querySelector("strong").textContent = marked ? copy.traceSaved : (savingMark ? copy.traceSaving : copy.traceSave);
     const count = markCount === null ? "" : copy.traceCounter.replace("{count}", markCount.toLocaleString(currentLanguage()));
@@ -4980,6 +5049,9 @@ document.fonts?.ready?.then(syncHeaderHeight);
     root.querySelector("[data-passport-reward-hint]").textContent = copy.rewardHint;
     root.querySelector("[data-passport-close]").setAttribute("aria-label", copy.close);
     root.querySelector("[data-passport-reset]").textContent = copy.reset;
+    const bar = root.querySelector("[data-passport-bar]");
+    if (bar) bar.innerHTML = stampOrder.map((id) => `<i class="stamp-rally-tone-${stampDefinitions[id].tone}${state.unlocked[id] ? " is-on" : ""}"></i>`).join("");
+    renderBadges(copy);
     grid.replaceChildren();
     stampOrder.forEach((id, index) => {
       const definition = stampDefinitions[id];
@@ -4990,10 +5062,7 @@ document.fonts?.ready?.then(syncHeaderHeight);
       item.classList.toggle("is-unlocked", unlocked);
       item.innerHTML = `
         <div class="stamp-rally-stamp-field stamp-rally-shape-${definition.shape}" aria-hidden="true">
-          <small class="stamp-rally-slot-number">0${index + 1}</small>
-          <span class="stamp-rally-slot-label">${copy.stampHere}</span>
-          <i class="stamp-rally-slot-target"></i>
-          <div class="stamp-rally-stamp"><small>0${index + 1}</small>${stampArtwork[definition.icon]}<strong>${definition.glyph}</strong><span>MICHAŁ MAZUR</span></div>
+          <div class="stamp-rally-stamp">${stampArtwork[definition.icon]}<strong>${definition.glyph}</strong><span>MICHAL MAZUR</span></div>
         </div>
         <div class="stamp-rally-item-copy"><span>${unlocked ? copy.unlocked : copy.locked}</span><h3>${title}</h3><p>${description}</p><a href="${portfolioHref(definition.href)}">${copy.openRoute} <i aria-hidden="true">→</i></a></div>`;
       grid.append(item);
@@ -5004,13 +5073,72 @@ document.fonts?.ready?.then(syncHeaderHeight);
     syncPassportLauncher();
   };
 
+  // Small labels beside each activity that awards a stamp, so the link between the two is visible.
+  const badgePlaces = {
+    "classroom-architect": "[data-design-studio]",
+    "code-mixing": "[data-comix-demo]",
+    "tgs-survivor": ".writing-gamebook-play",
+    "follow-the-thread": ".video-showcase",
+    "evidence-hunter": ".research-publications",
+    "field-correspondent": ".writing-key-articles",
+  };
+  function renderBadges(copy) {
+    Object.entries(badgePlaces).forEach(([id, selector]) => {
+      document.querySelectorAll(selector).forEach((place) => {
+        let badge = place.querySelector(":scope > .passport-badge, :scope > * > .passport-badge");
+        if (!badge) {
+          badge = document.createElement("button");
+          badge.type = "button";
+          badge.className = `passport-badge stamp-rally-tone-${stampDefinitions[id].tone}`;
+          badge.addEventListener("click", () => setOpen(true));
+          const heading = place.querySelector("h2");
+          if (heading && heading.parentElement && place.contains(heading)) heading.parentElement.insertBefore(badge, heading.nextSibling);
+          else place.prepend(badge);
+        }
+        const done = Boolean(state.unlocked[id]);
+        badge.classList.toggle("is-done", done);
+        badge.innerHTML = `<span aria-hidden="true">${done ? "✓" : stampDefinitions[id].glyph}</span><b>${done ? copy.badgeDone : copy.badgeEarn}</b>${done ? "" : `<em>${copy.badges[id]}</em>`}`;
+      });
+    });
+  }
+
+  const intro = document.createElement("div");
+  intro.className = "stamp-rally-intro";
+  intro.hidden = true;
+  root.append(intro);
+  function hideIntro(remember = true) {
+    intro.hidden = true;
+    if (remember && !state.introSeen) { state.introSeen = true; save(); }
+  }
+  function maybeShowIntro() {
+    if (state.introSeen || unlockedCount() > 0 || state.launcherMinimized) return;
+    if (!document.documentElement.classList.contains("passport-ready")) return;
+    const copy = currentCopy();
+    intro.innerHTML = `<p>${copy.introText}</p><div><button type="button" data-intro-open>${copy.introOpen}</button><button type="button" data-intro-later>${copy.introLater}</button></div>`;
+    intro.querySelector("[data-intro-open]").addEventListener("click", () => { hideIntro(); setOpen(true); });
+    intro.querySelector("[data-intro-later]").addEventListener("click", () => hideIntro());
+    intro.hidden = false;
+  }
+  const introWatcher = () => {
+    if (state.introSeen) return window.removeEventListener("scroll", introWatcher);
+    window.setTimeout(maybeShowIntro, 1200);
+  };
+  window.addEventListener("scroll", introWatcher, { passive: true });
+
   const unlock = (id, options = {}) => {
     if (!stampDefinitions[id] || state.unlocked[id]) return false;
     state.unlocked[id] = Date.now();
     const completeNow = isComplete();
     save();
     render();
-    if (!options.silent) showToast(completeNow ? currentCopy().completeToast : currentCopy().firstToast, completeNow);
+    if (!options.silent) {
+      const copy = currentCopy();
+      showToast(completeNow ? copy.completeToast : copy.toastStamp
+        .replace("{name}", copy.stamps[id][0])
+        .replace("{count}", String(unlockedCount()))
+        .replace("{total}", String(stampOrder.length)), completeNow);
+    }
+    hideIntro();
     if (completeNow && !state.completionSeen) {
       state.completionSeen = true;
       save();

@@ -13,3 +13,6 @@ output/
 
 # Files moved aside for the owner to delete by hand.
 _to_delete/
+
+# Screenshots and files saved from Claude chats
+Claude outputs/

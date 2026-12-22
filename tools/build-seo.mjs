@@ -3,7 +3,7 @@ import { dirname, resolve } from 'node:path';
 import vm from 'node:vm';
 import { parseHTML } from 'linkedom';
 import { pages, pagePath, localHref } from './seo-config.mjs';
-import { polishLabels, polishAlts } from './accessibility-copy.mjs';
+import { polishLabels, polishAlts, japaneseLabels, japaneseAlts } from './accessibility-copy.mjs';
 
 const root = resolve(import.meta.dirname, '..');
 const read = (file) => readFileSync(resolve(root, file), 'utf8');
@@ -125,13 +125,14 @@ function polishAccessibility(doc, lang) {
   const main = doc.querySelector('main');
   main.setAttribute('tabindex','-1');
   doc.body.insertAdjacentHTML('afterbegin', `<a class="skip-link" href="#${main.id}">${{en:'Skip to content',pl:'Przejdź do treści',ja:'本文へ移動'}[lang]}</a>`);
-  if (lang !== 'pl') return;
+  if (lang === 'en') return;
+  const [labels, alts] = lang === 'pl' ? [polishLabels, polishAlts] : [japaneseLabels, japaneseAlts];
   doc.querySelectorAll('[aria-label]').forEach(n => {
     const original = n.getAttribute('aria-label');
-    if (polishLabels[original]) n.setAttribute('aria-label',polishLabels[original]);
+    if (labels[original]) n.setAttribute('aria-label',labels[original]);
   });
   doc.querySelectorAll('img[alt]').forEach(n => {
-    if (polishAlts[n.alt]) n.alt = polishAlts[n.alt];
+    if (alts[n.alt]) n.alt = alts[n.alt];
   });
 }
 
@@ -262,6 +263,12 @@ function transform(html, file, lang) {
       node.content = 'https://mazur.jp/assets/apu-campus-spring.jpg';
     });
   }
+  // Cookie-free visit statistics.
+  doc.querySelectorAll('script[data-goatcounter]').forEach(n => n.remove());
+  const stats = doc.createElement('script');
+  stats.setAttribute('data-goatcounter','https://mazzijp.goatcounter.com/count');
+  stats.setAttribute('async',''); stats.setAttribute('src','https://gc.zgo.at/count.js');
+  doc.body.append(stats);
   // Localized documents contain only their language. The English source retains
   // all editorial panels for rebuilding; language links navigate between files.
   if (lang !== 'en') doc.querySelectorAll('[data-lang-panel]').forEach(n => {

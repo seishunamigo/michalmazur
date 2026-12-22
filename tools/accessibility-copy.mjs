@@ -1,5 +1,7 @@
 // Translations of existing labels, not additional biographical claims.
 export const polishLabels = {
+  'Case studies': 'Przykłady z praktyki',
+  'Essay sections': 'Części eseju',
   'Main navigation': 'Nawigacja główna', 'Language': 'Język', 'Introduction': 'Wprowadzenie',
   'Michal Maciej Mazur home': 'Michal Maciej Mazur: strona główna',
   'Years in Japan': 'Lata w Japonii', 'Primary links': 'Najważniejsze odnośniki',
@@ -22,6 +24,8 @@ export const polishLabels = {
   'Watch interview about academic life in Hokkaido and PSX Extreme on YouTube': 'Obejrzyj wywiad o pracy akademickiej na Hokkaido i PSX Extreme na YouTube',
 };
 export const polishAlts = {
+  'Michal Mazur beside a steaming hot spring in Beppu.': 'Michal Mazur przy parującym gorącym źródle w Beppu.',
+  'Michal Mazur at the Persona 5 booth at Tokyo Game Show, wearing a press badge.': 'Michal Mazur przy stoisku Persona 5 na Tokyo Game Show, z identyfikatorem prasowym.',
   'An editorial workspace blending academic books, Japanese urban light, and subtle media culture references.': 'Biurko z książkami akademickimi, światłami japońskiego miasta i odniesieniami do kultury mediów.',
   'Michal Maciej Mazur outdoors in Japan, smiling in front of a mountain landscape.': 'Uśmiechnięty Michal Maciej Mazur na tle górskiego krajobrazu w Japonii.',
   'Michal Mazur facilitating a hybrid intercultural communication workshop at Hokkaido University.': 'Michal Mazur prowadzi hybrydowe warsztaty komunikacji międzykulturowej na Hokkaido University.',
@@ -54,4 +58,14 @@ export const polishAlts = {
   'Original AP House Dialogue Cafe poster for Starting Over.': 'Oryginalny plakat Starting Over w ramach AP House Dialogue Cafe.',
   'Original University of Tokyo PAGE guest workshops poster.': 'Oryginalny plakat gościnnych warsztatów PAGE na University of Tokyo.',
   'Original International Project Management Program participant cover.': 'Oryginalna okładka materiałów dla uczestników International Project Management Program.',
+};
+export const japaneseLabels = {
+  'Main navigation': 'メインナビゲーション', 'Language': '言語',
+  'Case studies': '実践の例', 'Essay sections': 'エッセイの構成',
+};
+export const japaneseAlts = {
+  'Michal Mazur standing beside a distinctive traditional Japanese mailbox figure.': '昔ながらの日本の郵便ポストのキャラクターの横に立つマズル ミハウ マチェイ。',
+  'Michal Mazur beside a steaming hot spring in Beppu.': '別府の湯けむりが立つ温泉地に立つマズル ミハウ マチェイ。',
+  'Michal Mazur at the Persona 5 booth at Tokyo Game Show, wearing a press badge.': '東京ゲームショウの『ペルソナ5』ブースで、プレスパスを着けたマズル ミハウ マチェイ。',
+  'Michal Mazur speaking into a podcast microphone in a Nintendo Tokyo shirt.': 'Nintendo Tokyoのシャツを着て、ポッドキャストのマイクに向かって話すマズル ミハウ マチェイ。',
 };
