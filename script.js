@@ -84,10 +84,10 @@ const translations = {
     achievementsTitle: "Selected achievements and public appearances.",
     achievementsDeck: "Academic appointments, invited talks, teaching projects, community activities, interviews, and institutional profiles.",
     achievementsChapterLabel: "Explore this public record",
-    achievementsChapterAcademic: "Academic",
+    achievementsChapterAcademic: "Academic work",
     achievementsChapterInvitations: "Invitations",
-    achievementsChapterCommunity: "Community",
-    achievementsChapterVoice: "Public voice",
+    achievementsChapterCommunity: "Community work",
+    achievementsChapterVoice: "Interviews",
     researchEyebrow: "Research",
     researchPageTitle: "When does meeting difference become learning?",
     researchPageDeck:
@@ -122,7 +122,7 @@ const translations = {
     researchMapFourEvidenceTitle: "annual cohorts",
     researchMapFourEvidenceBody: "Facilitation, observation, and a collaborative conference presentation in 2025–26.",
     researchMapCaption: "Together, the projects move between classroom evidence, system design, field encounters, and programme implementation.",
-    heroKicker: "Assistant Professor in Japan · Intercultural educator · Writer as Mazzi",
+    heroKicker: "University educator and researcher in Japan · Writer as Mazzi",
     heroLede:
       "I have lived and worked in Japan since 2009. At Ritsumeikan Asia Pacific University, I teach courses, lead faculty workshops, and work on intercultural and multilingual learning.",
     japanYearsLabel: "years living and working in Japan",
@@ -138,9 +138,9 @@ const translations = {
     videoEyebrow: "Watch & Listen",
     videoTitle: "Selected videos and recorded conversations.",
     videoDeck: "Course introductions, interviews, and public conversations about education, Japan, games, and intercultural communication.",
-    videoConversationLabel: "Conversation · 2024",
+    videoConversationLabel: "Video conversation · 2024",
     videoCourseLabel: "Course portrait · Hokkaido University",
-    videoInterviewLabel: "Interview · Polish Sushi",
+    videoInterviewLabel: "Interview · Polish Sushi · 2021",
     videoWatchLink: "Watch on YouTube",
     artifactEyebrow: "From the archive",
     artifactTitle: "Original posters and programme materials.",
@@ -188,7 +188,7 @@ const translations = {
       "I studied language and literature in Krakow, came to Japan on a MEXT scholarship, and completed a PhD in information science at Hokkaido University, specialising in natural language processing.",
     trajectoryBodyTwo:
       "For nearly three decades I have written as Mazzi for Polish readers. My university work has included language-learning systems, natural language processing, intercultural classrooms, and faculty development.",
-    timelineEyebrow: "A few coordinates",
+    timelineEyebrow: "Timeline",
     timelineTitle: "Selected stages of my academic and professional work.",
     timelineOneTitle: "Japan begins",
     timelineOneBody: "I arrive on a MEXT scholarship and start learning the everyday work of living between languages.",
@@ -502,10 +502,10 @@ const translations = {
     achievementsTitle: "Wybrane osiągnięcia i wystąpienia publiczne.",
     achievementsDeck: "Stanowiska akademickie, zaproszone wykłady, projekty dydaktyczne, działania społeczne, wywiady i profile instytucjonalne.",
     achievementsChapterLabel: "Przejdź przez dorobek",
-    achievementsChapterAcademic: "Akademickie",
+    achievementsChapterAcademic: "Praca na uczelni",
     achievementsChapterInvitations: "Zaproszenia",
-    achievementsChapterCommunity: "Społeczność",
-    achievementsChapterVoice: "Głos publiczny",
+    achievementsChapterCommunity: "Działania społeczne",
+    achievementsChapterVoice: "Wywiady i nagrania",
     researchEyebrow: "Badania",
     researchPageTitle: "Kiedy spotkanie z odmiennością staje się uczeniem się?",
     researchPageDeck:
@@ -540,7 +540,7 @@ const translations = {
     researchMapFourEvidenceTitle: "coroczne edycje",
     researchMapFourEvidenceBody: "Facylitacja, obserwacja i wspólne wystąpienie konferencyjne w latach 2025–26.",
     researchMapCaption: "Razem projekty łączą dowody z sali zajęciowej, projektowanie systemów, badania terenowe i wdrażanie programów.",
-    heroKicker: "Adiunkt w Japonii · Edukator międzykulturowy · Autor piszący jako Mazzi",
+    heroKicker: "Wykładowca i badacz w Japonii · Autor piszący jako Mazzi",
     heroLede:
       "Mieszkam i pracuję w Japonii od 2009 roku. Na Ritsumeikan Asia Pacific University prowadzę zajęcia i warsztaty dla kadry oraz pracuję nad uczeniem międzykulturowym i wielojęzycznym.",
     japanYearsLabel: "lat życia i pracy w Japonii",
@@ -556,9 +556,9 @@ const translations = {
     videoEyebrow: "Zobacz i posłuchaj",
     videoTitle: "Wybrane nagrania i rozmowy.",
     videoDeck: "Prezentacje kursów, wywiady oraz rozmowy o edukacji, Japonii, grach i komunikacji międzykulturowej.",
-    videoConversationLabel: "Rozmowa · 2024",
+    videoConversationLabel: "Rozmowa wideo · 2024",
     videoCourseLabel: "Portret kursu · Hokkaido University",
-    videoInterviewLabel: "Wywiad · Polish Sushi",
+    videoInterviewLabel: "Wywiad · Polish Sushi · 2021",
     videoWatchLink: "Obejrzyj na YouTube",
     artifactEyebrow: "Z archiwum",
     artifactTitle: "Oryginalne plakaty i materiały programowe.",
@@ -606,7 +606,7 @@ const translations = {
       "Studiowałem język i literaturę w Krakowie, przyjechałem do Japonii jako stypendysta MEXT, a na Hokkaido University obroniłem doktorat z informatyki, specjalizując się w przetwarzaniu języka naturalnego.",
     trajectoryBodyTwo:
       "Od blisko trzech dekad piszę jako Mazzi dla polskich czytelników. Moja praca uniwersytecka obejmowała systemy wspierające naukę języków, przetwarzanie języka naturalnego, zajęcia międzykulturowe i rozwój dydaktyczny kadry.",
-    timelineEyebrow: "Kilka współrzędnych",
+    timelineEyebrow: "Kalendarium",
     timelineTitle: "Wybrane etapy mojej pracy akademickiej i zawodowej.",
     timelineOneTitle: "Początek życia w Japonii",
     timelineOneBody: "Przyjeżdżam na stypendium MEXT i zaczynam poznawać codzienność życia pomiędzy językami.",
@@ -754,7 +754,7 @@ const translations = {
     bridgeQuote: "Dwie długoletnie części mojej pracy: szkolnictwo wyższe oraz publicystyka o Japonii, grach i mediach.",
     editorialEvidenceNagoshi: "Wywiad · Toshihiro Nagoshi",
     editorialEvidenceValkyrie: "Wywiad · twórcy Valkyrie Profile",
-    identityAcademicTerm: "Praca akademicka",
+    identityAcademicTerm: "Praca na uczelni",
     identityAcademicDesc: "Adiunkt, badacz szkolnictwa wyższego, projektant rozwoju dydaktycznego kadry.",
     identityPublicTerm: "Pisanie",
     identityPublicDesc: "Autor piszący z Japonii o grach, mediach, popkulturze i codziennej interpretacji kultury.",
@@ -917,7 +917,7 @@ translations.ja = {
   achievementsChapterAcademic: "学術",
   achievementsChapterInvitations: "招待・研修",
   achievementsChapterCommunity: "地域活動",
-  achievementsChapterVoice: "公共的な発信",
+  achievementsChapterVoice: "インタビュー",
   researchEyebrow: "研究",
   researchPageTitle: "違いとの出会いは、いつ学びになるのか。",
   researchPageDeck: "異なる言語や文化を持つ人が同じ場にいるだけで、理解が生まれるわけではありません。多言語の教室、語学学習システム、観光の場での出会い、学際的な宇宙プログラムなど、自分が関わってきた場を手がかりに、接触を学びへと変えるものは何かを研究しています。",
@@ -953,9 +953,9 @@ translations.ja = {
   videoEyebrow: "見る・聞く",
   videoTitle: "主な動画と収録インタビュー。",
   videoDeck: "教育、日本、ゲーム、異文化コミュニケーションに関する授業紹介、インタビュー、公開対話です。",
-  videoConversationLabel: "対談・2024",
+  videoConversationLabel: "動画対談・2024年",
   videoCourseLabel: "授業紹介・北海道大学",
-  videoInterviewLabel: "インタビュー・Polish Sushi",
+  videoInterviewLabel: "インタビュー・Polish Sushi・2021年",
   videoWatchLink: "YouTubeで見る",
   artifactEyebrow: "アーカイブから",
   artifactTitle: "オリジナルのポスターとプログラム資料。",
@@ -1095,7 +1095,7 @@ translations.ja = {
   trajectoryTitle: "クラクフ、北海道、別府での学びと仕事。",
   trajectoryBodyOne: "クラクフで言語と文学を学んだ後、文部科学省の国費留学生として来日し、北海道大学で情報科学の博士号を取得しました。専門は自然言語処理です。",
   trajectoryBodyTwo: "約30年にわたりMazziとしてポーランドの読者に執筆してきました。大学では、語学学習システム、自然言語処理、異文化クラスルーム、ファカルティ・ディベロップメントに取り組んできました。",
-  timelineEyebrow: "いくつかの座標",
+  timelineEyebrow: "年表",
   timelineTitle: "研究・教育・執筆の主な歩み。",
   timelineOneTitle: "日本での出発",
   timelineOneBody: "文部科学省の国費留学生として来日し、複数の言語のあいだで暮らし、働く日々が始まりました。",
@@ -1276,7 +1276,7 @@ translations.ja = {
 };
 
 if (year) {
-  year.textContent = new Date().getFullYear();
+  year.textContent = Math.max(2027, new Date().getFullYear());
 }
 
 document.querySelectorAll("[data-japan-years]").forEach((node) => {
