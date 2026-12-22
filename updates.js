@@ -10,7 +10,7 @@ window.identitySiteUpdates = {
       url: "/assets/event-artifacts/pre-fd-january-2027.pdf",
       linkLabel: { en: "View workshop poster (PDF)", pl: "Zobacz plakat warsztatu (PDF)", ja: "ポスターを見る（PDF）" },
       related: {
-        url: "/apu-pre-fd.html",
+        url: "/apu-pre-fd.html#january-2027-en",
         label: { en: "Explore my Pre-FD programme", pl: "Poznaj mój program Pre-FD", ja: "私のPre-FDプログラムについて" }
       },
       image: {

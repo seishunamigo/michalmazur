@@ -238,7 +238,7 @@ function transform(html, file, lang) {
     }
     n.textContent = JSON.stringify(data,null,2);
   });
-  doc.querySelectorAll('script[src^="/updates.js?"]').forEach(node => node.setAttribute('src', '/updates.js?v=135'));
+  doc.querySelectorAll('script[src^="/updates.js?"]').forEach(node => node.setAttribute('src', '/updates.js?v=136'));
   doc.querySelectorAll('link[data-seo-layout]').forEach(n => n.remove());
   doc.head.insertAdjacentHTML('beforeend','<link data-seo-layout rel="stylesheet" href="/seo-layout.css?v=2">');
   if (['index.html', 'essay-games-culture-intercultural-learning.html', 'workshops.html', 'apu-pre-fd.html', 'tokyo-game-show-reporting.html'].includes(file)) {
