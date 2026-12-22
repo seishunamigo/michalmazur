@@ -10982,3 +10982,73 @@ main.case-rows-page .case-cta {
     padding: 22px 20px 26px;
   }
 }
+
+/* Illustrations: research map, workshop topics, invitation topics and the Co-MIX entry. */
+.research-map-art,
+.topic-art,
+.record-art {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.research-map-art {
+  margin: 0 0 18px;
+}
+
+@media (min-width: 901px) {
+  .research-map-grid {
+    grid-template-rows: repeat(5, auto);
+  }
+
+  .research-map-path {
+    grid-row: span 5;
+  }
+}
+
+@media (max-width: 720px) {
+  .research-map-art {
+    max-width: 320px;
+  }
+}
+
+.record-item--art .record-media .record-art {
+  max-height: none;
+}
+
+.teach-topics article {
+  grid-template-columns: 200px minmax(0, 1fr) minmax(0, 1.25fr);
+  gap: 12px 36px;
+  align-items: center;
+}
+
+.invite-topics li {
+  display: grid;
+  grid-template-columns: 116px minmax(0, 1fr);
+  grid-template-rows: auto 1fr;
+  column-gap: 16px;
+}
+
+.invite-topics .topic-art {
+  grid-row: 1 / span 2;
+}
+
+.record-links a[href$="/co-mix.html"]::after {
+  content: none;
+}
+
+.route-stop-extra {
+  display: block;
+  margin-top: 8px;
+}
+
+@media (max-width: 860px) {
+  .teach-topics article {
+    grid-template-columns: 116px minmax(0, 1fr);
+    gap: 10px 16px;
+  }
+
+  .teach-topics article p {
+    grid-column: 1 / -1;
+  }
+}

@@ -10,6 +10,8 @@ export const pages = {
   'updates.html': { langs: ['en', 'pl', 'ja'], en: ['Recent Talks and Achievements | Michal Maciej Mazur', 'Recent invited talks and achievements by Michal Maciej Mazur.'], pl: ['Najnowsze wystąpienia i osiągnięcia | Michal Maciej Mazur', 'Najnowsze wystąpienia i osiągnięcia Michala Macieja Mazura.'], ja: ['最近の講演と実績 | マズル ミハウ マチェイ', 'マズル ミハウ マチェイの最近の招待講演と実績を紹介します。'] },
   'tokyo-game-show-reporting.html': { langs: ['en', 'pl', 'ja'], ja: ['東京ゲームショウ取材記と写真 | マズル ミハウ マチェイ', '東京ゲームショウでの取材風景や試遊の写真と、ポーランドのゲーム誌『PSX Extreme』に寄稿した2024年のレポートの一部を日本語で紹介します。'], en: ['Tokyo Game Show: reporting and photographs | Michal Maciej Mazur', 'Tokyo Game Show reporting by Michal Maciej Mazur: press photographs, playtests and Polish excerpts from a PSX Extreme manuscript.'], pl: ['Tokyo Game Show: reportaże i fotografie | Michal Maciej Mazur', 'Materiały reporterskie Michala Macieja Mazura z Tokyo Game Show: akredytacje, fotografie, testy gier i fragmenty tekstu dla PSX Extreme.'] },
   'apu-pre-fd.html': { langs: ['en', 'pl', 'ja'], en: ['APU Pre-FD: Foundations of Teaching & Learning | Michal Maciej Mazur', 'APU Pre-FD teaching development for graduate students: class outlines, aligned activities, peer rehearsal and evidence from the Spring 2026 series.'], pl: ['APU Pre-FD: warsztaty dydaktyczne | Michal Maciej Mazur', 'Program Foundations of Teaching & Learning na APU: projektowanie zajęć, aktywności, próby i informacja zwrotna oraz dokumentacja edycji wiosennej 2026.'], ja: ['APU Pre-FD：Foundations of Teaching & Learning | マズル ミハウ マチェイ', '大学院生のためのAPU Pre-FD。授業設計、学習活動、リハーサル、フィードバックと2026年春のシリーズの記録。'] },
+  // Polish only for now. The EN and JP switch leads to the research page (see `elsewhere`).
+  'co-mix.html': { langs: ['pl'], elsewhere: 'research.html', pl: ['Mój doktorat po ludzku: Co-MIX | Michal Maciej Mazur', 'Czy da się uczyć obcych słów, czytając we własnym języku? Prosta opowieść o doktoracie i programie Co-MIX, z krótką próbą na sobie.'] },
   'invite.html': { langs: ['en', 'pl', 'ja'], en: ['Invite Me to Speak or Run a Workshop | Michal Maciej Mazur', 'For organisers: bios in three lengths, photos, workshop topics, formats and timing for inviting Michal Maciej Mazur to speak or run a workshop.'], pl: ['Zaproszenia na wykłady i warsztaty | Michal Maciej Mazur', 'Dla organizatorów: biogramy w trzech długościach, zdjęcia, tematy, formaty i czas trwania wykładów i warsztatów Michala Macieja Mazura.'], ja: ['講演・ワークショップのご依頼 | マズル ミハウ マチェイ', '主催者の方へ。3つの長さのプロフィール、写真、テーマ、形式と時間をまとめました。'] },
 };
 
@@ -24,6 +26,6 @@ export function localHref(href, lang, source = 'index.html') {
   const url = new URL(href, `https://mazur.jp/${source}`);
   const file = url.pathname.replace(/^\/(?:pl\/|ja\/)?/, '') || 'index.html';
   if (!pages[file]) return url.pathname + url.search + url.hash;
-  const targetLang = pages[file].langs.includes(lang) ? lang : 'en';
+  const targetLang = [lang, 'en', pages[file].langs[0]].find(l => pages[file].langs.includes(l));
   return pagePath(file, targetLang) + url.search + url.hash.replace(/-(en|pl|ja)$/, `-${targetLang}`);
 }

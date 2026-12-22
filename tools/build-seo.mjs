@@ -20,7 +20,7 @@ const dataContext = { window: {} };
 vm.runInNewContext(read('updates.js'), dataContext);
 const updates = [...dataContext.window.identitySiteUpdates.updates].sort((a,b) => b.date.localeCompare(a.date));
 const pick = (value, lang) => typeof value === 'string' ? value : value[lang] || value.en;
-const sources = Object.fromEntries(Object.keys(pages).filter(f => !['apu-pre-fd.html', 'tokyo-game-show-reporting.html'].includes(f)).map(f => [f, read(f)]));
+const sources = Object.fromEntries(Object.keys(pages).filter(f => !['apu-pre-fd.html', 'tokyo-game-show-reporting.html', 'co-mix.html'].includes(f)).map(f => [f, read(f)]));
 const imageManifest = JSON.parse(read('tools/image-manifest.json'));
 
 // Same rule as shortSummary in script.js: homepage cards show the first two sentences.
@@ -168,7 +168,7 @@ function transform(html, file, lang) {
   doc.querySelectorAll('link[hreflang]').forEach(n => n.remove());
   for (const alternative of [...config.langs,'x-default']) {
     const node = doc.createElement('link'); node.rel = 'alternate'; node.hreflang = alternative;
-    node.href = `https://mazur.jp${pagePath(file, alternative === 'x-default' ? 'en' : alternative)}`;
+    node.href = `https://mazur.jp${pagePath(file, alternative === 'x-default' ? (config.langs.includes('en') ? 'en' : config.langs[0]) : alternative)}`;
     doc.head.append(node);
   }
   doc.querySelectorAll('link[type="application/rss+xml"]').forEach(n => n.remove());
@@ -198,7 +198,7 @@ function transform(html, file, lang) {
   addTopicLinks(doc,file);
   renderUpdates(doc,lang);
   doc.querySelectorAll('.language-switch').forEach(n => {
-    n.innerHTML = config.langs.map(l => `<a data-lang="${l}" href="${pagePath(file,l)}" hreflang="${l}" lang="${l}" ${l === lang ? 'class="is-active" aria-current="page"' : ''}>${l === 'ja' ? 'JP' : l.toUpperCase()}</a>`).join('');
+    n.innerHTML = ['en','pl','ja'].filter(l => config.elsewhere || config.langs.includes(l)).map(l => `<a data-lang="${l}" href="${pagePath(config.langs.includes(l) ? file : config.elsewhere,l)}" hreflang="${l}" lang="${l}" ${l === lang ? 'class="is-active" aria-current="page"' : ''}>${l === 'ja' ? 'JP' : l.toUpperCase()}</a>`).join('');
   });
   doc.querySelectorAll('a[href]').forEach(n => {
     if (n.hasAttribute('data-lang')) return;
@@ -252,6 +252,9 @@ function transform(html, file, lang) {
       node.content = 'https://mazur.jp/assets/apu-campus-spring.jpg';
     });
   }
+  if (file === 'co-mix.html') doc.querySelectorAll('meta[property="og:image"], meta[name="twitter:image"]').forEach(node => {
+    node.content = 'https://mazur.jp/assets/co-mix/co-mix-share.png';
+  });
   // Cookie-free visit statistics.
   doc.querySelectorAll('script[data-goatcounter]').forEach(n => n.remove());
   const stats = doc.createElement('script');
@@ -266,7 +269,7 @@ function transform(html, file, lang) {
   return '<!doctype html>\n' + doc.documentElement.outerHTML.replace(/[\t ]+$/gm, '') + '\n';
 }
 
-for (const file of ['apu-pre-fd.html','tokyo-game-show-reporting.html']) sources[file] = topicSource(file);
+for (const file of ['apu-pre-fd.html','tokyo-game-show-reporting.html','co-mix.html']) sources[file] = topicSource(file);
 for (const [file, config] of Object.entries(pages)) for (const lang of config.langs) {
   write(lang === 'en' ? file : `${lang}/${file}`, transform(sources[file],file,lang));
 }
