@@ -11218,3 +11218,12 @@ main.case-rows-page .case-cta {
     grid-column: 1 / -1;
   }
 }
+
+.update-entry.with-related { display: flex; flex-direction: column; }
+.update-entry.with-related > a:first-child { height: auto; flex: 1 0 auto; padding-bottom: 4px; }
+.update-entry.with-related > a.related-link {
+  display: inline-flex;
+  height: auto;
+  color: var(--teal-deep);
+  padding-block: 8px 20px;
+}

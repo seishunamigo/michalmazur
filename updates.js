@@ -5,6 +5,31 @@
 window.identitySiteUpdates = {
   updates: [
     {
+      id: "pre-fd-january-2027",
+      date: "2026-12-23",
+      url: "/assets/event-artifacts/pre-fd-january-2027.pdf",
+      linkLabel: { en: "View workshop poster (PDF)", pl: "Zobacz plakat warsztatu (PDF)", ja: "ポスターを見る（PDF）" },
+      related: {
+        url: "/apu-pre-fd.html",
+        label: { en: "Explore my Pre-FD programme", pl: "Poznaj mój program Pre-FD", ja: "私のPre-FDプログラムについて" }
+      },
+      image: {
+        src: "/assets/event-artifacts/pre-fd-january-2027.webp", width: 998, height: 1400, fit: "contain",
+        alt: { en: "Pre-FD workshop poster with a registration QR code.", pl: "Plakat warsztatu Pre-FD z kodem QR do zapisów.", ja: "申込用QRコード付きのPre-FDワークショップのポスター。" }
+      },
+      category: { en: "Pre-FD workshop · APU", pl: "Warsztat Pre-FD · APU", ja: "Pre-FDワークショップ・APU" },
+      title: {
+        en: "From Student to Educator: Your First Steps into University Teaching",
+        pl: "Od studenta do wykładowcy. Pierwsze kroki w nauczaniu na uczelni",
+        ja: "学生から教える側へ　大学で教えるための第一歩"
+      },
+      summary: {
+        en: "What kind of university teacher would you like to become? On 19 January 2027, I’ll explore that question with master’s and doctoral students in a two-hour Pre-FD workshop at Ritsumeikan Asia Pacific University. We’ll start by remembering teachers who shaped the way we learn. Each participant will then imagine a course they’d love to teach, try out a short activity with a partner and use their feedback to refine it. I’m especially curious to hear what participants hope their own students will remember years after the course ends.",
+        pl: "Jakim wykładowcą lub jaką wykładowczynią chcesz zostać? 19 stycznia 2027 roku podczas dwugodzinnego warsztatu Pre-FD na Ritsumeikan Asia Pacific University porozmawiam o tym ze studentami studiów magisterskich i doktorantami. Zaczniemy od wspomnień o nauczycielach, którzy wpłynęli na to, jak się uczymy. Potem każdy wymyśli swój wymarzony kurs, wypróbuje w parze krótkie ćwiczenie i dopracuje je po rozmowie z drugą osobą. Najbardziej ciekawi mnie, co uczestnicy chcieliby, żeby ich przyszli studenci pamiętali z tych zajęć po latach.",
+        ja: "大学で教えるとしたら、どんな教員になりたいですか。2027年1月19日、立命館アジア太平洋大学で、修士課程・博士課程の大学院生とこの問いを考える2時間のPre-FDワークショップを開きます。まず、自分の学び方に影響を与えた先生を振り返ります。次に、一人ひとりがいつか教えてみたい授業を思い描き、短いアクティビティをペアで試して、相手の感想をもとに練り直します。授業が終わって何年たっても、学生に何を覚えていてほしいか。皆さんの答えを聞くのが今から楽しみです。"
+      }
+    },
+    {
       id: "jacue-sapporo-2026",
       date: "2026-12-05",
       url: "https://drive.google.com/file/d/11o23PHlvm4RNBPrzhzjeJebfRwrjlort/view?usp=sharing",

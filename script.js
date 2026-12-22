@@ -4502,6 +4502,14 @@ document.querySelectorAll("[data-portfolio-chapter-nav]").forEach((chapterNaviga
     }
     link.append(summary, open);
     article.append(link);
+    if (item.related) {
+      article.classList.add("with-related");
+      const related = document.createElement("a");
+      related.className = "update-entry-open related-link";
+      related.href = portfolioHref(item.related.url, lang);
+      related.textContent = localText(item.related.label, lang) + " →";
+      article.append(related);
+    }
     return article;
   };
 

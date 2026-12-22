@@ -39,7 +39,7 @@ function shortSummary(text, lang, max = 2) {
 }
 
 function updateEntries(lang, items, compact = false) {
-  return items.map(item => `<article class="update-entry" id="post-${esc(item.id)}"><a href="${esc(localHref(pick(item.url, lang), lang))}" aria-labelledby="post-${esc(item.id)}-title"><div class="update-entry-meta"><time datetime="${item.date}">${esc(new Intl.DateTimeFormat({en:'en-GB',pl:'pl-PL',ja:'ja-JP'}[lang], {dateStyle:'long',timeZone:'UTC'}).format(new Date(item.date)))}</time><span>${esc(pick(item.category, lang))}</span></div><h3 id="post-${esc(item.id)}-title">${esc(pick(item.title, lang))}</h3>${updateImage(item.image, lang)}<p>${esc(compact ? (item.short ? pick(item.short, lang) : shortSummary(pick(item.summary, lang), lang)) : pick(item.summary, lang))}</p><span class="update-entry-open">${esc(updateCopy[lang].open)} →</span></a></article>`).join('\n');
+  return items.map(item => `<article class="update-entry${item.related ? ' with-related' : ''}" id="post-${esc(item.id)}"><a href="${esc(localHref(pick(item.url, lang), lang))}" aria-labelledby="post-${esc(item.id)}-title"><div class="update-entry-meta"><time datetime="${item.date}">${esc(new Intl.DateTimeFormat({en:'en-GB',pl:'pl-PL',ja:'ja-JP'}[lang], {dateStyle:'long',timeZone:'UTC'}).format(new Date(item.date)))}</time><span>${esc(pick(item.category, lang))}</span></div><h3 id="post-${esc(item.id)}-title">${esc(pick(item.title, lang))}</h3>${updateImage(item.image, lang)}<p>${esc(compact ? (item.short ? pick(item.short, lang) : shortSummary(pick(item.summary, lang), lang)) : pick(item.summary, lang))}</p><span class="update-entry-open">${esc(item.linkLabel ? pick(item.linkLabel, lang) : updateCopy[lang].open)} →</span></a>${item.related ? `<a class="update-entry-open related-link" href="${esc(localHref(item.related.url, lang))}">${esc(pick(item.related.label, lang))} →</a>` : ''}</article>`).join('\n');
 }
 
 // RSS feeds of the updates, one per language.
@@ -238,13 +238,14 @@ function transform(html, file, lang) {
     }
     n.textContent = JSON.stringify(data,null,2);
   });
+  doc.querySelectorAll('script[src^="/updates.js?"]').forEach(node => node.setAttribute('src', '/updates.js?v=135'));
   doc.querySelectorAll('link[data-seo-layout]').forEach(n => n.remove());
   doc.head.insertAdjacentHTML('beforeend','<link data-seo-layout rel="stylesheet" href="/seo-layout.css?v=2">');
   if (['index.html', 'essay-games-culture-intercultural-learning.html', 'workshops.html', 'apu-pre-fd.html', 'tokyo-game-show-reporting.html'].includes(file)) {
     for (const [selector, attr, url] of [
       ['link[href^="/styles.css?"]', 'href', '/styles.css?v=134'],
       ['script[src^="/script.js?"]', 'src', '/script.js?v=134'],
-      ['script[src^="/updates.js?"]', 'src', '/updates.js?v=134']
+
     ]) doc.querySelectorAll(selector).forEach(node => node.setAttribute(attr, url));
   }
   if (['apu-pre-fd.html','tokyo-game-show-reporting.html'].includes(file)) {
