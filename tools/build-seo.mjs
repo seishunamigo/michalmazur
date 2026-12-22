@@ -96,15 +96,12 @@ function topicSource(file) {
 function addTopicLinks(doc, file) {
   doc.querySelectorAll('[data-topic-link]').forEach(n => n.remove());
   if (file === 'writing.html') {
-    doc.querySelector('#key-tgs-ja')?.insertAdjacentHTML('beforeend', '<p data-topic-link><a class="text-link" href="tokyo-game-show-reporting.html">東京ゲームショウの取材写真と記事の抜粋を見る →</a></p>');
+    doc.querySelector('#key-tgs-ja .record-body')?.insertAdjacentHTML('beforeend', '<p data-topic-link><a class="text-link" href="tokyo-game-show-reporting.html">東京ゲームショウの取材写真と記事の抜粋を見る →</a></p>');
   }
   if (file === 'writing.html') for (const lang of ['en', 'pl']) {
-    const article = doc.querySelector(`#key-tgs-${lang}`);
+    const article = doc.querySelector(`#key-tgs-${lang} .record-body`);
     article.querySelector('details')?.remove();
     article.insertAdjacentHTML('beforeend', `<p data-topic-link><a class="text-link" href="tokyo-game-show-reporting.html">${lang === 'pl' ? 'Tokyo Game Show: fotografie i fragmenty reportażu' : 'Tokyo Game Show: photographs and reporting excerpts'} →</a></p>`);
-    const gallery = doc.querySelector(`.writing-field-notes[data-lang-panel="${lang}"]`);
-    gallery?.querySelector('.writing-field-notes-grid')?.remove();
-    gallery?.insertAdjacentHTML('beforeend', `<p data-topic-link><a class="text-link" href="tokyo-game-show-reporting.html">${lang === 'pl' ? 'Zobacz fotografie z wyjazdów' : 'View photographs from reporting visits'} →</a></p>`);
   }
   if (file === 'workshops.html') for (const lang of ['en','pl','ja']) {
     doc.querySelector(`#apu-prefd-spring-2026-${lang} .course-record-evidence`)?.remove();

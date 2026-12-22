@@ -349,14 +349,15 @@ const translations = {
     writingPageTitle: "Writing on Japan, games, and media culture.",
     writingPageDeck:
       "Polish readers know me by my pen name, Mazzi. I’ve been writing about games for nearly thirty years. These days I live in Beppu, where I teach at Ritsumeikan Asia Pacific University. For PSX Extreme, I write about Japan, review Japanese games and interview developers at industry events.",
-    writingChapterLabel: "Explore this writing portfolio",
-    writingChapterPsx: "PSX Extreme",
-    writingChapterEditorial: "Editorial practice",
-    writingChapterFieldnotes: "Field reporting & TGS",
-    writingChapterArchive: "Articles & books",
+    writingChapterLabel: "On this page",
+    writingChapterMagazine: "The magazine",
+    writingChapterGame: "Tokyo Game Show story",
+    writingChapterInterviews: "Interviews",
+    writingChapterBooks: "Books",
+    writingChapterArticles: "Articles",
     writingNote: "Two selected excerpts from each manuscript are included as writing samples. The full articles remain with PSX Extreme.",
-    writingCtaEyebrow: "Public Communication",
-    writingCtaTitle: "Writing, interviews, and public conversations.",
+    writingCtaEyebrow: "Contact",
+    writingCtaTitle: "Would you like an article, an interview or a comment?",
     writingCtaBody:
       "Contact me about interviews, guest lectures, cultural commentary, editorial collaborations, or public-facing academic projects.",
     writingCtaLink: "Discuss a writing project",
@@ -765,13 +766,14 @@ const translations = {
     writingPageTitle: "Teksty o Japonii, grach i kulturze mediów.",
     writingPageDeck:
       "Czytelnicy polskiej prasy o grach znają mnie jako Mazziego. O grach piszę od blisko trzech dekad. Dziś mieszkam w Beppu, gdzie wykładam na Ritsumeikan Asia Pacific University. Dla „PSX Extreme” piszę o Japonii, recenzuję japońskie gry wideo i odwiedzam imprezy branżowe, gdzie rozmawiam z twórcami gier.",
-    writingChapterLabel: "Przeglądaj portfolio pisarskie",
-    writingChapterPsx: "PSX Extreme",
-    writingChapterEditorial: "Praktyka redakcyjna",
-    writingChapterFieldnotes: "Reportaż i TGS",
-    writingChapterArchive: "Artykuły i książki",
-    writingCtaEyebrow: "Komunikacja publiczna",
-    writingCtaTitle: "Teksty, wywiady i rozmowy publiczne.",
+    writingChapterLabel: "Na tej stronie",
+    writingChapterMagazine: "Magazyn",
+    writingChapterGame: "Gra: Tokyo Game Show",
+    writingChapterInterviews: "Wywiady",
+    writingChapterBooks: "Książki",
+    writingChapterArticles: "Artykuły",
+    writingCtaEyebrow: "Kontakt",
+    writingCtaTitle: "Potrzebujesz tekstu, wywiadu albo komentarza?",
     writingCtaBody:
       "Zapraszam do kontaktu w sprawie wywiadów, wykładów gościnnych, komentarzy kulturowych, współpracy redakcyjnej i projektów akademickich dla szerszej publiczności.",
     writingCtaLink: "Porozmawiajmy o projekcie pisarskim",
@@ -1023,13 +1025,14 @@ translations.ja = {
   writingPageTitle: "日本とゲーム、メディア文化をめぐる記事",
   writingPageDeck: "ポーランドのゲーム誌では、Mazziというペンネームで書いています。ゲームについて書き始めて、もうすぐ30年になります。今は別府に暮らし、立命館アジア太平洋大学で教えています。『PSX Extreme』には、日本での暮らしを題材にした記事や日本のゲームのレビューを寄稿しています。ゲームショウの取材では、会場で開発者に直接話を聞いています。",
   writingChapterLabel: "このページの目次",
-  writingChapterPsx: "PSX Extreme",
-  writingChapterEditorial: "記事ができるまで",
-  writingChapterFieldnotes: "東京ゲームショウ取材記",
-  writingChapterArchive: "記事と書籍",
+    writingChapterMagazine: "雑誌",
+    writingChapterGame: "東京ゲームショウの物語",
+    writingChapterInterviews: "インタビュー",
+    writingChapterBooks: "書籍",
+    writingChapterArticles: "記事",
   writingNote: "各原稿から二つの抜粋を、文体の見本として選びました。全文の権利はPSX Extremeに帰属します。",
-  writingCtaEyebrow: "パブリック・コミュニケーション",
-  writingCtaTitle: "執筆、取材、公開対話。",
+  writingCtaEyebrow: "お問い合わせ",
+  writingCtaTitle: "記事、取材、コメントのご相談。",
   writingCtaBody: "インタビュー、ゲスト講演、文化解説、編集協働、一般向けの学術プロジェクトについてご相談ください。",
   writingCtaLink: "執筆プロジェクトについて話す",
   mapEyebrow: "プロフィールの地図",
@@ -4577,10 +4580,10 @@ document.fonts?.ready?.then(syncHeaderHeight);
   const stampDefinitions = {
     "classroom-architect": { glyph: "教", icon: "classroom", shape: "round", tone: "gold", href: "workshops.html#teaching-design-studio" },
     "code-mixing": { glyph: "言", icon: "mix", shape: "oval", tone: "teal", href: "research.html#research-method" },
-    "tgs-survivor": { glyph: "取", icon: "tgs", shape: "shield", tone: "red", href: "writing.html#writing-fieldnotes" },
+    "tgs-survivor": { glyph: "取", icon: "tgs", shape: "shield", tone: "red", href: "writing.html#writing-tgs" },
     "follow-the-thread": { glyph: "糸", icon: "bridge", shape: "arch", tone: "violet", href: "achievements.html#top" },
     "evidence-hunter": { glyph: "証", icon: "evidence", shape: "oval", tone: "blue", href: "research.html#research-projects" },
-    "field-correspondent": { glyph: "記", icon: "press", shape: "round", tone: "orange", href: "writing.html#writing-psx" },
+    "field-correspondent": { glyph: "記", icon: "press", shape: "round", tone: "orange", href: "writing.html#writing-articles" },
     "across-cultures": { glyph: "間", icon: "bridge", shape: "arch", tone: "green", href: "/#top" },
   };
   const stampArtwork = {
@@ -5207,8 +5210,8 @@ document.fonts?.ready?.then(syncHeaderHeight);
     const clickOrigin = event.target instanceof Element ? event.target : event.target?.parentElement;
     const link = clickOrigin?.closest("a[href]");
     const href = link?.getAttribute("href") || "";
-    const opensWritingArticle = Boolean(clickOrigin?.closest(".writing-list article, .writing-excerpt summary"));
-    const opensWritingBook = Boolean(clickOrigin?.closest(".writing-book-entry"));
+    const opensWritingArticle = Boolean(clickOrigin?.closest(".article-list article, .writing-excerpt summary, .konbini summary"));
+    const opensWritingBook = Boolean(clickOrigin?.closest(".book-row"));
     const opensPublicArtifact = Boolean(link && (/youtu\.be|youtube\.com|(?:poster|plakat).*\.(?:pdf|jpe?g|png)(?:$|\?)/i.test(href)
       || link.matches(".video-poster, .video-external, .artifact-item, .course-poster-sheet, .workshop-artifact-image")));
     if (/doi\.org|researchmap\.jp\/.*published_papers/i.test(href)) unlock("evidence-hunter");

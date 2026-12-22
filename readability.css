@@ -27,33 +27,22 @@ main h3 {
 }
 
 .hero-lede,
-.writing-hero p:not(.eyebrow),
 .research-hero p:not(.eyebrow),
 .case-hero p:not(.eyebrow),
 .service-hero p:not(.eyebrow),
 .section-heading > p:not(.eyebrow),
-.research-map-heading > p:last-child,
-.achievement-guide-intro > p:not(.eyebrow) {
+.research-map-heading > p:last-child{
   max-width: var(--reading-measure);
   line-height: 1.65;
 }
 
 /* Calmer page openings keep the editorial character without consuming
    almost the entire first viewport. */
-.writing-hero,
 .research-hero,
 .case-hero,
 .service-hero {
   padding-top: 42px;
   padding-bottom: 52px;
-}
-
-.writing-hero h1 {
-  max-width: 19ch;
-  font-size: clamp(3.15rem, 5.7vw, 5.45rem);
-  line-height: 0.98;
-  hyphens: none;
-  overflow-wrap: break-word;
 }
 
 .research-hero h1 {
@@ -97,12 +86,7 @@ main h3 {
 .section-heading h2,
 .bridge-copy h2,
 .profile-statement h2,
-.writing-publication-heading h2,
-.writing-profile-heading h2,
-.writing-method-heading h2,
-.writing-page-samples-heading h2,
 .writing-field-notes-heading h2,
-.writing-press-interviews-intro h2,
 .research-map-heading h2,
 .video-showcase-heading h2,
 .artifact-heading h2 {
@@ -113,11 +97,9 @@ main h3 {
 
 /* Give repeated cards a clearer reading order and a quieter surface. */
 .feature,
-.media-item,
 .teaching-scope-grid article,
 .course-record-card,
 .workshop-catalog-grid article,
-.writing-list article,
 .case-study,
 .contact-link {
   border-color: rgba(24, 32, 32, 0.14);
@@ -125,22 +107,17 @@ main h3 {
 }
 
 .feature,
-.media-item,
 .teaching-scope-grid article,
 .course-record-card,
 .workshop-catalog-grid article,
-.writing-list article,
 .contact-link {
   transition: border-color 180ms ease, box-shadow 180ms ease, transform 180ms ease;
 }
 
 .feature:hover,
-.media-item:hover,
-.media-item:focus-visible,
 .teaching-scope-grid article:hover,
 .course-record-card:hover,
 .workshop-catalog-grid article:hover,
-.writing-list article:hover,
 .contact-link:hover,
 .contact-link:focus-visible {
   border-color: rgba(214, 166, 76, 0.82);
@@ -148,33 +125,20 @@ main h3 {
   transform: translateY(-2px);
 }
 
-.media-grid,
 .teaching-scope-grid,
 .course-record-grid,
 .intro-grid {
   gap: 22px;
 }
 
-.media-item {
-  padding: 26px;
-}
-
-.media-item span {
-  margin-bottom: 14px;
-  line-height: 1.45;
-}
-
-.media-item h3,
 .course-record-copy h3,
 .teaching-scope-grid h3 {
   line-height: 1.12;
 }
 
-.media-item p,
 .course-record-copy > p,
 .teaching-scope-grid p,
-.feature p,
-.writing-list p {
+.feature p{
   max-width: 66ch;
   line-height: 1.62;
 }
@@ -201,7 +165,6 @@ main h3 {
     margin-bottom: 28px;
   }
 
-  .writing-hero h1,
   .research-hero h1,
   .case-hero h1,
   .service-hero h1,
@@ -212,8 +175,7 @@ main h3 {
   }
 
   .video-showcase,
-  .artifact-section,
-  .achievement-section {
+  .artifact-section{
     padding-block: 58px;
   }
 }
@@ -297,7 +259,6 @@ main h3 {
     padding-top: 20px;
   }
 
-  .writing-hero,
   .research-hero,
   .case-hero,
   .service-hero {
@@ -351,7 +312,6 @@ main h3 {
     line-height: 1.58;
   }
 
-  .writing-hero h1,
   .research-hero h1,
   .case-hero h1,
   .service-hero h1,
@@ -362,7 +322,6 @@ main h3 {
     letter-spacing: -0.025em;
   }
 
-  .writing-hero p:not(.eyebrow),
   .research-hero p:not(.eyebrow),
   .case-hero p:not(.eyebrow),
   .service-hero p:not(.eyebrow) {
@@ -373,12 +332,7 @@ main h3 {
   .section-heading h2,
   .bridge-copy h2,
   .profile-statement h2,
-  .writing-publication-heading h2,
-  .writing-profile-heading h2,
-  .writing-method-heading h2,
-  .writing-page-samples-heading h2,
   .writing-field-notes-heading h2,
-  .writing-press-interviews-intro h2,
   .research-map-heading h2,
   .video-showcase-heading h2,
   .artifact-heading h2 {
@@ -388,19 +342,16 @@ main h3 {
 
   .section,
   .video-showcase,
-  .artifact-section,
-  .achievement-section {
+  .artifact-section{
     padding-block: 48px;
   }
 
-  .media-grid,
   .teaching-scope-grid,
   .course-record-grid,
   .intro-grid {
     gap: 14px;
   }
 
-  .media-item,
   .teaching-scope-grid article,
   .course-record-copy,
   .workshop-catalog-grid article,
@@ -408,24 +359,20 @@ main h3 {
     padding: 20px;
   }
 
-  .media-item h3,
   .course-record-copy h3,
   .teaching-scope-grid h3 {
     font-size: clamp(1.35rem, 6.8vw, 1.65rem);
   }
 
-  .media-item span,
   .course-record-copy > span,
   .teaching-scope-grid span {
     margin-bottom: 10px;
     font-size: 0.68rem;
   }
 
-  .media-item p,
   .course-record-copy > p,
   .teaching-scope-grid p,
-  .feature p,
-  .writing-list p {
+  .feature p{
     font-size: 0.96rem;
   }
 
@@ -436,11 +383,9 @@ main h3 {
 
 @media (prefers-reduced-motion: reduce) {
   .feature,
-  .media-item,
   .teaching-scope-grid article,
   .course-record-card,
   .workshop-catalog-grid article,
-  .writing-list article,
   .contact-link {
     transition: none;
   }
