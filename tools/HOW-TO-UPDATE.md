@@ -20,7 +20,7 @@ Edit the **English files in the main folder** (`index.html`, `writing.html`, `re
    - `image`: the photo path, its width and height, and a short description (`alt`) in three languages.
 3. If the picture is a slide or poster that must not be cropped, add `fit: "contain",` inside `image`.
 
-The homepage shows the newest three entries; the Updates page shows all of them.
+The homepage shows the newest three entries; the Updates page shows all of them. The build also turns the list into RSS feeds (`feed.xml`, `pl/feed.xml`, `ja/feed.xml`), so followers see new entries automatically.
 
 ## Adding photos
 

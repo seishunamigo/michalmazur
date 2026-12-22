@@ -85,7 +85,10 @@ test('updates and homepage news exist without JavaScript', () => {
 
 test('original quotations remain unchanged on existing pages', () => {
   for (const file of Object.keys(pages)) {
-    const old = parseHTML(execFileSync('git',['show',`origin/main:${file}`],{cwd:root,encoding:'utf8'})).document;
+    let published;
+    try { published = execFileSync('git',['show',`origin/main:${file}`],{cwd:root,encoding:'utf8',stdio:['ignore','pipe','ignore']}); }
+    catch { continue; } // a page that is not published yet has no original quotations to protect
+    const old = parseHTML(published).document;
     const quotes = doc => [...doc.querySelectorAll('blockquote')].map(n=>n.textContent.replace(/\s+/g,' ').trim());
     const actual = quotes(document(file));
 

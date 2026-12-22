@@ -42,6 +42,23 @@ function updateEntries(lang, items, compact = false) {
   return items.map(item => `<article class="update-entry" id="post-${esc(item.id)}"><a href="${esc(localHref(pick(item.url, lang), lang))}" aria-labelledby="post-${esc(item.id)}-title"><div class="update-entry-meta"><time datetime="${item.date}">${esc(new Intl.DateTimeFormat({en:'en-GB',pl:'pl-PL',ja:'ja-JP'}[lang], {dateStyle:'long',timeZone:'UTC'}).format(new Date(item.date)))}</time><span>${esc(pick(item.category, lang))}</span></div><h3 id="post-${esc(item.id)}-title">${esc(pick(item.title, lang))}</h3>${updateImage(item.image, lang)}<p>${esc(compact ? (item.short ? pick(item.short, lang) : shortSummary(pick(item.summary, lang), lang)) : pick(item.summary, lang))}</p><span class="update-entry-open">${esc(updateCopy[lang].open)} →</span></a></article>`).join('\n');
 }
 
+// RSS feeds of the updates, one per language.
+const feedCopy = {
+  en: { title: 'mazur.jp · Updates', description: 'New talks, publications and achievements by Michal Maciej Mazur.' },
+  pl: { title: 'mazur.jp · Nowości', description: 'Nowe wystąpienia, publikacje i osiągnięcia Michala Macieja Mazura.' },
+  ja: { title: 'mazur.jp・新着情報', description: 'マズル ミハウ マチェイの最近の講演、出版物、実績。' },
+};
+const feedPath = (lang) => lang === 'en' ? '/feed.xml' : `/${lang}/feed.xml`;
+const xml = (s) => esc(s).replaceAll('>', '&gt;');
+function feed(lang) {
+  const page = `https://mazur.jp${pagePath('updates.html', lang)}`;
+  const items = updates.map(item => {
+    const link = `${page}#post-${item.id}`;
+    return `    <item>\n      <title>${xml(pick(item.title, lang))}</title>\n      <link>${xml(link)}</link>\n      <guid isPermaLink="true">${xml(link)}</guid>\n      <pubDate>${new Date(item.date + 'T00:00:00Z').toUTCString()}</pubDate>\n      <category>${xml(pick(item.category, lang))}</category>\n      <description>${xml(pick(item.summary, lang))}</description>\n    </item>`;
+  });
+  return `<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">\n  <channel>\n    <title>${xml(feedCopy[lang].title)}</title>\n    <link>${xml(page)}</link>\n    <atom:link href="https://mazur.jp${feedPath(lang)}" rel="self" type="application/rss+xml"/>\n    <description>${xml(feedCopy[lang].description)}</description>\n    <language>${lang}</language>\n${items.join('\n')}\n  </channel>\n</rss>\n`;
+}
+
 function updateImage(image, lang) {
   if (!image) return '';
   const img = `<img class="update-entry-image${image.fit === 'contain' ? ' is-contain' : ''}" src="${esc(image.src)}" width="${esc(image.width)}" height="${esc(image.height)}" alt="${esc(pick(image.alt, lang))}" loading="lazy" decoding="async">`;
@@ -164,6 +181,11 @@ function transform(html, file, lang) {
     node.href = `https://mazur.jp${pagePath(file, alternative === 'x-default' ? 'en' : alternative)}`;
     doc.head.append(node);
   }
+  doc.querySelectorAll('link[type="application/rss+xml"]').forEach(n => n.remove());
+  const feedLink = doc.createElement('link'); feedLink.rel = 'alternate'; feedLink.type = 'application/rss+xml';
+  feedLink.title = feedCopy[lang].title; feedLink.href = feedPath(lang);
+  doc.head.append(feedLink);
+  doc.querySelectorAll('[data-feed-link]').forEach(n => n.setAttribute('href', feedPath(lang)));
   const dictionary = translations[lang];
   doc.querySelectorAll('[data-i18n]').forEach(n => { const key = n.getAttribute('data-i18n'); if (dictionary[key]) n.textContent = dictionary[key]; });
   doc.querySelectorAll('[data-i18n-aria-label]').forEach(n => { const key = n.getAttribute('data-i18n-aria-label'); if (dictionary[key]) n.setAttribute('aria-label',dictionary[key]); });
@@ -252,6 +274,7 @@ for (const file of ['apu-pre-fd.html','tokyo-game-show-reporting.html']) sources
 for (const [file, config] of Object.entries(pages)) for (const lang of config.langs) {
   write(lang === 'en' ? file : `${lang}/${file}`, transform(sources[file],file,lang));
 }
+for (const lang of ['en','pl','ja']) write(feedPath(lang).slice(1), feed(lang));
 const urls = Object.entries(pages).flatMap(([file,config]) => config.langs.map(lang => `  <url><loc>https://mazur.jp${pagePath(file,lang)}</loc></url>`));
 write('sitemap.xml',`<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.join('\n')}\n</urlset>\n`);
 console.log(`Built ${urls.length} static pages. Original language panels and quotations preserved.`);

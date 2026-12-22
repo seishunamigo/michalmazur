@@ -89,9 +89,9 @@ const translations = {
     achievementsChapterCommunity: "Community",
     achievementsChapterVoice: "Public voice",
     researchEyebrow: "Research",
-    researchPageTitle: "What helps people participate when languages, cultures, and systems meet?",
+    researchPageTitle: "When does meeting difference become learning?",
     researchPageDeck:
-      "My research grows from situations I have actually encountered: multilingual classrooms, language-learning systems, tourism encounters, and an interdisciplinary space programme. I study what helps people interpret difference, work together, and learn with greater agency.",
+      "Putting people together across languages and cultures does not automatically produce understanding. My research looks at what turns contact into learning, in situations I have worked in myself: multilingual classrooms, language-learning systems, tourism encounters and an interdisciplinary space programme.",
     researchChapterLabel: "Explore this research portfolio",
     researchChapterQuestion: "Research question",
     researchChapterProjects: "Projects & publications",
@@ -100,26 +100,26 @@ const translations = {
     chapterSwipeHint: "Swipe →",
     researchMapEyebrow: "Research map",
     researchMapTitle: "One question, four research contexts.",
-    researchMapDeck: "The topics change, but the underlying concern remains: how design, language, and context shape whether people can take part.",
+    researchMapDeck: "The contexts change, but the puzzle stays the same: being in the same place is not yet learning from each other.",
     researchMapCoreLabel: "Shared question",
-    researchMapCore: "What helps people participate across difference?",
+    researchMapCore: "What turns contact across difference into learning?",
     researchMapContextLabel: "Context",
     researchMapEvidenceLabel: "Evidence / method",
     researchMapOneTitle: "Multilingual classrooms",
-    researchMapOneBody: "Interpreting difference, confidence, and belonging through classroom activity and reflection.",
-    researchMapOneEvidenceTitle: "15-week classroom study",
+    researchMapOneBody: "When a critical incident becomes reflection rather than awkwardness.",
+    researchMapOneEvidenceTitle: "weeks of classroom evidence",
     researchMapOneEvidenceBody: "Critical incidents, reflective tasks, and a peer-reviewed article published in 2023.",
     researchMapTwoTitle: "Language-learning systems",
-    researchMapTwoBody: "Vocabulary in English and Japanese through NLP, system design, and user evaluation.",
-    researchMapTwoEvidenceTitle: "NLP system design",
+    researchMapTwoBody: "When an unfamiliar word, met inside a familiar story, becomes one you keep.",
+    researchMapTwoEvidenceTitle: "participants preferred Co-MIX",
     researchMapTwoEvidenceBody: "Code-switching, graded readers, and user evaluation across publications from 2016–18.",
     researchMapThreeTitle: "Tourism encounters",
-    researchMapThreeBody: "Resident contact, hospitality, and destination image through surveys and interviews.",
-    researchMapThreeEvidenceTitle: "165 surveys + 12 interviews",
+    researchMapThreeBody: "Which everyday moments turn visitors and residents into real contact.",
+    researchMapThreeEvidenceTitle: "surveys and interviews",
     researchMapThreeEvidenceBody: "Five activity-based contact points studied in Kashan, Iran.",
     researchMapFourTitle: "Interdisciplinary programmes",
-    researchMapFourBody: "Communication, leadership, and project collaboration through facilitation and implementation.",
-    researchMapFourEvidenceTitle: "Two annual cohorts",
+    researchMapFourBody: "When a mixed team stops coordinating and starts understanding each other.",
+    researchMapFourEvidenceTitle: "annual cohorts",
     researchMapFourEvidenceBody: "Facilitation, observation, and a collaborative conference presentation in 2025–26.",
     researchMapCaption: "Together, the projects move between classroom evidence, system design, field encounters, and programme implementation.",
     heroKicker: "Assistant Professor in Japan · Intercultural educator · Writer as Mazzi",
@@ -400,6 +400,7 @@ const translations = {
     contactEmail: "Start a conversation",
     contactLinkedIn: "Connect on LinkedIn",
     cvLink: "Academic CV (PDF)",
+    inviteLink: "For organisers: bios, photos and formats",
     downloadBrief: "Download workshop brief (PDF)",
     contactProfilesEyebrow: "Useful addresses",
     contactProfilesTitle: "Formal profiles, research records, and public work.",
@@ -501,9 +502,9 @@ const translations = {
     achievementsChapterCommunity: "Społeczność",
     achievementsChapterVoice: "Głos publiczny",
     researchEyebrow: "Badania",
-    researchPageTitle: "Co pomaga ludziom uczestniczyć, kiedy spotykają się języki, kultury i systemy?",
+    researchPageTitle: "Kiedy spotkanie z odmiennością staje się uczeniem się?",
     researchPageDeck:
-      "Moje badania wyrastają z sytuacji, których doświadczyłem w praktyce: wielojęzycznych klas, systemów wspierających naukę języków, spotkań w turystyce i interdyscyplinarnego programu kosmicznego. Pytam, co pomaga ludziom odczytywać różnice, współpracować i uczyć się z większym poczuciem sprawczości.",
+      "Samo zetknięcie ludzi różnych języków i kultur nie daje jeszcze porozumienia. Badam, co sprawia, że kontakt zamienia się w uczenie się, w sytuacjach, które znam z własnej pracy: w wielojęzycznych grupach, systemach do nauki języków, spotkaniach w turystyce i interdyscyplinarnym programie kosmicznym.",
     researchChapterLabel: "Przeglądaj portfolio badawcze",
     researchChapterQuestion: "Pytanie badawcze",
     researchChapterProjects: "Projekty i publikacje",
@@ -512,26 +513,26 @@ const translations = {
     chapterSwipeHint: "Przesuń →",
     researchMapEyebrow: "Mapa badań",
     researchMapTitle: "Jedno pytanie, cztery konteksty badawcze.",
-    researchMapDeck: "Tematy się zmieniają, lecz pytanie pozostaje to samo: jak projekt, język i kontekst wpływają na możliwość uczestnictwa.",
+    researchMapDeck: "Konteksty się zmieniają, ale zagadka pozostaje ta sama: przebywanie w jednym miejscu to jeszcze nie uczenie się od siebie nawzajem.",
     researchMapCoreLabel: "Wspólne pytanie",
-    researchMapCore: "Co pomaga ludziom uczestniczyć mimo różnic?",
+    researchMapCore: "Co sprawia, że kontakt z odmiennością staje się uczeniem się?",
     researchMapContextLabel: "Kontekst",
     researchMapEvidenceLabel: "Dowód / metoda",
     researchMapOneTitle: "Wielojęzyczne klasy",
-    researchMapOneBody: "Różnice, pewność siebie i poczucie przynależności widziane przez pryzmat zadań realizowanych na zajęciach i refleksji.",
-    researchMapOneEvidenceTitle: "15-tygodniowe badanie klasowe",
+    researchMapOneBody: "Kiedy trudna sytuacja na zajęciach staje się refleksją, a nie tylko niezręcznością.",
+    researchMapOneEvidenceTitle: "tygodni badania na zajęciach",
     researchMapOneEvidenceBody: "Sytuacje krytyczne, zadania refleksyjne i recenzowany artykuł opublikowany w 2023 roku.",
     researchMapTwoTitle: "Systemy wspierające naukę języków",
-    researchMapTwoBody: "Nauka słownictwa angielskiego i japońskiego badana z wykorzystaniem NLP, projektowania systemów i ewaluacji użytkowników.",
-    researchMapTwoEvidenceTitle: "Projektowanie systemu NLP",
+    researchMapTwoBody: "Kiedy nieznane słowo, spotkane w znajomej historii, zostaje z nami na dłużej.",
+    researchMapTwoEvidenceTitle: "uczestników wybrało Co-MIX",
     researchMapTwoEvidenceBody: "Przełączanie kodów językowych, teksty dostosowane do poziomu i ewaluacja użytkowników w publikacjach z lat 2016–2018.",
     researchMapThreeTitle: "Kontakty w turystyce",
-    researchMapThreeBody: "Kontakt z mieszkańcami, gościnność i obraz miejsca badane przez ankiety i wywiady.",
-    researchMapThreeEvidenceTitle: "165 ankiet + 12 wywiadów",
+    researchMapThreeBody: "Które codzienne sytuacje sprawiają, że turyści i mieszkańcy naprawdę się spotykają.",
+    researchMapThreeEvidenceTitle: "ankiet i wywiadów",
     researchMapThreeEvidenceBody: "Pięć punktów kontaktu opartych na działaniach, zbadanych w Kaszanie w Iranie.",
     researchMapFourTitle: "Programy interdyscyplinarne",
-    researchMapFourBody: "Komunikacja, przywództwo i współpraca projektowa badane przez facylitację i wdrożenie programu.",
-    researchMapFourEvidenceTitle: "Dwie roczne edycje",
+    researchMapFourBody: "Kiedy zróżnicowany zespół przestaje się tylko koordynować i zaczyna się rozumieć.",
+    researchMapFourEvidenceTitle: "coroczne edycje",
     researchMapFourEvidenceBody: "Facylitacja, obserwacja i wspólne wystąpienie konferencyjne w latach 2025–26.",
     researchMapCaption: "Razem projekty łączą dowody z sali zajęciowej, projektowanie systemów, badania terenowe i wdrażanie programów.",
     heroKicker: "Adiunkt w Japonii · Edukator międzykulturowy · Autor piszący jako Mazzi",
@@ -811,6 +812,7 @@ const translations = {
     contactEmail: "Zacznijmy rozmowę",
     contactLinkedIn: "Połącz się przez LinkedIn",
     cvLink: "CV naukowe (PDF, EN)",
+    inviteLink: "Dla organizatorów: biogramy, zdjęcia i formaty",
     downloadBrief: "Pobierz opis warsztatów (PDF, EN)",
     contactProfilesEyebrow: "Przydatne adresy",
     contactProfilesTitle: "Profile formalne, dorobek badawczy i praca publiczna.",
@@ -907,8 +909,8 @@ translations.ja = {
   achievementsChapterCommunity: "地域活動",
   achievementsChapterVoice: "公共的な発信",
   researchEyebrow: "研究",
-  researchPageTitle: "言語、文化、制度が出会うとき、人はどうすればよりよく参加できるのか。",
-  researchPageDeck: "多言語の教室、語学学習システム、観光における出会い、学際的な宇宙プログラムでの実践から研究を組み立てています。違いを読み取り、協働し、自分の力で学べるようになる条件を問い続けています。",
+  researchPageTitle: "違いとの出会いは、いつ学びになるのか。",
+  researchPageDeck: "異なる言語や文化を持つ人が同じ場にいるだけで、理解が生まれるわけではありません。多言語の教室、語学学習システム、観光の場での出会い、学際的な宇宙プログラムなど、自分が関わってきた場を手がかりに、接触を学びへと変えるものは何かを研究しています。",
   researchChapterLabel: "研究ポートフォリオを探す",
   researchChapterQuestion: "問い",
   researchChapterProjects: "プロジェクトと出版物",
@@ -916,26 +918,26 @@ translations.ja = {
   researchChapterMethod: "方法を試す",
   researchMapEyebrow: "研究の地図",
   researchMapTitle: "一つの問い、四つの研究コンテクスト。",
-  researchMapDeck: "テーマは変わっても、問いは同じです。設計、言語、文脈は、人が参加できる可能性をどう形づくるのか。",
+  researchMapDeck: "場は変わっても、問いは同じです。同じ場所にいることは、まだ互いから学ぶことではありません。",
   researchMapCoreLabel: "共通する問い",
-  researchMapCore: "人は違いを越えて参加するために何を必要とするのか。",
+  researchMapCore: "違いとの接触を、学びへと変えるものは何か。",
   researchMapContextLabel: "コンテクスト",
   researchMapEvidenceLabel: "根拠・方法",
   researchMapOneTitle: "多言語の教室",
-  researchMapOneBody: "教室活動と振り返りを通して、違い、自信、帰属意識を捉えます。",
-  researchMapOneEvidenceTitle: "15週間の授業研究",
+  researchMapOneBody: "クリティカル・インシデントが、気まずさではなく振り返りになるのはいつか。",
+  researchMapOneEvidenceTitle: "週間の授業研究",
   researchMapOneEvidenceBody: "クリティカル・インシデント、振り返り課題、2023年の査読論文。",
   researchMapTwoTitle: "語学学習システム",
-  researchMapTwoBody: "英語と日本語の語彙を、NLP、システム設計、ユーザー評価から研究します。",
-  researchMapTwoEvidenceTitle: "NLPシステム設計",
+  researchMapTwoBody: "なじみのある物語の中で出会った知らない語が、自分の言葉として残るのはいつか。",
+  researchMapTwoEvidenceTitle: "名がCo-MIXを選好",
   researchMapTwoEvidenceBody: "コードスイッチング、段階別リーダー、2016〜18年のユーザー評価研究。",
   researchMapThreeTitle: "観光における出会い",
-  researchMapThreeBody: "地域住民との接触、ホスピタリティ、場所のイメージを、質問紙とインタビューから考えます。",
-  researchMapThreeEvidenceTitle: "質問紙165件・インタビュー12件",
+  researchMapThreeBody: "どんな日常の場面が、旅行者と住民の本当の接触を生むのか。",
+  researchMapThreeEvidenceTitle: "件の質問紙とインタビュー",
   researchMapThreeEvidenceBody: "イラン・カーシャーンで、活動に基づく五つの接触地点を調査しました。",
   researchMapFourTitle: "学際的プログラム",
-  researchMapFourBody: "コミュニケーション、リーダーシップ、プロジェクト協働を、ファシリテーションとプログラム実施から捉えます。",
-  researchMapFourEvidenceTitle: "2年間の実施",
+  researchMapFourBody: "多様なチームが、調整するだけでなく互いを理解し始めるのはいつか。",
+  researchMapFourEvidenceTitle: "年間の実施",
   researchMapFourEvidenceBody: "2025〜26年のファシリテーション、観察、共同学会発表。",
   researchMapCaption: "これらのプロジェクトは、教室、システム設計、フィールドワーク、プログラム実施の根拠をつないでいます。",
   videoEyebrow: "見る・聞く",
@@ -1183,6 +1185,7 @@ translations.ja = {
   contactEmail: "まずは相談する",
   contactLinkedIn: "LinkedInでつながる",
   cvLink: "英文CV（PDF）",
+  inviteLink: "主催者の方へ：プロフィール・写真・形式",
   downloadBrief: "ワークショップ概要をダウンロード（英語PDF）",
   contactProfilesEyebrow: "関連リンク",
   contactProfilesTitle: "所属、研究、発信を確認できる公式リンク。",
@@ -1867,6 +1870,79 @@ const coMixCopy = {
       "Wszystko pamiętasz. Każde słowo wróciło po tygodniu wyobrażonego czasu.",
     ],
   },
+  ja: {
+    colon: "：",
+    questions: {
+      "en-ja": {
+        arrival: "「classroom」にあたる日本語は？",
+        task: "「assignment / task」にあたる日本語は？",
+        support: "「question」にあたる日本語は？",
+      },
+      "jp-en": {
+        arrival: "「教室」にあたる英語は？",
+        task: "「課題」にあたる英語は？",
+        support: "「質問」にあたる英語は？",
+      },
+    },
+    summaries: {
+      "en-ja": "英語の大学の場面に、確認済みの日本語の目標語が{count}語入っています。",
+      "jp-en": "日本語の大学の場面に、確認済みの英語の目標語が{count}語入っています。",
+    },
+    answerNotes: { "en-ja": "日本語の答えは、漢字・かな・ローマ字のどれで入力しても構いません。", "jp-en": "英単語を入力してください。" },
+    startReady: "ガイド付きレッスンの準備ができました。読む欄の色の付いた語から始めましょう。",
+    meaningLabel: "意味",
+    exampleLabel: "例文",
+    whyLabel: "文脈が助けになる理由",
+    whyGeneric: "定義を見る前に、まわりの行動がこの語に実際の役割を与えています。",
+    choicesShow: "選択肢から選ぶ",
+    choicesHide: "選択肢を隠す",
+    hintButton: "ヒントを見る",
+    hintNext: "もうひとつヒント",
+    hintFinal: "答えを見る",
+    hints: {
+      context: "文脈のヒント：{clue}",
+      reading: "音のヒント：この語は {reading} と読みます。",
+      letters: "語のヒント：英語の答えは {letter} で始まる{count}文字の単語です。",
+      answer: "全面サポート：答えは {answer} です。入力するか、下から選んでください。",
+    },
+    missions: {
+      arrival: { kicker: "ミッション 1／3", title: "教室を見つける", body: "地図と行き先を手がかりに、色の付いた場所の語を考えます。", clue: "アイコは、ゼミが行われる場所を探しています。" },
+      task: { kicker: "ミッション 2／3", title: "課題を理解する", body: "先生がグループに何を渡しているかを追い、取り組むべきことを見つけます。", clue: "先生は、学生が仕上げなければならないものを説明しています。" },
+      support: { kicker: "ミッション 3／3", title: "助けを求める", body: "課題の一部がまだわからないとき、アイコに何が必要かに気づきます。", clue: "アイコは確認したいことがあって手を挙げます。" },
+    },
+    correct: "正解です。次は、物語の新しい場面でもう一度この語を使ってみましょう。",
+    incorrect: "惜しい。Co-MIXが段階的なヒントとして、読み方、意味、例文を示します。準備ができたら、もう一度答えてください。",
+    empty: "まず答えを入力してください。",
+    reuseCorrect: "そのとおり。二つ目の文脈でこの語に出会いました。これがCo-MIXの支えようとしている学びの一歩です。",
+    reuseIncorrect: "もう一度。あてずっぽうではなく状況から考えてみましょう。物語のこの時点で、アイコに必要なものは何でしょう。",
+    progress: "学びの流れ・4段階中{count}",
+    session: "物語・3場面中{count}場面完了",
+    completeTitle: "Co-MIXの学びのループをひとつ終えました。",
+    completeBody: "文脈から目標語を推測し、{attempts}思い出し、新しい場面で見分けることができました。答えは保存されていません。",
+    attemptOnce: "一回目で",
+    attemptMany: "{count}回の挑戦と段階的なヒントを経て",
+    nextScene: "次の場面へ進む",
+    restart: "物語をもう一度",
+    sessionStars: "星・9個中{count}個",
+    sceneStars: "この場面の星：{stars}",
+    starRule: "星3つ：ヒントなしで一回目に正解。星2つ：ヒント一つか、二回目で正解。",
+    collection: "単語コレクション・{total}語中{count}語",
+    collectionHint: "物語の中の色の付いた語をクリックすると集められます。「チャレンジ」にすると、出会える語が増えます。",
+    recapButton: "一週間後チャレンジに挑戦",
+    recapKicker: "ボーナスラウンド",
+    recapTitle: "一週間後、まだ覚えていますか？",
+    recapIntro: "アイコの一日から、出会った語についての短い問題です。意味を選んでください。",
+    recapQuestion: "{total}問中{number}問目・{word} の意味は？",
+    recapCorrect: "正解。",
+    recapIncorrect: "今回は違いました。{word} の意味は「{meaning}」です。",
+    recapScore: "{total}問中{score}問、覚えていました。",
+    recapResults: [
+      "これは普通のことです。一度出会っただけで覚えられることはまれです。もう一度物語を読んで、語が戻ってくるのを見てみましょう。",
+      "よいスタートです。思い出せなかった語は、もう一度読む理由になります。",
+      "よく覚えています。文脈の中で出会ったことが、記憶を助けました。",
+      "全問正解。想像上の一週間がたっても、すべての語が戻ってきました。",
+    ],
+  },
 };
 
 document.querySelectorAll("[data-comix-demo]").forEach((demo) => {
@@ -1908,7 +1984,8 @@ document.querySelectorAll("[data-comix-demo]").forEach((demo) => {
   const hintText = demo.querySelector("[data-comix-hint-text]");
   const choiceToggle = demo.querySelector("[data-comix-choice-toggle]");
   const answerChoices = demo.querySelector("[data-comix-answer-choices]");
-  let mode = "en-ja";
+  const startMode = demo.dataset.comixUi === "ja" ? "jp-en" : "en-ja";
+  let mode = startMode;
   let scene = "arrival";
   let density = "light";
   let meaningsVisible = false;
@@ -2092,9 +2169,9 @@ document.querySelectorAll("[data-comix-demo]").forEach((demo) => {
     if (!wordCard) return;
     wordCard.hidden = false;
     if (wordTitle) wordTitle.textContent = [target.word, target.reading && `· ${target.reading}`, target.romaji && `(${target.romaji})`].filter(Boolean).join(" ");
-    if (wordMeaning) wordMeaning.textContent = `${ui.meaningLabel}: ${target.meaning}`;
-    if (wordExample) wordExample.textContent = target.example ? `${ui.exampleLabel}: ${target.example} — ${target.translation}` : "";
-    if (wordWhy) wordWhy.textContent = `${ui.whyLabel}: ${demo.dataset.comixUi === "pl" ? ui.whyGeneric : (target.why || ui.whyGeneric)}`;
+    if (wordMeaning) wordMeaning.textContent = `${ui.meaningLabel}${ui.colon || ": "}${target.meaning}`;
+    if (wordExample) wordExample.textContent = target.example ? `${ui.exampleLabel}${ui.colon || ": "}${target.example} — ${target.translation}` : "";
+    if (wordWhy) wordWhy.textContent = `${ui.whyLabel}${ui.colon || ": "}${demo.dataset.comixUi !== "en" ? ui.whyGeneric : (target.why || ui.whyGeneric)}`;
     learning.notice = true;
     collect(target.word);
     updateProgress();
@@ -2339,7 +2416,7 @@ document.querySelectorAll("[data-comix-demo]").forEach((demo) => {
     renderTargets(currentExample()[density].filter((part) => typeof part !== "string"));
   });
   startButton?.addEventListener("click", () => {
-    mode = "en-ja";
+    mode = startMode;
     scene = "arrival";
     density = "light";
     resetLearning(true);
@@ -3275,6 +3352,307 @@ const writingGamebookExtras = {
   },
 };
 
+// Japanese text for the Tokyo Game Show story.
+writingGamebookCopy.ja = {
+  scene: "シーン{step}",
+  notebook: "取材ノート",
+  energy: "体力",
+  energyLow: "残りわずか",
+  pressPass: "プレスパス",
+  notebookEmpty: "まだメモはない。それ自体が、ひとつの観察だ。",
+  possibleLead: "記事の書き出し案",
+  editorialMove: "このルートが教えてくれたこと",
+  restart: "新しいノートで最初から",
+  replay: "最後の選択をやり直す",
+  back: "ひとつ前に戻る",
+  route: "ここまでのルート",
+  discoveries: "見つけたエンディング",
+  scorecard: "記者スコア",
+  copyLead: "書き出しをコピー",
+  copiedLead: "書き出しをコピーしました",
+  copyLeadFallback: "文章を選択して、手動でコピーしてください。",
+  scoreLabels: ["観察", "取材力", "人間味", "スタミナ"],
+  notes: {
+    crowd: "動き続ける人波",
+    queue: "儀式としての行列",
+    missingInvite: "消えた招待状",
+    quietBooth: "静かなブース",
+    water: "とてもキラキラした水",
+    student: "若い開発者",
+    redWire: "赤いコード",
+    merch: "グッズの行列",
+    train: "千葉を過ぎた電車",
+    player: "プレイヤーの本当の姿",
+  },
+  start: {
+    title: "幕張メッセ。プレスパスは一枚、記事のネタは山ほど。",
+    body: "手元にあるのは取材ノートとプレスパス、四時間、そして「全部見て回れる」という根拠のない自信。一般入場口は、動く人の壁のようだ。会場のどこかには、まだ有効かどうかわからない取材の約束がある。ホールの奥の端には、なぜか落ち着いて見える小さなブースがある。",
+    choices: [
+      { label: "人の波と戦う前に、まず読み解く", detail: "入口を障害物ではなく、最初のシーンとして見る。", next: "crowd", note: "crowd", energy: -1 },
+      { label: "消えたかもしれない招待を追う", detail: "古いメールには自分の名前がある。だが、それはアポがあるという意味ではない。", next: "invite", note: "missingInvite", energy: -1 },
+      { label: "ホールの静かな端へ歩く", detail: "いちばん騒がしいものは後回しにして、話す時間のある人を探す。", next: "sideHall", note: "quietBooth", energy: 0 },
+    ],
+  },
+  crowd: {
+    title: "人の流れには理屈がある。ただし、こちらの理屈ではない。",
+    body: "列は3メートル進んで11分止まり、そのうち半分が限定トートバッグ待ちだったと判明する。スタッフは同時に三つの方向を指さしている。この不条理を記録するか、プロらしく中へ入るか。それとも、本当の記事は入口そのものにあると認めるか。",
+    choices: [
+      { label: "この列の仕組みを聞いてみる", detail: "行列と、ストラップを首から下げた社会実験は別物だ。", next: "queueLogic", note: "queue", energy: -1 },
+      { label: "プレス入口を使い、耳を澄ませながら進む", detail: "中に入れるかもしれない。入口こそが記事の本体だと気づくかもしれない。", next: "showFloor", note: "player", energy: -1 },
+      { label: "この戦いはあきらめ、小さな話を探す", detail: "これだけ大きな会場では、立ち去ることも取材上の判断になる。", next: "sideHall", note: "quietBooth", energy: 0 },
+    ],
+  },
+  queueLogic: {
+    title: "行列は失敗していない。見世物に必要なことを、きっちりやっている。",
+    body: "人々は待ち時間を比べ、情報を交換し、「長時間お待ちいただきます」という看板を写真に撮る。書き出しになりそうな一文をメモする。そこへ新しい来場者の波が押し寄せ、入口はひとつのボス戦になる。",
+    choices: [
+      { label: "次の波が来る前に中へ入る", detail: "隙間はひとつだけ。長くは開いていない。", next: "showFloor", note: "crowd", energy: -1 },
+      { label: "外に残り、人波の記事を書く", detail: "イベントが大きすぎてまともに入れなかった。それが正直な結末のこともある。", next: "crowdEnd", note: "queue", energy: -1 },
+      { label: "消えた招待のことを思い出す", detail: "完璧に観察した行列より、名前のわかる担当者のほうが急に役立ちそうに思える。", next: "invite", note: "missingInvite", energy: -1 },
+    ],
+  },
+  invite: {
+    title: "招待は存在する。送った担当者が、世界規模の広報の雲に消えただけだ。",
+    body: "受信箱には古い確認メールと会場名があるが、役に立つ返信はない。受付では、あなたが大切な招待客なのか、やけに楽観的なスマホを持った男なのか、誰も判断できずにいる。交渉するか、更新ボタンを押すのをやめるか、それとも誰にも予定のないエリアへ退くか。",
+    choices: [
+      { label: "メールを見せて、丁寧にアドリブする", detail: "プレスパスと慎重な笑顔、そして「何か行き違いがあったようでして」の一言。", next: "showFloor", note: "missingInvite", energy: -1 },
+      { label: "更新をやめて、インディーのブースを探す", detail: "小さな話には、たいていカレンダーの招待はいらない。", next: "sideHall", note: "quietBooth", energy: 0 },
+      { label: "もう一回だけ更新する", detail: "もう一回で済んだ試しはない。午後がまるごと更新で消える。", next: "inboxEnd", note: "missingInvite", energy: -2 },
+    ],
+  },
+  sideHall: {
+    title: "ホールの端では音が小さくなり、そのぶん細部の声が大きくなる。",
+    body: "学生チームが、手作りのゲームを三人に説明している。近くのブースでは、なぜか2時間待ちになったTシャツが売られている。さらに奥では、列にまで列ができるほど派手なデモを巨大スクリーンが約束している。ノートはようやく役に立ち始めたが、足のほうは納得していない。",
+    choices: [
+      { label: "学生チームに作り方を聞く", detail: "宣伝文句ではなく、作った人から始める。", next: "studentProject", note: "student", energy: 0 },
+      { label: "グッズの行列を調べる", detail: "モノひとつがファンダムを説明することもあれば、残りの一日を飲み込むこともある。", next: "merchLine", note: "merch", energy: -1 },
+      { label: "巨大なデモへ戻る", detail: "もう十分に避けてきた。見世物のほうも、こちらに気づいている。", next: "showFloor", note: "crowd", energy: -1 },
+    ],
+  },
+  showFloor: {
+    title: "会場の中では、どの画面も記事のすべてになろうとしている。",
+    body: "クローズドのデモは新しいハードを披露し、大作ゲームは伝説の15分枠を約束し、折りたたみテーブルの学生作品には赤いコードが一本出た怪しい箱がある。全部を見る時間はない。それこそが要点だ。",
+    choices: [
+      { label: "「とてもキラキラした水」のクローズドデモに入る", detail: "技術の進歩は本物だ。問題は、パンフレットのようにならずにそれをどう書くかだ。", next: "waterDemo", note: "water", energy: -1 },
+      { label: "赤いコードの学生作品の前に座る", detail: "爆弾かもしれない。段ボールのコントローラーなのは間違いない。", next: "studentProject", note: "redWire", energy: 0 },
+      { label: "伝説のゲームの列に並ぶ", detail: "20分のプレイのために、数時間と残りの人間性を失うかもしれない。", next: "monsterLine", note: "queue", energy: -2 },
+    ],
+  },
+  waterDemo: {
+    title: "水は、否定しようもなく、とてもキラキラしている。",
+    body: "司会者が光、しずく、反射、そして未来について説明する。誰かが「水がすごくキラキラになりました」と繰り返す。仕様を質問するか、この水で釣りができるのかと小さく冗談を言うか、画面ではなく部屋の様子を見るか。どれを選んでも違う記事になり、社会的なリスクの度合いも変わる。",
+    choices: [
+      { label: "技術的に何が変わったのかを聞く", detail: "役に立つ情報だ。ただ答えは、白衣を着たプレスリリースのように聞こえるかもしれない。", next: "detail", note: "water", energy: -1 },
+      { label: "この水で釣りはできるのかと聞く", detail: "余計な質問でも、その部屋が笑える場所かどうかはわかる。", next: "humanMoment", note: "water", energy: 0 },
+      { label: "ピクセルではなく、人を見る", detail: "全員が思わず身を乗り出す瞬間は、仕様書より確かな証拠になることがある。", next: "humanMoment", note: "player", energy: 0 },
+    ],
+  },
+  studentProject: {
+    title: "学生作品には赤いコードがある。当然、選ぶのはあなただ。",
+    body: "チームの説明によれば、間違った選択をすると派手な演出が起きる。正しい選択でもたぶん同じことが起きるが、蒸気が少なめだという。彼らの熱意はまっすぐで、少しカオスで、背後の巨大ブースよりずっと記憶に残る。",
+    choices: [
+      { label: "赤いコードを切る", detail: "いちばんわかりやすい選択だ。だからこそ、ほぼ確実に間違いだ。", next: "redWireEnd", note: "redWire", energy: 0 },
+      { label: "コントローラーの作り方を聞く", detail: "手間、不確かさ、そして人がそもそもゲームを作る理由をたどる。", next: "detail", note: "student", energy: 0 },
+      { label: "道具を返して、プレイヤーを観察する", detail: "見知らぬ人たちが、つかの間の観客になる瞬間を見る。", next: "humanMoment", note: "player", energy: 0 },
+    ],
+  },
+  monsterLine: {
+    title: "デモは15分。待ち時間は、ちょっとした長編小説一冊分。",
+    body: "画面が見えるところまでは進んだが、なぜ並び始めたのかは思い出せない。周りでは見知らぬ人たちが戦闘システムを論じ、お菓子を比べ、このゲームに午後を捧げる価値があるかを計算している。最高の素材だ。そして、使える時間は残り一時間しかない。",
+    choices: [
+      { label: "列の中に残り、そこから書く", detail: "待つこと自体が記事になる。期待、献身、段取りが、冷房の効いた一本の通路に詰まっている。", next: "detail", note: "queue", energy: -1 },
+      { label: "体が悲鳴を上げる前に駅へ逃げる", detail: "記事は生き残れる。千葉での乗り換えは怪しい。", next: "trainEnd", note: "train", energy: -1 },
+      { label: "列を離れて、あのおかしなTシャツを買う", detail: "もっとひどい編集判断もある。今すぐには思いつかないが。", next: "merchLine", note: "merch", energy: -1 },
+    ],
+  },
+  merchLine: {
+    title: "Tシャツは数量限定。こちらの時間は、もっと限定されている。",
+    body: "列にはコレクター、疲れた記者、そして明らかにこれが初めてではない人が少なくとも一人いる。ここではモノはお土産ではなく、その場にいたことの証明なのだと気づき始める。その考えをノートに書き留めたちょうどそのとき、体力が会場から出ていこうとする。",
+    choices: [
+      { label: "モノについて書き、列を離れる", detail: "小さな買い物が、はるかに大きなイベントの持ち運べる歴史になることがある。", next: "detail", note: "merch", energy: -1 },
+      { label: "終電がうわさになるまで並び続ける", detail: "この話の結末はよく知っている。降りる駅を寝過ごすのだ。", next: "trainEnd", note: "train", energy: -2 },
+    ],
+  },
+  humanMoment: {
+    title: "部屋が笑う。それは完璧なコメントより役に立つ。",
+    body: "一瞬、イベントは製品を発表する機械ではなく、人でいっぱいの部屋になる。その反応をノートに書く。間、笑顔、友人にジョークを訳してあげる人。こういう素材があると、文脈は「説明されたもの」ではなく「生きられたもの」に感じられる。",
+    choices: [
+      { label: "小さな細部をとっておき、書き出しにする", detail: "場面を信じる。業界の説明は後でいい。", next: "detail", note: "player", energy: 0 },
+      { label: "もうひとつ大きなネタを追う", detail: "どこにでもいたいという欲望こそ、現場取材のラスボスだ。", next: "trainEnd", note: "train", energy: -2 },
+    ],
+  },
+  detail: {
+    kind: "取材メモは特集記事になった",
+    title: "決定版の記事を探すのをやめたとき、使える記事が見つかる。",
+    body: "ノートに残ったのは大きな理論ではなく、断片だ。行列、気まずい招待、若い作り手、ばかげたコード、水についての一行。デスクに戻れば、それで十分だ。仕事は、読者がその場所に入り、なぜそれが大事だったのかを見られるように、細部を並べることだ。",
+    lesson: "編集の一手：強い取材とは、すべてを集めることではない。より大きな世界が見えてくる細部を選ぶことだ。",
+    lead: "東京ゲームショウは予告編から始まったのではない。始まりは{detail}だった",
+  },
+  crowdEnd: {
+    kind: "取材メモは人波のルポになった",
+    title: "結局、中にはほとんど入れない。それでも記事は中に入っていく。",
+    body: "入口は、バッグと看板と辛抱強い決意でできた人間の気象システムの向こうにある。障害がなかったふりをするのではなく、そこから書く。イベントの規模は、それが不便であることを通してこそ見えてくる。",
+    lesson: "編集の一手：制約も、それが妨げたものではなく、明らかにしたものを書けば、誠実な切り口になる。",
+    lead: "最初の画面を目にする前から、東京ゲームショウはすでに{detail}になっていた",
+  },
+  inboxEnd: {
+    kind: "取材メモは喜劇的な失敗談になった",
+    title: "受信箱の勝ち。返信は永遠に来ない。",
+    body: "招待が来ないと認めるころには、新しい職業的スキルが身についている。メールのやり取りが小さな悲喜劇になった瞬間を見抜く力だ。独占デモはないが、国際イベントがときに楽観と期限切れの連絡先で回っていることを、正確に覚えて帰る。",
+    lesson: "編集の一手：事務的なばかばかしさも、イベントを支える仕事について正直に何かを語るなら、記事に残す。",
+    lead: "東京ゲームショウでいちばん入りにくい部屋は、ベルベットのロープの向こうではなく、{detail}の向こうにあった",
+  },
+  redWireEnd: {
+    kind: "取材メモは小さな爆発になった",
+    title: "赤いコードを切る。蒸気、音、拍手。",
+    body: "実際の危険は何もない。あるとすれば、こちらの威厳くらいだ。チームは笑い、段ボールの装置は約束どおりに作動し、周りの巨大ブースが急に生気を失って見える。会場で一番大きなゲームは見つからなかった。代わりに、人がそもそもゲームを作る理由を見つけた。",
+    lesson: "編集の一手：遊び心のある失敗を通して、創作の裏にある手間、リスク、そして気前のよさを見せる。",
+    lead: "東京ゲームショウで聞いたいちばん大きな爆発音は、{detail}から生まれた",
+  },
+  trainEnd: {
+    kind: "取材メモは帰り道の記録になった",
+    title: "目が覚めると、降りるはずの駅をひとつ過ぎていた。そして、さらにいくつか。",
+    body: "膝の上からノートが滑り落ちるあいだに、電車は千葉の先まで来ていた。華やかな結末ではないが、正しい結末だ。現場取材には体があり、時刻表があり、限界がある。明日になっても、ノートには記事がある。今夜のノートにあるのは、帰り道の地図だ。",
+    lesson: "編集の一手：一日の段取りも画面の中に残す。それも、その場所が実際にどう経験されたかの一部だ。",
+    lead: "東京ゲームショウの一日が終わるころ、いちばん野心的なナビゲーションは{detail}にまつわるものだった",
+  },
+  exhaustionEnd: {
+    kind: "取材メモは正直な限界になった",
+    title: "会場は動き続ける。こちらは、もう動けない。",
+    body: "最後の体力は、行列と光る画面と次のネタのあいだのどこかで消えた。座って水を飲み、すでにあるノートを読み返す。十分なことが書いてある。決定的な取材の一手は、もう次の場面を追うことではない。注意力が働かなくなった瞬間に気づくことだ。",
+    lesson: "編集の一手：スタミナも方法の一部だ。注意力が尽きたあとに集めた大きな話より、観察できた小さな話のほうが強い。",
+    lead: "東京ゲームショウがようやく読めるようになったのは、足を止めて{detail}を読み返したときだった",
+  },
+};
+
+writingGamebookExtras.ja = {
+  clock: "時刻",
+  timeLeft: "残り{left}",
+  hallClosed: "閉場",
+  pocket: "ポケット",
+  pocketEmpty: "ペン以外は何もない。",
+  locked: "必要なもの：{item}",
+  surprise: "ハプニング",
+  added: "ポケットに追加：{item}",
+  endings: "エンディング",
+  secretEnding: "隠しエンディング",
+  notFound: "まだ見つかっていない",
+  coverHeading: "あなたの表紙",
+  coverMasthead: "PRESS PASS",
+  coverIssue: "東京ゲームショウ特集号・架空の表紙",
+  editorGrade: "編集長の評価",
+  editorSays: "編集長のひとこと",
+  saveCover: "表紙を保存（PNG）",
+  shareCover: "表紙をシェア",
+  coverSaved: "表紙を保存しました",
+  coverFootnote: "mazur.jp・インタラクティブ・ストーリーの架空の表紙",
+  gradeComments: {
+    "A+": "輪転機を止めろ。この場面を取れたのは君だけだ。",
+    A: "明快で、生き生きしていて、締め切りどおり。このまま載せよう。",
+    B: "素材はいい。最初の段落を削って、いちばんいい細部から始めよう。",
+    C: "どこかに記事はある。次はメモを増やして、行列を減らそう。",
+  },
+  itemNames: {
+    businessCard: "学生チームの名刺",
+    demoCode: "デモのコードカード",
+    tip: "同業者からの耳打ち",
+  },
+  extraNotes: {
+    cosplay: "知らない人の剣",
+    mascot: "通路のマスコット",
+    legend: "サイドステージの伝説",
+  },
+  coverLines: {
+    crowd: "人間の気象システムの中へ",
+    queue: "儀式としての行列",
+    missingInvite: "消えた招待状",
+    quietBooth: "静かなブース、大きなアイデア",
+    water: "水は確かにキラキラしていた",
+    student: "折りたたみテーブルの作り手たち",
+    redWire: "赤いコードを切ってみた",
+    merch: "ファンがTシャツに並ぶ理由",
+    train: "千葉の先、ひと駅",
+    player: "プレイヤーの本当の姿",
+    cosplay: "知らない人の剣を預かって",
+    mascot: "マスコットに捕まって",
+    legend: "サイドステージに伝説が現れた",
+  },
+  encounters: {
+    cosplay: { text: "全身甲冑のコスプレイヤーに、ベルトを直すあいだ剣を持っていてほしいと頼まれる。ファンダムの重さを、文字どおり知る。", note: "cosplay", time: 10 },
+    vending: { text: "自販機が、ちょうどいいタイミングで冷たい緑茶を差し出す。体力がひとつ戻る。", energy: 1, time: 5 },
+    pr: { text: "広報担当者があなたを重要人物と勘違いし、デモのコードカードを手に握らせる。", item: "demoCode", time: 5 },
+    colleague: { text: "別の雑誌の昔の同僚が身を寄せてささやく。今日の午後、伝説のプロデューサーがサイドステージに来るかもしれない。", item: "tip", time: 5 },
+    lanyard: { text: "ネックストラップが切れる。15分と借りたテープのおかげで、ふたたび正式な取材者に戻る。", time: 15 },
+    mascot: { text: "巨大なマスコットが通路をふさぎ、一緒に写真を撮るまで動こうとしない。", note: "mascot", time: 10 },
+  },
+  arrivals: {
+    invite: "待っているあいだに、受付の人が、後でサイドステージに伝説のプロデューサーが来るかもしれないと教えてくれる。",
+    studentProject: "座る前に、チームのリーダーが、手描きのコントローラーが入った名刺を渡してくれる。",
+    waterDemo: "出口で、司会者が全員に大作ゲームのデモのコードカードを配っている。",
+  },
+  newChoices: {
+    sideHall: [{ label: "耳打ちを頼りにサイドステージへ", detail: "うわさが本当なら、静かなホールの端がもうすぐ騒がしくなる。", next: "sideStage", requires: "tip", note: "legend", energy: -1, time: 20 }],
+    studentProject: [{ label: "チームの名刺を持ってサイドステージへ", detail: "うわさが本当なら、あそこにいる誰かにこの段ボールのコントローラーを見せたい。", next: "sideStage", requires: "tip", note: "legend", energy: -1, time: 20 }],
+    showFloor: [{ label: "伝説のゲームでデモのコードを使う", detail: "カードには「優先」とある。ここでそれが何を意味するのか確かめる。", next: "fastDemo", requires: "demoCode", note: "player", energy: 0, time: 30 }],
+    monsterLine: [{ label: "ポケットのデモのコードを思い出す", detail: "どこかに、このカードを持つ人のための短い列があるはずだ。", next: "fastDemo", requires: "demoCode", note: "player", energy: 0, time: 15 }],
+    humanMoment: [{ label: "耳打ちを頼りにサイドステージへ", detail: "この部屋は温かい。うわさによれば、次の部屋はもっと熱い。", next: "sideStage", requires: "tip", note: "legend", energy: -1, time: 20 }],
+  },
+  scenes: {
+    fastDemo: {
+      title: "「優先」とは、別の列のことだった。短い列の。",
+      body: "15分後、コントローラーを握っている。ゲームはにぎやかで、気前がよく、約束どおりの仕上がりだ。隣の人はスタッフ証を下げていて、画面ではなくプレイヤーの手元を静かに見ている。",
+      choices: [
+        { label: "手が覚えていることを書く", detail: "重さ、リズム、そしてコントローラーが新しく感じられなくなった瞬間。", next: "detail", note: "player", energy: -1, time: 20 },
+        { label: "開発者に、何を見ているのか聞く", detail: "ゲームを作る人は、ピクセルではなくプレイヤーを見ていることが多い。", next: "humanMoment", note: "player", energy: 0, time: 20 },
+        { label: "サイドステージのうわさを口にする", detail: "開発者の笑みは、確認のように聞こえる。", next: "sideStage", requires: "tip", note: "legend", energy: -1, time: 20 },
+      ],
+    },
+    sideStage: {
+      title: "サイドステージは半分空いている。と思ったら、もう満員だ。",
+      body: "伝説のプロデューサーが、予告なしの10分間トークのために登壇する。30人が300人になる。素早く、礼儀正しくなら、質問をひとつできる距離にいる。",
+      choices: [
+        { label: "どの雑誌も聞く質問をする", detail: "安全で、引用しやすく、ほかのレポートとほぼ同じになる。", next: "detail", note: "legend", energy: -1, time: 20 },
+        { label: "学生チームと段ボールのコントローラーを紹介する", detail: "小さなブース、大きな名前、そして手描きの名刺。", next: "perfectDay", requires: "businessCard", note: "student", energy: -1, time: 30 },
+        { label: "代わりに観客の顔を見る", detail: "身を乗り出す300人も、ひとつのコメントだ。", next: "humanMoment", note: "player", energy: 0, time: 15 },
+      ],
+    },
+    closingEnd: {
+      kind: "取材メモは時間との競争になった",
+      title: "閉場のアナウンスが流れる。ノートはまだ納得していない。",
+      body: "スタッフが看板を畳み始めても、まだ書いている。すべては見られなかった。誰にも見られない。手元にあるのは、行列と扉と小さな判断で測られた一日だ。読者はそれをたどることができる。",
+      lesson: "編集の一手：時間が尽きたら、時計そのものを記事の構成にする。",
+      lead: "私の東京ゲームショウは、ちょうど午後2時、{detail}のそばで終わった",
+    },
+    perfectDay: {
+      kind: "隠しエンディング・完璧な一日",
+      title: "伝説と学生チームと段ボールのコントローラーが、一枚の写真に収まる。",
+      body: "プロデューサーを12メートル先の折りたたみテーブルまで案内する。学生たちは一瞬黙り、それから全員が一斉に話し始める。彼は段ボールのボタンを押し、吹き出す蒸気に笑い、どう配線したのかと尋ねる。もう自分の質問はいらない。この先に起きることを書き留めるだけでいい。",
+      lesson: "編集の一手：記者にできる最善のことが、人と人をつなぎ、自分はフレームの外に出ることである場合もある。",
+      lead: "東京ゲームショウでいちばんのインタビューは、私がしたものではなかった。それは{detail}のそばで起きた",
+    },
+  },
+  headlines: {
+    detail: "五つの小さな細部で読む東京ゲームショウ",
+    crowdEnd: "中には入れなかった。それでも見えたもの",
+    inboxEnd: "届かなかったメール",
+    redWireEnd: "赤いコードを切ってみた",
+    trainEnd: "千葉の先、ひと駅",
+    exhaustionEnd: "体力ゼロ、ノートは満タン",
+    closingEnd: "四時間、プレスパス一枚",
+    perfectDay: "伝説が押した段ボールのボタン",
+  },
+  hints: {
+    detail: "いい細部をいくつか集め、適切なところで止まる。",
+    crowdEnd: "行列のそばにとどまる。",
+    inboxEnd: "受信箱をちょっと信じすぎる。",
+    redWireEnd: "学生作品には、勇気ある志願者が必要だ。",
+    trainEnd: "体が許すより、ひとつ多くネタを追う。",
+    exhaustionEnd: "時間より先に体力を使い切る。",
+    closingEnd: "四時間を使い切る。",
+    perfectDay: "会場には、出会うべき人たちがいる。名刺を持ち、うわさに耳を傾けよう。",
+  },
+};
+
 // How long each existing choice takes, in minutes (scene: [first, second, third choice]). Anything else takes 30.
 const writingGamebookChoiceMinutes = {
   start: [30, 30, 20],
@@ -3291,8 +3669,11 @@ const writingGamebookChoiceMinutes = {
 };
 
 document.querySelectorAll("[data-writing-gamebook]").forEach((gamebook) => {
-  const language = gamebook.dataset.gameLanguage === "pl" ? "pl" : "en";
+  const language = ["pl", "ja"].includes(gamebook.dataset.gameLanguage) ? gamebook.dataset.gameLanguage : "en";
   const extras = writingGamebookExtras[language];
+  const stop = language === "ja" ? "。" : ".";
+  const colon = language === "ja" ? "：" : ": ";
+  const quote = (text) => (language === "ja" ? `「${text}」` : `“${text}”`);
   const copy = { ...writingGamebookCopy[language], ...extras.scenes };
   copy.notes = { ...copy.notes, ...extras.extraNotes };
   if (copy.leadNotesGenitive) copy.leadNotesGenitive = { ...copy.leadNotesGenitive, ...extras.extraNotesGenitive };
@@ -3378,6 +3759,7 @@ document.querySelectorAll("[data-writing-gamebook]").forEach((gamebook) => {
     const hours = Math.floor(value / 60);
     const rest = value % 60;
     if (language === "pl") return hours ? `${hours} godz.${rest ? ` ${rest} min` : ""}` : `${rest} min`;
+    if (language === "ja") return hours ? `${hours}時間${rest ? `${rest}分` : ""}` : `${rest}分`;
     return hours ? `${hours} h${rest ? ` ${rest} min` : ""}` : `${rest} min`;
   };
 
@@ -3385,15 +3767,15 @@ document.querySelectorAll("[data-writing-gamebook]").forEach((gamebook) => {
     const status = element("div", "writing-gamebook-status");
     const left = Math.max(0, dayLength - minutes);
     const clock = element("span", "writing-gamebook-clock",
-      `${extras.clock}: ${clockText(minutes)} · ${left ? extras.timeLeft.replace("{left}", durationText(left)) : extras.hallClosed}`);
+      `${extras.clock}${colon}${clockText(minutes)} · ${left ? extras.timeLeft.replace("{left}", durationText(left)) : extras.hallClosed}`);
     if (left <= 60) clock.classList.add("is-low");
-    const fieldEnergy = element("span", "", `${copy.energy}: ${"●".repeat(energy)}${"○".repeat(4 - energy)}`);
+    const fieldEnergy = element("span", "", `${copy.energy}${colon}${"●".repeat(energy)}${"○".repeat(4 - energy)}`);
     if (energy <= 1) fieldEnergy.classList.add("is-low");
     status.append(
       element("span", "", copy.scene.replace("{step}", String(step))),
       clock,
       fieldEnergy,
-      element("span", "", `${copy.discoveries}: ${discoveredEndings.size}/${endingIds.length}`),
+      element("span", "", `${copy.discoveries}${colon}${discoveredEndings.size}/${endingIds.length}`),
     );
     return status;
   };
@@ -3439,9 +3821,9 @@ document.querySelectorAll("[data-writing-gamebook]").forEach((gamebook) => {
     const firstNote = preferredNotes.find((note) => notes.includes(note));
     const detail = firstNote ? copy.notes[firstNote] : copy.pressPass.toLowerCase();
     const detailGenitive = firstNote ? copy.leadNotesGenitive?.[firstNote] : copy.pressPass.toLowerCase();
-    if (scene.lead.includes("{detailGenitive}")) return `${scene.lead.replace("{detailGenitive}", detailGenitive || detail)}.`;
-    if (scene.lead.includes("{detail}")) return `${scene.lead.replace("{detail}", detail)}.`;
-    return `${scene.lead} ${detail}.`;
+    if (scene.lead.includes("{detailGenitive}")) return `${scene.lead.replace("{detailGenitive}", detailGenitive || detail)}${stop}`;
+    if (scene.lead.includes("{detail}")) return `${scene.lead.replace("{detail}", detail)}${stop}`;
+    return `${scene.lead} ${detail}${stop}`;
   };
 
   const restart = () => {
@@ -3533,11 +3915,12 @@ document.querySelectorAll("[data-writing-gamebook]").forEach((gamebook) => {
     context.fillText(extras.coverIssue.toUpperCase(), 68, 222, 944);
     const wrap = (text, font, maxWidth) => {
       context.font = font;
-      const words = text.split(" ");
+      const words = language === "ja" ? [...text] : text.split(" ");
+      const joiner = language === "ja" ? "" : " ";
       const rows = [];
       let row = "";
       words.forEach((word) => {
-        const test = row ? `${row} ${word}` : word;
+        const test = row ? `${row}${joiner}${word}` : word;
         if (context.measureText(test).width > maxWidth && row) {
           rows.push(row);
           row = word;
@@ -3590,7 +3973,7 @@ document.querySelectorAll("[data-writing-gamebook]").forEach((gamebook) => {
     const headline = extras.headlines[id] || scene.title;
     const lines = coverLines();
     const cover = element("figure", "writing-gamebook-cover");
-    cover.setAttribute("aria-label", `${extras.coverHeading}: ${headline}`);
+    cover.setAttribute("aria-label", `${extras.coverHeading}${colon}${headline}`);
     const masthead = element("div", "writing-gamebook-cover-masthead");
     masthead.append(element("b", "", extras.coverMasthead), element("small", "", extras.coverIssue));
     const title = element("p", "writing-gamebook-cover-headline", headline);
@@ -3603,7 +3986,7 @@ document.querySelectorAll("[data-writing-gamebook]").forEach((gamebook) => {
     if (photo?.currentSrc || photo?.src) cover.style.setProperty("--cover-photo", `url("${photo.currentSrc || photo.src}")`);
 
     const comment = element("p", "writing-gamebook-editor");
-    comment.append(element("b", "", `${extras.editorSays}: `), document.createTextNode(extras.gradeComments[grade]));
+    comment.append(element("b", "", `${extras.editorSays}${colon}`), document.createTextNode(extras.gradeComments[grade]));
 
     const actions = element("div", "writing-gamebook-actions");
     const status = element("span", "writing-gamebook-copy-status");
@@ -3647,7 +4030,7 @@ document.querySelectorAll("[data-writing-gamebook]").forEach((gamebook) => {
 
   const createEndingList = () => {
     const list = element("details", "writing-gamebook-endings");
-    const summary = element("summary", "", `${extras.endings}: ${discoveredEndings.size}/${endingIds.length}`);
+    const summary = element("summary", "", `${extras.endings}${colon}${discoveredEndings.size}/${endingIds.length}`);
     const endingList = document.createElement("ol");
     endingIds.forEach((id) => {
       const found = discoveredEndings.has(id);
@@ -3729,7 +4112,7 @@ document.querySelectorAll("[data-writing-gamebook]").forEach((gamebook) => {
       }
       if (encounter) {
         const card = element("p", "writing-gamebook-event");
-        card.append(element("b", "", `${extras.surprise}: `), document.createTextNode(encounter.text));
+        card.append(element("b", "", `${extras.surprise}${colon}`), document.createTextNode(encounter.text));
         if (encounter.item) card.append(element("em", "", ` ${extras.added.replace("{item}", extras.itemNames[encounter.item])}`));
         parts.push(card);
       }
@@ -3768,7 +4151,7 @@ document.querySelectorAll("[data-writing-gamebook]").forEach((gamebook) => {
     const result = element("div", `writing-gamebook-result${secretEndings.includes(currentId) ? " is-secret" : ""}`);
     const heading = element("h3", "", scene.title);
     heading.tabIndex = -1;
-    const lead = element("p", "writing-gamebook-lead", `“${buildLead(scene)}”`);
+    const lead = element("p", "writing-gamebook-lead", quote(buildLead(scene)));
     const actions = element("div", "writing-gamebook-actions");
     const restartButton = element("button", "writing-gamebook-restart", copy.restart);
     const replayButton = element("button", "writing-gamebook-restart writing-gamebook-replay", copy.replay);
@@ -3808,6 +4191,31 @@ document.addEventListener("click", (event) => {
   const link = event.target.closest?.('a[href^="#format-table-"]');
   const target = link && document.querySelector(link.getAttribute("href"));
   target?.closest("details")?.setAttribute("open", "");
+});
+
+// Copy buttons on the invite page copy the text of the element they name.
+document.querySelectorAll("[data-copy-from]").forEach((button) => {
+  const label = button.textContent;
+  button.addEventListener("click", async () => {
+    const node = document.getElementById(button.dataset.copyFrom);
+    if (!node) return;
+    try {
+      await navigator.clipboard.writeText(node.textContent.trim());
+    } catch {
+      const range = document.createRange();
+      range.selectNodeContents(node);
+      const selection = window.getSelection();
+      selection.removeAllRanges();
+      selection.addRange(range);
+      return;
+    }
+    button.textContent = button.dataset.copiedLabel || label;
+    button.classList.add("is-copied");
+    window.setTimeout(() => {
+      button.textContent = label;
+      button.classList.remove("is-copied");
+    }, 1800);
+  });
 });
 
 document.querySelectorAll("[data-portfolio-chapter-nav]").forEach((chapterNavigation) => {
@@ -3900,6 +4308,7 @@ document.querySelectorAll("[data-portfolio-chapter-nav]").forEach((chapterNaviga
       error: "The updates could not be loaded.",
       newLabel: "New",
       open: "Open this addition",
+      feedLink: "Follow updates by RSS",
     },
     pl: {
       latestEyebrow: "Ostatnio dodane",
@@ -3915,6 +4324,7 @@ document.querySelectorAll("[data-portfolio-chapter-nav]").forEach((chapterNaviga
       error: "Nie udało się wczytać aktualizacji.",
       newLabel: "Nowe",
       open: "Otwórz materiał",
+      feedLink: "Śledź nowości przez RSS",
     },
     ja: {
       latestEyebrow: "最近追加したもの",
@@ -3930,6 +4340,7 @@ document.querySelectorAll("[data-portfolio-chapter-nav]").forEach((chapterNaviga
       error: "更新を読み込めませんでした。",
       newLabel: "新着",
       open: "追加内容を見る",
+      feedLink: "RSSで更新をフォロー",
     },
   };
 

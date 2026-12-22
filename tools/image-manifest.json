@@ -1,4 +1,22 @@
 {
+  "/assets/afs-apu-intercultural-workshop.jpg": {
+    "width": 1600,
+    "height": 1066,
+    "variants": [
+      {
+        "src": "/assets/optimized/afs-apu-intercultural-workshop-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/assets/optimized/afs-apu-intercultural-workshop-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/assets/optimized/afs-apu-intercultural-workshop-1600.webp",
+        "width": 1600
+      }
+    ]
+  },
   "/assets/apu-campus-spring.jpg": {
     "width": 1600,
     "height": 949,
@@ -35,16 +53,16 @@
       }
     ]
   },
-  "/assets/contact-michal-portrait.jpg": {
+  "/assets/contact-michal-headshot.jpg": {
     "width": 826,
     "height": 1100,
     "variants": [
       {
-        "src": "/assets/optimized/contact-michal-portrait-480.webp",
+        "src": "/assets/optimized/contact-michal-headshot-480.webp",
         "width": 480
       },
       {
-        "src": "/assets/optimized/contact-michal-portrait-826.webp",
+        "src": "/assets/optimized/contact-michal-headshot-826.webp",
         "width": 826
       }
     ]
@@ -120,10 +138,6 @@
         "width": 1200
       }
     ]
-  },
-  "/assets/documentary/iran-fieldwork.jpg": {
-    "width": 340,
-    "height": 360
   },
   "/assets/documentary/nagoshi-interview.jpg": {
     "width": 1600,
@@ -305,24 +319,6 @@
       }
     ]
   },
-  "/assets/documentary/valkyrie-profile-interview.jpg": {
-    "width": 1600,
-    "height": 1200,
-    "variants": [
-      {
-        "src": "/assets/optimized/documentary/valkyrie-profile-interview-480.webp",
-        "width": 480
-      },
-      {
-        "src": "/assets/optimized/documentary/valkyrie-profile-interview-960.webp",
-        "width": 960
-      },
-      {
-        "src": "/assets/optimized/documentary/valkyrie-profile-interview-1600.webp",
-        "width": 1600
-      }
-    ]
-  },
   "/assets/documentary/video-games-course-plan.jpg": {
     "width": 1600,
     "height": 1200,
@@ -361,27 +357,13 @@
     "width": 130,
     "height": 156
   },
+  "/assets/event-artifacts/unitar-yaapp-2026.jpg": {
+    "width": 1514,
+    "height": 680
+  },
   "/assets/event-artifacts/university-of-tokyo-workshops-poster-frame.jpg": {
     "width": 956,
     "height": 1338
-  },
-  "/assets/identity-hero.png": {
-    "width": 1672,
-    "height": 941,
-    "variants": [
-      {
-        "src": "/assets/optimized/identity-hero-480.webp",
-        "width": 480
-      },
-      {
-        "src": "/assets/optimized/identity-hero-960.webp",
-        "width": 960
-      },
-      {
-        "src": "/assets/optimized/identity-hero-1672.webp",
-        "width": 1672
-      }
-    ]
   },
   "/assets/intercultural-workshop.jpg": {
     "width": 1800,
@@ -447,6 +429,24 @@
       }
     ]
   },
+  "/assets/michal-mazur-headshot.jpg": {
+    "width": 1200,
+    "height": 1200,
+    "variants": [
+      {
+        "src": "/assets/optimized/michal-mazur-headshot-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/assets/optimized/michal-mazur-headshot-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/assets/optimized/michal-mazur-headshot-1200.webp",
+        "width": 1200
+      }
+    ]
+  },
   "/assets/michal-outdoors-background.jpg": {
     "width": 1200,
     "height": 1600,
@@ -497,24 +497,6 @@
       },
       {
         "src": "/assets/optimized/teaching-gallery/hybrid-facilitation-1920.webp",
-        "width": 1920
-      }
-    ]
-  },
-  "/assets/teaching-gallery/presentation-skills-small-group.jpg": {
-    "width": 2200,
-    "height": 1650,
-    "variants": [
-      {
-        "src": "/assets/optimized/teaching-gallery/presentation-skills-small-group-480.webp",
-        "width": 480
-      },
-      {
-        "src": "/assets/optimized/teaching-gallery/presentation-skills-small-group-960.webp",
-        "width": 960
-      },
-      {
-        "src": "/assets/optimized/teaching-gallery/presentation-skills-small-group-1920.webp",
         "width": 1920
       }
     ]
@@ -665,24 +647,6 @@
     "width": 1448,
     "height": 2048
   },
-  "/assets/workshop-context-blurred.jpg": {
-    "width": 1600,
-    "height": 820,
-    "variants": [
-      {
-        "src": "/assets/optimized/workshop-context-blurred-480.webp",
-        "width": 480
-      },
-      {
-        "src": "/assets/optimized/workshop-context-blurred-960.webp",
-        "width": 960
-      },
-      {
-        "src": "/assets/optimized/workshop-context-blurred-1600.webp",
-        "width": 1600
-      }
-    ]
-  },
   "/assets/writing/cosy-games-psx-327.jpg": {
     "width": 888,
     "height": 1183,
@@ -730,6 +694,38 @@
       {
         "src": "/assets/optimized/writing/gracz-w-tokyo-2011-1857.webp",
         "width": 1857
+      }
+    ]
+  },
+  "/assets/writing/konbini-72-73.jpg": {
+    "width": 1680,
+    "height": 1192,
+    "variants": [
+      {
+        "src": "/assets/optimized/writing/konbini-72-73-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/assets/optimized/writing/konbini-72-73-960.webp",
+        "width": 960
+      },
+      {
+        "src": "/assets/optimized/writing/konbini-72-73-1680.webp",
+        "width": 1680
+      }
+    ]
+  },
+  "/assets/writing/konbini.jpg": {
+    "width": 768,
+    "height": 1080,
+    "variants": [
+      {
+        "src": "/assets/optimized/writing/konbini-480.webp",
+        "width": 480
+      },
+      {
+        "src": "/assets/optimized/writing/konbini-768.webp",
+        "width": 768
       }
     ]
   },
