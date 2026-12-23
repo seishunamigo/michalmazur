@@ -77,7 +77,8 @@ const translations = {
     navTeaching: "Teaching",
     navCases: "Case studies",
     navWriting: "Writing",
-    navBio: "Bio",
+    navBio: "About",
+    footerUpdates: "What’s new",
     navResearch: "Research",
     navAchievements: "Public Record",
     navContact: "Contact",
@@ -181,8 +182,8 @@ const translations = {
     galleryCaptionTwo: "Teaching in English: making space for questions",
     galleryCaptionThree: "Preparation, technology, and presence",
     galleryCaptionFour: "A classroom made of many perspectives",
-    heroPrimary: "Explore workshop offer",
-    heroSecondary: "View case studies",
+    heroPrimary: "See my teaching",
+    heroSecondary: "Read case studies",
     identityStrip:
       "For centres for teaching and learning · international programmes · graduate schools · multilingual teaching teams",
     startHereEyebrow: "What I do",
@@ -501,7 +502,8 @@ const translations = {
     navTeaching: "Dydaktyka",
     navCases: "Studia przypadków",
     navWriting: "Teksty",
-    navBio: "Bio",
+    navBio: "O mnie",
+    footerUpdates: "Co nowego",
     navResearch: "Badania",
     navAchievements: "Dorobek",
     navContact: "Kontakt",
@@ -605,7 +607,7 @@ const translations = {
     galleryCaptionTwo: "Nauczanie po angielsku: miejsce na pytania",
     galleryCaptionThree: "Przygotowanie, technologia i obecność",
     galleryCaptionFour: "Sala zbudowana z wielu perspektyw",
-    heroPrimary: "Zobacz ofertę warsztatów",
+    heroPrimary: "Zobacz, jak uczę",
     heroSecondary: "Zobacz studia przypadków",
     identityStrip:
       "Dla centrów dydaktyki · programów międzynarodowych · szkół doktorskich · wielojęzycznych zespołów dydaktycznych",
@@ -1066,7 +1068,8 @@ translations.ja = {
   navTeaching: "教育",
   navCases: "ケーススタディ",
   navWriting: "執筆",
-  navBio: "略歴",
+  navBio: "プロフィール",
+  footerUpdates: "新着情報",
   navResearch: "研究",
   navAchievements: "活動記録",
   navContact: "お問い合わせ",
@@ -1106,8 +1109,8 @@ translations.ja = {
   apuBandEyebrow: "現在のアカデミック・ホーム",
   apuBandTitle: "APUでの異文化教育とファカルティ・ディベロップメント。",
   apuBandBody: "別府を拠点に、APUで異文化教育、ファカルティ・ディベロップメント、パブリック・コミュニケーションに取り組んでいます。",
-  heroPrimary: "ワークショップを見る",
-  heroSecondary: "事例を見る",
+  heroPrimary: "教育実践を見る",
+  heroSecondary: "ケーススタディを見る",
   identityStrip: "教育開発センター・国際プログラム・大学院・多言語で教えるチームのために",
   startHereEyebrow: "活動分野",
   startHereNavLabel: "教育・研究・執筆",
@@ -5259,14 +5262,13 @@ document.fonts?.ready?.then(syncHeaderHeight);
     toggle.setAttribute('aria-controls', nav.id);
     tools.append(toggle);
     header.classList.add('has-mobile-menu');
-    for (const [key, path, label] of [['[data-i18n="navBio"]','/#bio',copy[2]], ['.nav-updates-link','/updates.html',copy[3]]]) {
-      if (nav.querySelector(key)) continue;
-      const link = document.createElement('a');
-      link.className = 'mobile-nav-extra';
-      link.href = portfolioHref(path);
-      link.textContent = label;
-      nav.querySelector(key.startsWith('[') ? '[data-i18n="navResearch"]' : '[data-i18n="navContact"]')?.before(link);
-    }
+    // Mark the section of the site that the visitor is in.
+    const parentPage = { 'apu-pre-fd.html': 'workshops.html', 'co-mix.html': 'research.html', 'tokyo-game-show-reporting.html': 'writing.html', 'essay-games-culture-intercultural-learning.html': 'writing.html' };
+    const pageFile = location.pathname.split('/').pop() || 'index.html';
+    nav.querySelectorAll('a').forEach(link => {
+      const file = new URL(link.href, location.href).pathname.split('/').pop() || 'index.html';
+      if (file !== 'index.html' && file === (parentPage[pageFile] || pageFile)) link.setAttribute('aria-current', 'page');
+    });
     const setMenu = open => {
       header.classList.toggle('menu-open', open);
       toggle.setAttribute('aria-expanded', String(open));

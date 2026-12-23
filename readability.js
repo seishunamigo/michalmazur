@@ -99,7 +99,10 @@
     });
     window.addEventListener("hashchange", () => {
       const target = document.getElementById(decodeURIComponent(window.location.hash.slice(1)));
-      if (target && foldable.some((item) => item === target || item.contains(target))) render(true);
+      if (target && foldable.some((item) => item === target || item.contains(target))) {
+        render(true);
+        target.scrollIntoView();
+      }
     });
 
     render(opensForHash);
