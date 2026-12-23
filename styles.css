@@ -11242,3 +11242,6 @@ main.case-rows-page .case-cta {
 /* Case studies: where this page ends and Teaching begins. */
 .page-hero p.case-where { margin-top: 14px; font-size: 1rem; line-height: 1.6; }
 .page-hero p.case-where a { color: inherit; font-weight: 700; text-decoration: underline; text-decoration-color: var(--gold); text-decoration-thickness: 2px; text-underline-offset: 4px; }
+
+/* Case studies: the way into a full interactive course page. */
+.case-row-result .case-row-button { margin-top: 8px; background: var(--gold); border-color: var(--gold); color: #16201f; }
