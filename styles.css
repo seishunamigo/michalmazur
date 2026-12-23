@@ -11238,3 +11238,7 @@ main.case-rows-page .case-cta {
     font-size: 1.35rem;
   }
 }
+
+/* Case studies: where this page ends and Teaching begins. */
+.page-hero p.case-where { margin-top: 14px; font-size: 1rem; line-height: 1.6; }
+.page-hero p.case-where a { color: inherit; font-weight: 700; text-decoration: underline; text-decoration-color: var(--gold); text-decoration-thickness: 2px; text-underline-offset: 4px; }
