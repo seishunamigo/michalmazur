@@ -5290,3 +5290,35 @@ document.fonts?.ready?.then(syncHeaderHeight);
     syncHeaderHeight();
   }
 })();
+
+// Workshop offer: choose an audience, open one tile at a time, answer the small task.
+document.querySelectorAll(".teach-offer").forEach((offer) => {
+  const tiles = [...offer.querySelectorAll(".offer-tile")];
+  if (!tiles.length) return;
+  const panelOf = (tile) => document.getElementById(tile.getAttribute("aria-controls"));
+  const open = (chosen) => tiles.forEach((tile) => {
+    const on = tile === chosen;
+    tile.setAttribute("aria-expanded", String(on));
+    panelOf(tile).hidden = !on;
+  });
+  open(null);
+  tiles.forEach((tile) => tile.addEventListener("click", () => {
+    const wasOpen = tile.getAttribute("aria-expanded") === "true";
+    open(wasOpen ? null : tile);
+    if (!wasOpen) panelOf(tile).scrollIntoView({ block: "nearest", behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" });
+  }));
+  const filters = [...offer.querySelectorAll("[data-offer-for]")];
+  filters.forEach((button) => button.addEventListener("click", () => {
+    const group = button.dataset.offerFor;
+    filters.forEach((other) => other.setAttribute("aria-pressed", String(other === button)));
+    open(null);
+    tiles.forEach((tile) => { tile.hidden = group !== "all" && !tile.dataset.aud.split(" ").includes(group); });
+  }));
+  offer.querySelectorAll(".offer-panel").forEach((panel) => {
+    const answers = [...panel.querySelectorAll(".offer-opts button")];
+    answers.forEach((answer) => answer.addEventListener("click", () => {
+      answers.forEach((other) => other.setAttribute("aria-pressed", String(other === answer)));
+      panel.querySelector(".offer-say").textContent = answer.dataset.say;
+    }));
+  });
+});
