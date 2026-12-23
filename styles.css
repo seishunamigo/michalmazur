@@ -9054,6 +9054,14 @@ html:not(.passport-ready) .stamp-rally-launcher-shell {
   color: #fff;
 }
 
+.teach-inside p.teach-more {
+  margin: 22px 0 4px;
+}
+
+.teach-section .course-record-copy > a + a {
+  padding-top: 10px;
+}
+
 .teach-inside-posters {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));

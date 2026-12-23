@@ -20,7 +20,7 @@ const dataContext = { window: {} };
 vm.runInNewContext(read('updates.js'), dataContext);
 const updates = [...dataContext.window.identitySiteUpdates.updates].sort((a,b) => b.date.localeCompare(a.date));
 const pick = (value, lang) => typeof value === 'string' ? value : value[lang] || value.en;
-const sources = Object.fromEntries(Object.keys(pages).filter(f => !['apu-pre-fd.html', 'tokyo-game-show-reporting.html', 'co-mix.html'].includes(f)).map(f => [f, read(f)]));
+const sources = Object.fromEntries(Object.keys(pages).filter(f => !['apu-pre-fd.html', 'tokyo-game-show-reporting.html', 'co-mix.html', 'understanding-video-games.html'].includes(f)).map(f => [f, read(f)]));
 const imageManifest = JSON.parse(read('tools/image-manifest.json'));
 
 // Same rule as shortSummary in script.js: homepage cards show the first two sentences.
@@ -254,6 +254,9 @@ function transform(html, file, lang) {
       node.content = 'https://mazur.jp/assets/apu-campus-spring.jpg';
     });
   }
+  if (file === 'understanding-video-games.html') doc.querySelectorAll('meta[property="og:image"], meta[name="twitter:image"]').forEach(node => {
+    node.content = 'https://mazur.jp/assets/documentary/video-games-course-plan.jpg';
+  });
   if (file === 'co-mix.html') doc.querySelectorAll('meta[property="og:image"], meta[name="twitter:image"]').forEach(node => {
     node.content = `https://mazur.jp/assets/co-mix/co-mix-share${lang === 'pl' ? '' : '-' + lang}.png`;
   });
@@ -271,9 +274,11 @@ function transform(html, file, lang) {
   return '<!doctype html>\n' + doc.documentElement.outerHTML.replace(/[\t ]+$/gm, '') + '\n';
 }
 
-for (const file of ['apu-pre-fd.html','tokyo-game-show-reporting.html','co-mix.html']) sources[file] = topicSource(file);
+for (const file of ['apu-pre-fd.html','tokyo-game-show-reporting.html','co-mix.html','understanding-video-games.html']) sources[file] = topicSource(file);
 // The PhD page has one source file per language: its story and quiz differ in each.
 for (const lang of ['en','ja']) sources[`co-mix.html@${lang}`] = topicSource('co-mix.html', `co-mix.${lang}.html`);
+// The video games course page is written in English, with one more source file for Polish and one for Japanese.
+for (const lang of ['pl','ja']) sources[`understanding-video-games.html@${lang}`] = topicSource('understanding-video-games.html', `understanding-video-games.${lang}.html`);
 for (const [file, config] of Object.entries(pages)) for (const lang of config.langs) {
   write(lang === 'en' ? file : `${lang}/${file}`, transform(sources[`${file}@${lang}`] || sources[file],file,lang));
 }

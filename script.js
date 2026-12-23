@@ -5263,7 +5263,7 @@ document.fonts?.ready?.then(syncHeaderHeight);
     tools.append(toggle);
     header.classList.add('has-mobile-menu');
     // Mark the section of the site that the visitor is in.
-    const parentPage = { 'apu-pre-fd.html': 'workshops.html', 'co-mix.html': 'research.html', 'tokyo-game-show-reporting.html': 'writing.html', 'essay-games-culture-intercultural-learning.html': 'writing.html' };
+    const parentPage = { 'apu-pre-fd.html': 'workshops.html', 'co-mix.html': 'research.html', 'understanding-video-games.html': 'workshops.html', 'tokyo-game-show-reporting.html': 'writing.html', 'essay-games-culture-intercultural-learning.html': 'writing.html' };
     const pageFile = location.pathname.split('/').pop() || 'index.html';
     nav.querySelectorAll('a').forEach(link => {
       const file = new URL(link.href, location.href).pathname.split('/').pop() || 'index.html';

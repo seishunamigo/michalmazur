@@ -1,0 +1,125 @@
+/* Understanding Video Games: the course page (content/topics/understanding-video-games*.html).
+   Loaded after co-mix.css. It reuses the story cards and bands of the PhD page and takes its colours from the course poster. */
+.phd.uvg,.uvg .cs{--teal:#1c1a22;--rust:#a8479a;--yellow:#f2cf2e}
+.uvg svg.px,.uvg svg[shape-rendering]{image-rendering:pixelated}
+.uvg .f-teal .cs-pic{background:#2b2733}
+.uvg .f-vert .cs-pic{background:#2f6f6a}
+.uvg .f-rust .cs-pic{background:var(--rust);color:#fff}
+.uvg .cs-rail{border-color:#8d86a0;background:repeating-linear-gradient(90deg,#8d86a0 0 3px,#0000 3px 13px)}
+.uvg .cs-train{width:58px;margin-left:-29px;top:4px}
+.phd.uvg .cm-hero{border-top-color:#3a3644}
+.phd.uvg .cm-quote{border-top-color:#3a3644}
+.phd.uvg .cm-bar u{background:#8d86a0}
+.phd.uvg .cm-bar.cm-g u{background:var(--gold)}
+.phd.uvg .cm-swap b{background:var(--rust)}
+.phd.uvg .cm-say b{color:var(--rust)}
+
+/* Card 5: the printed reviews */
+.uvg .vg-mag{align-self:center}
+.phd.uvg .vg-mag p{margin:0 0 14px;font:700 15px/1.3 Inter,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--yellow)}
+.uvg .vg-mag ul{margin:0;padding:0;list-style:none;border-top:3px solid #fff}
+.uvg .vg-mag li{padding:12px 0;border-bottom:3px solid #fff;font:700 clamp(22px,2.9vw,34px)/1.2 var(--cm-serif)}
+
+/* Card 7: the hearts fill one after another */
+.uvg .vg-h{transform:scale(0);transform-box:fill-box;transform-origin:center;transition:transform .3s cubic-bezier(.3,1.6,.5,1) var(--d)}
+.uvg .on .vg-h{transform:none}
+@media (prefers-reduced-motion:reduce){.uvg .vg-h{transform:none}}
+
+/* The stage map */
+.phd.uvg .vg-map{padding:0;background:var(--bg)}
+.uvg .vg-tabs{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));background:#3a3644;gap:2px;border-bottom:2px solid #3a3644}
+.phd.uvg .vg-tabs button{min-height:64px;padding:8px 4px;border:0;background:#efe8d6;color:var(--ink)}
+.uvg .vg-tabs b{font:700 30px/1 var(--cm-serif)}
+.phd.uvg .vg-tabs button[aria-selected="true"]{background:var(--rust);color:#fff}
+.phd.uvg .vg-tabs button:hover{background:var(--gold);color:var(--ink)}
+.uvg .vg-pane{padding:clamp(20px,3vw,32px)}
+.uvg .vg-pane+.vg-pane{border-top:1px solid var(--line)}
+.phd.uvg .vg-pane .vg-weeks{margin:0 0 6px;color:var(--rust);font-weight:700;font-size:15px}
+.phd.uvg .vg-pane h3{font-size:clamp(23px,2.6vw,29px);margin-bottom:16px;color:var(--ink)}
+.uvg .vg-pane dl{margin:0;display:grid;gap:14px}
+.uvg .vg-pane dt{font:700 14px/1.3 Inter,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--soft)}
+.uvg .vg-pane dd{margin:4px 0 0;color:var(--ink)}
+.uvg .vg-map.js .vg-pane{min-height:330px;border-top:0}
+
+/* Why: photo and facts */
+.uvg .vg-photo{margin-top:26px}
+.uvg .vg-facts{margin:26px 0 14px;border-top:2px solid var(--teal)}
+.uvg .vg-facts div{display:grid;grid-template-columns:8.5em minmax(0,1fr);gap:4px 18px;padding:11px 0;border-bottom:1px solid var(--line)}
+.uvg .vg-facts dt{font-weight:700}
+.uvg .vg-facts dd{margin:0}
+
+/* Classes */
+.uvg .vg-ico{display:flex;align-items:flex-end;height:72px;margin-bottom:14px}
+.uvg .vg-ico svg{display:block;height:100%;width:auto}
+
+/* Tasks */
+.phd.uvg .vg-tasks{margin-top:34px}
+.uvg .vg-tasks article{border-top:4px solid var(--rust);padding-top:18px}
+.uvg .vg-tasks article+article{border-top-color:var(--gold)}
+.phd.uvg .vg-tasks h3,.phd.uvg .vg-try h3{font-size:25px;margin-bottom:12px}
+.phd.uvg .vg-try{margin-top:clamp(40px,5vw,64px);align-items:start}
+.uvg .vg-pitch{background:var(--teal);color:#fff;padding:clamp(20px,3vw,32px)}
+.phd.uvg .vg-pitch>p{color:#e4e0ea}
+.uvg .vg-row{display:grid;grid-template-columns:5.6em minmax(0,1fr);gap:8px 14px;align-items:start;padding:12px 0;border-top:1px solid #3a3644}
+.uvg .vg-row>span{padding-top:9px;font-weight:700;color:var(--yellow)}
+.uvg .vg-row>div{display:flex;flex-wrap:wrap;gap:8px}
+.phd.uvg .vg-row button{min-height:44px;padding:7px 14px;border:2px solid #8d86a0;background:none;color:#fff;font-weight:600;font-size:15.5px;line-height:1.25;text-align:left}
+.phd.uvg .vg-row button:hover{border-color:#fff}
+.phd.uvg .vg-row button[aria-pressed="true"]{background:var(--yellow);border-color:var(--yellow);color:var(--ink)}
+.uvg .vg-cart{margin-top:14px;padding:16px 18px;background:var(--bg);color:var(--ink);border-left:10px solid var(--rust)}
+.phd.uvg .vg-cart-h{margin:0 0 8px;font:700 14px/1.3 Inter,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--rust)}
+.uvg .vg-out{margin:0}
+.uvg .vg-out div{display:grid;grid-template-columns:5.6em minmax(0,1fr);gap:14px;padding:5px 0}
+.uvg .vg-out dt{font-weight:700}
+.uvg .vg-out dd{margin:0}
+.phd.uvg .vg-msg{margin:14px 0 0;min-height:5.6em;font-size:15.5px;line-height:1.5;color:#e4e0ea}
+.phd.uvg .vg-reset{margin-top:6px;min-height:44px;padding:8px 18px;border:0;background:var(--gold);color:var(--ink);font-weight:700}
+.uvg .vg-ideas{margin:0 0 34px;padding:0;list-style:none}
+.uvg .vg-ideas li{padding:13px 0 13px 30px;border-bottom:1px solid var(--line);position:relative}
+.uvg .vg-ideas li::before{content:"";position:absolute;left:0;top:21px;width:12px;height:12px;background:var(--rust)}
+.uvg .vg-grade{display:flex;gap:3px;margin:0;padding:0;list-style:none}
+.uvg .vg-grade li{min-width:0;padding:12px 10px 12px 12px;background:var(--rust);color:#fff;line-height:1.25}
+.uvg .vg-grade li:nth-child(2){background:var(--teal)}
+.uvg .vg-grade li:nth-child(3){background:var(--gold);color:var(--ink)}
+.uvg .vg-grade b{display:block;font:700 26px/1.1 var(--cm-serif)}
+.uvg .vg-grade span{font-size:14.5px;font-weight:600;overflow-wrap:anywhere}
+
+/* Results */
+.uvg .vg-score{margin-bottom:26px}
+.phd.uvg .vg-score>p{margin:0 0 8px;color:#fff;font-weight:700}
+.phd.uvg .vg-score .cm-bar{margin-bottom:6px}
+.phd.uvg .vg-score .cm-bar div{font-weight:500;font-size:15px;align-items:baseline}
+.phd.uvg .vg-score .cm-bar b{font-size:21px}
+.phd.uvg .vg-score .cm-bar u{height:16px;margin-top:3px}
+.phd.uvg .cm-res .cm-score{margin:0 0 30px}
+.phd.uvg .cm-score b{font-size:clamp(34px,4.6vw,54px)}
+.phd.uvg .cm-score span{display:block;margin-top:4px;color:#e4e0ea}
+.phd.uvg .vg-note{padding-top:18px;border-top:1px solid #3a3644;font-size:15.5px}
+.phd.uvg .cm-res p,.phd.uvg .cm-hero p,.phd.uvg .cm-end p{color:#e4e0ea}
+
+/* Lessons and links */
+.phd.uvg .vg-g3{grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr))}
+.phd.uvg .cm-now article{border-top-color:var(--rust);border-top-width:4px}
+.uvg .vg-links{display:flex;flex-wrap:wrap;gap:8px 24px;max-width:none}
+.uvg .vg-links a{font-weight:600}
+
+@media(max-width:820px){
+.uvg .vg-map.js .vg-pane{min-height:0}
+.uvg .vg-row,.uvg .vg-out div{grid-template-columns:minmax(0,1fr);gap:6px}
+.uvg .vg-row>span{padding-top:0}
+.uvg .vg-facts div{grid-template-columns:minmax(0,1fr)}
+.uvg .vg-grade{flex-direction:column}
+.uvg .vg-grade li{flex:none!important}
+.uvg .cs-pic>svg.vg-hearts{max-height:30svh}
+}
+
+/* The site sets small upper-case labels on dt; here they stay readable. */
+.phd.uvg .vg-facts dt,.phd.uvg .vg-pane dt,.phd.uvg .vg-out dt{font:700 15px/1.4 Inter,sans-serif;letter-spacing:.04em;text-transform:none;color:var(--rust)}
+.phd.uvg .vg-pane dt{color:var(--soft)}
+.phd.uvg .vg-facts dd,.phd.uvg .vg-pane dd,.phd.uvg .vg-out dd{color:var(--ink);font-size:inherit}
+
+/* What students criticised and what changed */
+.phd.uvg .vg-chg{background:#efe8d6}
+.phd.uvg .vg-chg h2{margin-bottom:26px}
+.phd.uvg .vg-chg .cm-say blockquote{border-color:#c9bfa4;border-left:6px solid var(--rust)}
+.phd.uvg .vg-les{background:var(--bg)}
