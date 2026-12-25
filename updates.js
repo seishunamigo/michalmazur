@@ -142,6 +142,7 @@ window.identitySiteUpdates = {
     },
     {
       id: "educational-spaces-2026",
+      related: {"url": "https://eprints.lib.hokudai.ac.jp/repo/huscap/all/101017/Educational%20Spaces%20Forum%202026.pdf#page=15", "label": {"en": "Read my paper in the proceedings (PDF, p. 12)", "pl": "Przeczytaj mój tekst w materiałach z forum (PDF, s. 12)", "ja": "会議録で発表原稿を読む（PDF・12ページ）"}},
       date: "2026-08-07",
       newUntil: "2026-10-07",
       image: {

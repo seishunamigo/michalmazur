@@ -238,7 +238,7 @@ function transform(html, file, lang) {
     }
     n.textContent = JSON.stringify(data,null,2);
   });
-  doc.querySelectorAll('script[src^="/updates.js?"]').forEach(node => node.setAttribute('src', '/updates.js?v=136'));
+  doc.querySelectorAll('script[src^="/updates.js?"]').forEach(node => node.setAttribute('src', '/updates.js?v=137'));
   doc.querySelectorAll('link[data-seo-layout]').forEach(n => n.remove());
   doc.head.insertAdjacentHTML('beforeend','<link data-seo-layout rel="stylesheet" href="/seo-layout.css?v=2">');
   if (file === 'apu-pre-fd.html') doc.head.insertAdjacentHTML('beforeend', '<link rel="stylesheet" href="/pre-fd.css?v=2">');
